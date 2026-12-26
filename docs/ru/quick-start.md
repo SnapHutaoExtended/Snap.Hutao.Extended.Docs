@@ -5,11 +5,17 @@ category: [Функции, Руководство]
 comment: false
 icon: iconfont icon-launch
 order: 5
-description: Следуя этому руководству по быстрому началу, вы сможете быстро привести Snap Hutao в рабочее состояние.
+description: Snap.Hutao.Extended · Быстрый старт
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!1797064093.png
 ---
 
 # Быстрый старт
+
+::: info Snap.Hutao.Extended
+[Snap.Hutao.Extended · Windows x64](/ru/download)
+
+Используйте установщик Windows x64. Проверьте Dakang233 Root CA и издателя SnapHutaoExtended. При первом запуске выберите прежнюю базу данных или папку с Userdata.db. Приложение импортирует копию. Затем войдите заново.
+:::
 
 ::: important
 Это перевод, сделанный моделью Google Gemini. Мы приветствуем исправления через Pull Request.
@@ -40,46 +46,19 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 
 > **Обновление Windows от января 2025 года [KB5049981](https://support.microsoft.com/en-us/topic/january-14-2025-kb5049981-os-builds-19044-5371-and-19045-5371-12f3788f-6e7d-4524-8ab3-27d1666e0510) обязательно для запуска Snap Hutao на Windows 10. Оно включено в версию 19045.5371 и выше.**
 
-## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Загрузка Snap Hutao
+## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Загрузка Snap.Hutao.Extended
 
-### Новая установка
+Скачайте установщик x64 на [странице загрузки](/ru/download). Snap.Hutao.Extended можно установить рядом с оригиналом, Remastered и Snap.Furina.
 
-Скачайте `Setup.exe` со [страницы загрузки](/ru/download). Если вам нужен MSIX, проверьте примечания и вложения нужного выпуска на [GitHub Releases](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/releases/latest) и используйте подписанный MSIX, предоставленный проектом.
+::: warning Dakang233 Root CA
+Установщик запросит права администратора. Подтверждайте установку только при доверии к Dakang233 Root CA. Корневой сертификат будет добавлен для всех пользователей компьютера. Издатель подписи — SnapHutaoExtended.
 
-## Производные версии, разработанные сообществом
-
-От силы сообщества!
-:::tabs 
-
-== Snap Hutao Remastered
-
-<div class="vp-card-container">
-<VPCard
-title="Snap Hutao Remastered"
-desc="Проект, который переработал расширенные функции"
-logo="/images/202312/github-mark.svg"
-link="https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered"
-background="rgba(155, 233, 168, 0.15)"
-/>
-</div>
-
-== Snap Hutao Original Fix
-<div class="vp-card-container">
-<VPCard
-title="Snap Hutao Original"
-desc="Представлено WDG"
-logo="/images/202312/github-mark.svg"
-link="https://github.com/wangdage12/Snap.Hutao"
-background="rgba(155, 233, 168, 0.15)"
-/>
-</div>
+SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
-Если вы заинтересованы в том, чтобы сделать проект Snap Hutao лучше, добро пожаловать к [нам](development/join.md)!
+## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Обновление Snap.Hutao.Extended
 
-## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Обновление Snap Hutao
-
-Версия Setup поддерживает обновление из приложения. Чтобы обновить официальный MSIX 2.0.1 с сохранением данных, установите подписанный MSIX 2.0.2 поверх текущей версии. Для перехода на Setup см. [руководство по переносу данных](/ru/advanced/msix-migration).
+Проверяйте обновления в приложении или запустите новый установщик. При первом запуске выберите прежнюю базу на странице папки данных. При перезапуске текущая база заменяется без объединения с сохранением копии `Userdata.before-import-*.db`. Войдите заново и настройте заметки в реальном времени.
 
 ## <HopeIcon icon="iconfont icon-expansion" size="1.7rem" color="rgb(7, 163, 161)" /> Установка дополнительных компонентов
 
@@ -176,7 +155,7 @@ HoYoLAB по умолчанию блокирует сетевое подключ
 ---
 
 ::: warning
-Следующие инструкции предназначены для подписанных пакетов MSIX, предоставленных проектом. Если в выпуске нет подписанного MSIX, используйте `Setup.exe`.
+Следующие инструкции предназначены для подписанных пакетов MSIX, предоставленных проектом. Если в выпуске нет подписанного MSIX, используйте `Snap.Hutao.Extended.Deployment.exe`.
 :::
 
 ### Мой компьютер не может открыть установочный пакет в формате MSIX
@@ -188,7 +167,7 @@ HoYoLAB по умолчанию блокирует сетевое подключ
 
 ### Установочный пакет MSIX выдает ошибку `Не удалось проверить сертификат издателя этого пакета приложения`
 
-Вручную установите сертификат [SnapHutaoRemasteringProjectRootCA.cer](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/raw/main/SnapHutaoRemasteringProjectRootCA.cer) в `Доверенные корневые центры сертификации`.
+Установщик запросит права администратора. Подтверждайте установку только при доверии к Dakang233 Root CA. Корневой сертификат будет добавлен для всех пользователей компьютера. Издатель подписи — SnapHutaoExtended.
 
 ### Установочный пакет MSIX выдает ошибку групповой политики или требует лицензию разработчика
 

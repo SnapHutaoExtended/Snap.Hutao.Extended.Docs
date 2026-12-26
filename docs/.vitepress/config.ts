@@ -11,7 +11,7 @@ import { generateSidebar } from 'vitepress-sidebar'
 // 注意：正则中的反斜杠在模板字符串里需要写成 \\。
 const languageRedirectScript = `(function () {
         try {
-            var base = '/'
+            var base = '/docs/'
             var langs = ['zh', 'en', 'ru', 'id', 'jp', 'tw']
             var pathname = window.location.pathname || '/'
             var relative = pathname.indexOf(base) === 0 ? pathname.slice(base.length) : pathname
@@ -33,7 +33,7 @@ const languageRedirectScript = `(function () {
             if (raw.indexOf('ja') === 0) {
                 lang = 'jp'
             } else if (raw.indexOf('zh') === 0) {
-                lang = /-(tw|hk|mo)(-|$)/.test(raw) ? 'tw' : 'zh'
+                lang = /-(tw|hk|mo|hant)(-|$)/.test(raw) ? 'tw' : 'zh'
             } else {
                 var primary = raw.split('-')[0]
                 lang = langs.indexOf(primary) !== -1 ? primary : 'en'
@@ -47,8 +47,8 @@ const languageRedirectScript = `(function () {
     })()`
 
 export default defineConfig({
-    base: '/',
-    title: 'Snap Hutao Remastered',
+    base: '/docs/',
+    title: 'Snap.Hutao.Extended',
     outDir: './dist',
     publicDir: 'public',
     ignoreDeadLinks: true,
@@ -141,69 +141,7 @@ export default defineConfig({
         }
     },
     head: [
-        ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
-        [
-            'link',
-            { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
-        ],
-        [
-            'link',
-            {
-                href: 'https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&family=Noto+Sans+SC:wght@500&display=swap',
-                rel: 'stylesheet',
-            },
-        ],
-        [
-            'script',
-            {},
-            `
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-F3LFJCE3RM');
-      `,
-        ],
-        [
-            'script',
-            {},
-            `
-      !function(b,c,f,d,a,e){b.dclsPxl||(((d=b.dclsPxl=function(){d.callMethod?d.callMethod.apply(d,arguments):d.queue.push(arguments)}).push=d).queue=[],(a=c.createElement("script")).async=!0,a.src=f,(e=c.getElementsByTagName("script")[0]).parentNode.insertBefore(a,e))}(window,document,"https://ducalis.io/js/widget.js");
-        dclsPxl("initWidget", {
-        appId: "a64fd9c44c5b0c957fa36f76d39d47a80e5d5869",
-        boardId: "abcf6f090ecb20af83d067f0498ef7c5"
-      });
-      `,
-        ],
-        [
-            'script',
-            {},
-            `!function() {
-                var target = document.querySelector('[aria-label="ducalis-changelog-widget"]');
-                var callback = () => {
-                    target = document.querySelector('[aria-label="ducalis-changelog-widget"]');
-                    if(!target) return;
-                    try {
-                        if(!target.classList.contains('ducalis-changelog-widget')) {
-                            target.classList.add('ducalis-changelog-widget');
-                        }
-                    } catch (e) {
-                        // ignore errors when DOM APIs are unavailable
-                    }
-                };
-                var observer = new MutationObserver(callback);
-                callback();
-                // 检测定时器
-                var timer = setInterval(callback, 1000);
-                if(target) {
-                    clearInterval(timer);
-                    try {
-                        observer.observe(target, { childList: true });
-                    } catch (e) {
-                        // target may not be a Node in some environments; ignore
-                    }
-                }
-        }();`,
-        ],
+        ['link', { rel: 'icon', href: '/docs/favicon.ico' }],
     ],
     // 仅 404 页面需要即时重定向：静态托管在找不到无语言前缀的路径时返回 404.html。
     // 插入到 <meta charset> 之后、<head> 中所有阻塞资源之前，确保重定向先于首屏渲染。
@@ -225,7 +163,7 @@ export default defineConfig({
             link: '/en/',
             themeConfig: {
                 editLink: {
-                    pattern: 'https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs/edit/master/docs/:path',
+                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
                     text: 'Edit this page on GitHub'
                 },
                 nav: [
@@ -239,8 +177,7 @@ export default defineConfig({
                             {
                                 text: 'Service Availability',
                                 items: [
-                                    { text: 'Uptime Robot (WDG)', link: 'https://stats.uptimerobot.com/fHxWxdxK61' },
-                                    { text: 'Upptime (RP)', link: 'https://status.snaphutaorp.org/status/all' },
+                                    { text: 'Snap.Hutao.Extended', link: 'https://hutao.dakang233.com/' },
                                 ],
                             },
                             {
@@ -261,7 +198,7 @@ export default defineConfig({
             link: '/zh/',
             themeConfig: {
                 editLink: {
-                    pattern: 'https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs/edit/master/docs/:path',
+                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
                     text: '在 GitHub 上编辑此页'
                 },
                 nav: [
@@ -275,8 +212,7 @@ export default defineConfig({
                             {
                                 text: '服务可用性',
                                 items: [
-                                    { text: 'Uptime Robot (WDG)', link: 'https://stats.uptimerobot.com/fHxWxdxK61' },
-                                    { text: 'Upptime (RP)', link: 'https://status.snaphutaorp.org/status/all' },
+                                    { text: 'Snap.Hutao.Extended', link: 'https://hutao.dakang233.com/' },
                                 ],
                             },
                             {
@@ -297,7 +233,7 @@ export default defineConfig({
             link: '/ru/',
             themeConfig: {
                 editLink: {
-                    pattern: 'https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs/edit/master/docs/:path',
+                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
                     text: 'Редактировать эту страницу на GitHub'
                 },
                 nav: [
@@ -311,8 +247,7 @@ export default defineConfig({
                             {
                                 text: 'Доступность сервиса',
                                 items: [
-                                    { text: 'Uptime Robot (WDG)', link: 'https://stats.uptimerobot.com/fHxWxdxK61' },
-                                    { text: 'Upptime (RP)', link: 'https://status.snaphutaorp.org/status/all' },
+                                    { text: 'Snap.Hutao.Extended', link: 'https://hutao.dakang233.com/' },
                                 ],
                             },
                             {
@@ -333,7 +268,7 @@ export default defineConfig({
             link: '/id/',
             themeConfig: {
                 editLink: {
-                    pattern: 'https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs/edit/master/docs/:path',
+                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
                     text: 'Edit halaman ini di GitHub'
                 },
                 nav: [
@@ -347,8 +282,7 @@ export default defineConfig({
                             {
                                 text: 'Ketersediaan Layanan',
                                 items: [
-                                    { text: 'Uptime Robot (WDG)', link: 'https://stats.uptimerobot.com/fHxWxdxK61' },
-                                    { text: 'Upptime (RP)', link: 'https://status.snaphutaorp.org/status/all' },
+                                    { text: 'Snap.Hutao.Extended', link: 'https://hutao.dakang233.com/' },
                                 ],
                             },
                             {
@@ -369,7 +303,7 @@ export default defineConfig({
             link: '/jp/',
             themeConfig: {
                 editLink: {
-                    pattern: 'https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs/edit/master/docs/:path',
+                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
                     text: 'GitHub でこのページを編集'
                 },
                 nav: [
@@ -383,8 +317,7 @@ export default defineConfig({
                             {
                                 text: 'サービスの可用性',
                                 items: [
-                                    { text: 'Uptime Robot (WDG)', link: 'https://stats.uptimerobot.com/fHxWxdxK61' },
-                                    { text: 'Upptime (RP)', link: 'https://status.snaphutaorp.org/status/all' },
+                                    { text: 'Snap.Hutao.Extended', link: 'https://hutao.dakang233.com/' },
                                 ],
                             },
                             {
@@ -405,7 +338,7 @@ export default defineConfig({
             link: '/tw/',
             themeConfig: {
                 editLink: {
-                    pattern: 'https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs/edit/master/docs/:path',
+                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
                     text: '在 GitHub 上編輯此頁'
                 },
                 nav: [
@@ -419,8 +352,7 @@ export default defineConfig({
                             {
                                 text: '服務可用性',
                                 items: [
-                                    { text: 'Uptime Robot (WDG)', link: 'https://stats.uptimerobot.com/fHxWxdxK61' },
-                                    { text: 'Upptime (RP)', link: 'https://status.snaphutaorp.org/status/all' },
+                                    { text: 'Snap.Hutao.Extended', link: 'https://hutao.dakang233.com/' },
                                 ],
                             },
                             {
@@ -525,7 +457,7 @@ export default defineConfig({
                 capitalizeFirst: true,
             }
         ]),
-        logo: 'https://testingcf.jsdelivr.net/gh/hoshiizumiya/images/Logo.ico',
+        logo: '/assets/logo.png',
         search: {
             provider: 'local',
             options: {
@@ -566,14 +498,14 @@ export default defineConfig({
             }
         },
         socialLinks: [
-            { icon: 'github', link: 'https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered' },
+            { icon: 'github', link: 'https://github.com/SnapHutaoExtended' },
         ],
         footer: {
-            message: '使用 <a href="https://vitepress.dev/" target="_blank">VitePress</a> 构建 | 以开源社区力量为原神 PC 端玩家提供极致的游戏体验<br>This site is powered by <a href="https://www.netlify.com/" target="_blank" rel="noopener noreferrer">Netlify</a>',
+            message: '<a href="https://hutao.dakang233.com/">Snap.Hutao.Extended</a> · SnapHutaoExtended',
             copyright: `版权所有 © 2023-${new Date().getFullYear()} DGP-Studio with 2025-${new Date().getFullYear()} Millennium-Science-Technology-R-D-Institute with 2025-${new Date().getFullYear()} SnapHutao Remastering Project` ,
         },
         editLink: {
-            pattern: 'https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs/edit/master/docs/:path',
+            pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
             text: 'Edit this page on GitHub'
         },
     },

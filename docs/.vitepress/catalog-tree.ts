@@ -295,7 +295,7 @@ export const catalogTrees = {
           "path": "zh/statements"
         },
         "latest": {
-          "title": "🎉 已成功更新至 2.0.2 版本",
+          "title": "Snap.Hutao.Extended 2.1.3.0",
           "path": "zh/statements/latest"
         },
         "privacy-notice": {
@@ -621,7 +621,7 @@ export const catalogTrees = {
           "path": "en/statements"
         },
         "latest": {
-          "title": "🎉 Successfully Updated to Version 2.0.2",
+          "title": "Snap.Hutao.Extended 2.1.3.0",
           "path": "en/statements/latest"
         },
         "privacy-notice": {
@@ -955,7 +955,7 @@ export const catalogTrees = {
           "path": "ru/statements"
         },
         "latest": {
-          "title": "🎉 Успешное обновление до версии 2.0.2",
+          "title": "Snap.Hutao.Extended 2.1.3.0",
           "path": "ru/statements/latest"
         },
         "privacy-notice": {
@@ -1285,7 +1285,7 @@ export const catalogTrees = {
           "path": "id/statements"
         },
         "latest": {
-          "title": "🎉 Berhasil Memperbarui ke Versi 2.0.2",
+          "title": "Snap.Hutao.Extended 2.1.3.0",
           "path": "id/statements/latest"
         },
         "privacy-notice": {
@@ -1611,7 +1611,7 @@ export const catalogTrees = {
           "path": "jp/statements"
         },
         "latest": {
-          "title": "🎉 バージョン 2.0.2 への更新に成功しました",
+          "title": "Snap.Hutao.Extended 2.1.3.0",
           "path": "jp/statements/latest"
         },
         "privacy-notice": {
@@ -1933,7 +1933,7 @@ export const catalogTrees = {
           "path": "tw/statements"
         },
         "latest": {
-          "title": "🎉 已成功更新至 2.0.2 版本",
+          "title": "Snap.Hutao.Extended 2.1.3.0",
           "path": "tw/statements/latest"
         },
         "privacy-notice": {

@@ -12,6 +12,10 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Perjanjian Pengguna dan Pemberitahuan Hukum
 
+::: info Snap.Hutao.Extended
+Teks di bawah menjelaskan proyek asal dan layanannya. SnapHutaoExtended mengelola Snap.Hutao.Extended secara mandiri di [hutao.dakang233.com](https://hutao.dakang233.com/).
+:::
+
 ## Ketentuan Umum
 
 - "Perjanjian Pengguna dan Penafian Hukum" ini (selanjutnya disebut "Ketentuan" atau "Perjanjian Pengguna") berlaku untuk semua karya perangkat lunak yang dikembangkan oleh tim pengembang SnapHutaoRemasteringProject (selanjutnya disebut "tim" atau "kami"), situs web resmi setiap proyek pengembangan, dan akun media mandiri yang terafiliasi.

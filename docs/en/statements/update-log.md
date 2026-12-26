@@ -10,7 +10,16 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 ---
 
 # Update Logs
-## 2.0.2 Release<Badge text="Latest" type="tip" />
+
+## Snap.Hutao.Extended 2.1.3.0 <Badge text="Latest" type="tip" />
+
+Snap.Hutao.Extended has its own Windows package. You can keep the original app, Remastered and Snap.Furina installed alongside it.
+
+To import an older database, select it on the data folder page during setup. The original file stays in place. After importing, sign in again and reconnect Real-Time Notes.
+
+Images, metadata and updates come from hutao.dakang233.com. On first installation, check the Dakang233 Root CA fingerprint against the installation guide.
+
+## 2.0.2 Release
 
 This release adds a Windows 10 live tile for Real-time Notes, improves **game process detection and management**, makes Island's Catherine Redirect setting available to all users, and fixes a MiYouShe sign-in issue affecting some users.
 

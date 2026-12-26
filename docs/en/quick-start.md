@@ -5,11 +5,17 @@ category: [Functionality, Tutorial]
 comment: false
 icon: iconfont icon-launch
 order: 5
-description: Follow this quick start guide to quickly set up Snap Hutao Remastered.
+description: Snap.Hutao.Extended · Quick start
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!1797064093.png
 ---
 
 # Quick Start
+
+::: info Snap.Hutao.Extended
+[Snap.Hutao.Extended · Windows x64](/en/download)
+
+Use the Windows x64 installer and check for Dakang233 Root CA and publisher SnapHutaoExtended. On first launch, select a previous database or browse to a folder containing Userdata.db. Import creates a copy. Sign in again afterwards.
+:::
 
 Follow this quick start guide to quickly set up Snap Hutao Remastered.
 
@@ -36,46 +42,19 @@ Go to [**Download Page**](/en/download) to get the latest installer
 
 > **The January 2025 Windows update [KB5049981](https://support.microsoft.com/en-us/topic/january-14-2025-kb5049981-os-builds-19044-5371-and-19045-5371-12f3788f-6e7d-4524-8ab3-27d1666e0510) is a mandatory requirement for running Snap Hutao Remastered on Windows 10. It is included in Windows 10 Build 19045.5371 and later.**
 
-## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Download Snap Hutao Remastered
+## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Download Snap.Hutao.Extended
 
-### New Installation
+Get the x64 installer from the [download page](/en/download). Snap.Hutao.Extended installs alongside the original, Remastered and Snap.Furina.
 
-Get `Setup.exe` from the [download page](/en/download). If you need MSIX, check the release notes and assets on [GitHub Releases](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/releases/latest) and install a signed MSIX supplied by the project.
+::: warning Dakang233 Root CA
+The installer requests administrator access. Confirm only if you trust Dakang233 Root CA. Adding it to the local machine’s trusted root store affects all users of this computer. The code-signing publisher is SnapHutaoExtended.
 
-## Community-developed Derivative Versions
-
-From the power of the community!
-:::tabs 
-
-== Snap Hutao Remastered
-
-<div class="vp-card-container">
-<VPCard
-title="Snap Hutao Remastered"
-desc="A project that has redesigned advanced features"
-logo="/images/202312/github-mark.svg"
-link="https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered"
-background="rgba(155, 233, 168, 0.15)"
-/>
-</div>
-
-== Snap Hutao Original Fix
-<div class="vp-card-container">
-<VPCard
-title="Snap Hutao Original"
-desc="Presented by WDG"
-logo="/images/202312/github-mark.svg"
-link="https://github.com/wangdage12/Snap.Hutao"
-background="rgba(155, 233, 168, 0.15)"
-/>
-</div>
+SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
-If you are interested in making the Snap Hutao Remastered project better through your own efforts, you are welcome to [join us](development/join.md)!
+## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Update Snap.Hutao.Extended
 
-## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Update Snap Hutao Remastered
-
-The Setup edition supports in-app updates. To upgrade from the official 2.0.1 MSIX, install the signed 2.0.2 MSIX over your existing installation to keep your data. To switch to Setup, follow the [data migration guide](/en/advanced/msix-migration).
+Check for updates in the app or rerun the latest installer. Select an earlier installation on the data folder page during setup. Restarting replaces the current database and saves a backup as `Userdata.before-import-*.db`. Records are not merged. Sign in and set up Real-Time Notes again.
 
 ## <HopeIcon icon="iconfont icon-expansion" size="1.7rem" color="rgb(7, 163, 161)" /> Install Optional Components
 
@@ -172,7 +151,7 @@ You can try to repair missing components based on error messages, but the Snap H
 ---
 
 ::: warning
-The following troubleshooting applies to signed MSIX packages from the project. If the release has no signed MSIX, use `Setup.exe`.
+The following troubleshooting applies to signed MSIX packages from the project. If the release has no signed MSIX, use `Snap.Hutao.Extended.Deployment.exe`.
 :::
 
 ### My Computer Cannot Open MSIX Format Installation Package
@@ -184,7 +163,7 @@ Check if the system is missing App Installer.
 
 ### MSIX Installation Package Prompts `The Publisher Certificate of This Application Package Cannot Be Verified`
 
-Manually install the [SnapHutaoRemasteringProjectRootCA.cer](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/raw/main/SnapHutaoRemasteringProjectRootCA.cer) certificate to `Trusted Root Certification Authorities`.
+The installer requests administrator access. Confirm only if you trust Dakang233 Root CA. Adding it to the local machine’s trusted root store affects all users of this computer. The code-signing publisher is SnapHutaoExtended.
 
 ### MSIX Installation Package Prompts Group Policy Error or Requires a Developer License
 

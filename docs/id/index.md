@@ -2,15 +2,15 @@
 layout: home
 
 title: Beranda
-titleTemplate: Snap Hutao Remastered
+titleTemplate: Snap.Hutao.Extended
 
 hero:
-  name: Snap Hutao Remastered
+  name: Snap.Hutao.Extended
   text: Toolkit Serbaguna Open-source untuk Windows
   tagline: Fitur peluncur tingkat lanjut, ekspor riwayat permohonan, catatan waktu nyata, dan lainnya untuk pemain desktop.
   image:
     src: /assets/logo.png
-    alt: Snap Hutao Remastered
+    alt: Snap.Hutao.Extended
   actions:
     - theme: brand
       text: Mulai

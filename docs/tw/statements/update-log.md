@@ -9,7 +9,16 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 ---
 
 # 更新日誌
-## 2.0.2 Release<Badge text="最新版" type="tip" />
+
+## Snap.Hutao.Extended 2.1.3.0 <Badge text="最新版" type="tip" />
+
+Snap.Hutao.Extended 使用獨立的 Windows 套件，可與原版、Remastered 和 Snap.Furina 共存。
+
+首次執行時，可在資料夾頁面選取舊版資料庫匯入。原始檔案會保留，匯入後請重新登入並重新綁定即時便箋。
+
+用戶端會從 hutao.dakang233.com 取得圖片資源、中繼資料和更新。首次安裝時請依照安裝指南核對 Dakang233 Root CA 的指紋。
+
+## 2.0.2 Release
 
 本次更新新增 Windows 10 即時便箋動態磚，改善了**遊戲執行狀態偵測與處理程序管理**，向所有使用者開放 Island「凱瑟琳重新導向」，並修正部分使用者無法登入米遊社帳號的問題。
 

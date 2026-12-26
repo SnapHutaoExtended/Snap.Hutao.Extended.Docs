@@ -11,6 +11,10 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/statemen
 
 # ユーザー利用規約および法的声明
 
+::: info Snap.Hutao.Extended
+以下は上流プロジェクトのチームとサービスに関する原文です。Snap.Hutao.Extended は SnapHutaoExtended が独自に管理し、[hutao.dakang233.com](https://hutao.dakang233.com/) でサービスを提供しています。
+:::
+
 :::important
 本ページでは、タイトルと副題以外の翻訳版は提供していません。
 :::

@@ -5,11 +5,17 @@ category: [Functionality, Tutorial]
 comment: false
 icon: iconfont icon-launch
 order: 5
-description: Ikuti panduan mulai cepat ini untuk menyiapkan Snap Hutao dengan cepat.
+description: Snap.Hutao.Extended · Panduan singkat
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!1797064093.png
 ---
 
 # Mulai Cepat
+
+::: info Snap.Hutao.Extended
+[Snap.Hutao.Extended · Windows x64](/id/download)
+
+Gunakan penginstal Windows x64 dan periksa Dakang233 Root CA serta penerbit SnapHutaoExtended. Saat pertama kali dibuka, pilih basis data lama atau folder yang berisi Userdata.db. Impor membuat salinan. Masuk kembali setelahnya.
+:::
 
 Ikuti panduan mulai cepat ini untuk menyiapkan Snap Hutao dengan cepat.
 
@@ -36,46 +42,19 @@ Buka [**Halaman Unduhan**](/id/download) untuk mendapatkan pemasang terbaru
 
 > **Pembaruan Windows Januari 2025 [KB5049981](https://support.microsoft.com/en-us/topic/january-14-2025-kb5049981-os-builds-19044-5371-and-19045-5371-12f3788f-6e7d-4524-8ab3-27d1666e0510) adalah persyaratan wajib untuk menjalankan Snap Hutao di Windows 10. Ini termasuk dalam Windows 10 Build 19045.5371 dan yang lebih baru.**
 
-## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Unduh Snap Hutao
+## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Unduh Snap.Hutao.Extended
 
-### Instalasi Baru
+Unduh penginstal x64 dari [halaman unduhan](/id/download). Snap.Hutao.Extended dapat dipasang bersama versi asli, Remastered, dan Snap.Furina.
 
-Unduh `Setup.exe` dari [halaman unduhan](/id/download). Jika memerlukan MSIX, periksa catatan dan lampiran versi tersebut di [GitHub Releases](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/releases/latest), lalu gunakan MSIX bertanda tangan yang disediakan proyek.
+::: warning Dakang233 Root CA
+Penginstal meminta hak administrator. Konfirmasi hanya jika Anda memercayai Dakang233 Root CA. Sertifikat akar akan dipercaya untuk semua pengguna komputer ini. Penerbit penanda tangan kode adalah SnapHutaoExtended.
 
-## Versi Turunan yang Dikembangkan Komunitas
-
-Dari kekuatan komunitas!
-:::tabs 
-
-== Snap Hutao Remastered
-
-<div class="vp-card-container">
-<VPCard
-title="Snap Hutao Remastered"
-desc="Proyek yang telah mendesain ulang fitur-fitur canggih"
-logo="/images/202312/github-mark.svg"
-link="https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered"
-background="rgba(155, 233, 168, 0.15)"
-/>
-</div>
-
-== Snap Hutao Perbaikan Asli
-<div class="vp-card-container">
-<VPCard
-title="Snap Hutao Asli"
-desc="Disajikan oleh WDG"
-logo="/images/202312/github-mark.svg"
-link="https://github.com/wangdage12/Snap.Hutao"
-background="rgba(155, 233, 168, 0.15)"
-/>
-</div>
+SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
-Jika Anda tertarik untuk membuat proyek Snap Hutao Remastered menjadi lebih baik melalui usaha Anda sendiri, kami menyambut Anda untuk [bergabung dengan kami](development/join.md)!
+## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Perbarui Snap.Hutao.Extended
 
-## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Perbarui Snap Hutao
-
-Edisi Setup mendukung pembaruan dalam aplikasi. Untuk memperbarui MSIX resmi 2.0.1, instal MSIX 2.0.2 bertanda tangan di atas instalasi yang ada agar data tetap tersimpan. Untuk beralih ke Setup, ikuti [panduan migrasi data](/id/advanced/msix-migration).
+Periksa pembaruan di aplikasi atau jalankan penginstal terbaru. Pilih sumber data lama di halaman folder data saat pertama dibuka. Setelah dimulai ulang, basis data saat ini dicadangkan sebagai `Userdata.before-import-*.db` lalu diganti tanpa digabung. Masuk kembali dan atur ulang Catatan Waktu Nyata.
 
 ## <HopeIcon icon="iconfont icon-expansion" size="1.7rem" color="rgb(7, 163, 161)" /> Instal Komponen Opsional
 
@@ -172,7 +151,7 @@ Anda bisa mencoba memperbaiki komponen yang hilang berdasarkan pesan kesalahan, 
 ---
 
 ::: warning
-Langkah berikut berlaku untuk MSIX bertanda tangan yang disediakan proyek. Jika rilis tersebut tidak menyertakan MSIX bertanda tangan, gunakan `Setup.exe`.
+Langkah berikut berlaku untuk MSIX bertanda tangan yang disediakan proyek. Jika rilis tersebut tidak menyertakan MSIX bertanda tangan, gunakan `Snap.Hutao.Extended.Deployment.exe`.
 :::
 
 ### Komputer Saya Tidak Bisa Membuka Paket Instalasi Format MSIX
@@ -184,7 +163,7 @@ Periksa apakah sistem kehilangan App Installer.
 
 ### Paket Instalasi MSIX Memberi Tahu `Sertifikat Penerbit Paket Aplikasi Ini Tidak Dapat Diverifikasi`
 
-Instal sertifikat [SnapHutaoRemasteringProjectRootCA.cer](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/raw/main/SnapHutaoRemasteringProjectRootCA.cer) secara manual ke `Trusted Root Certification Authorities`.
+Penginstal meminta hak administrator. Konfirmasi hanya jika Anda memercayai Dakang233 Root CA. Sertifikat akar akan dipercaya untuk semua pengguna komputer ini. Penerbit penanda tangan kode adalah SnapHutaoExtended.
 
 ### Paket Instalasi MSIX Memberi Tahu Kesalahan Kebijakan Grup atau Memerlukan Lisensi Pengembang
 

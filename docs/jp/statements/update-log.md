@@ -9,7 +9,16 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 ---
 
 # 更新ログ
-## 2.0.2 Release<Badge text="最新版" type="tip" />
+
+## Snap.Hutao.Extended 2.1.3.0 <Badge text="最新版" type="tip" />
+
+Snap.Hutao.Extended は独立した Windows パッケージです。オリジナル版、Remastered、Snap.Furina と併用できます。
+
+初回起動時のデータフォルダー画面で、旧版のデータベースを選んで取り込めます。元のファイルはそのまま残ります。取り込み後は再度ログインし、リアルタイムノートを再連携してください。
+
+画像、メタデータ、更新ファイルは hutao.dakang233.com から取得します。初回インストール時にはガイドに記載された Dakang233 Root CA のフィンガープリントを照合してください。
+
+## 2.0.2 Release
 
 このリリースでは、Windows 10 の便利メモ用ライブタイルを追加し、**ゲームの実行状態の検出とプロセス管理**を改善しました。Island のキャサリンへのリダイレクトをすべてのユーザーに公開し、一部のユーザーが米游社（MiYouShe）にログインできない問題も修正しました。
 

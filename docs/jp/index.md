@@ -2,15 +2,15 @@
 layout: home
 
 title: ホーム
-titleTemplate: Snap Hutao Remastered
+titleTemplate: Snap.Hutao.Extended
 
 hero:
-  name: Snap Hutao Remastered
+  name: Snap.Hutao.Extended
   text: Windows向けオープンソース多機能ツールボックス
   tagline: 高度なランチャー、祈願記録の出力、リアルタイムノートなど、PCプレイヤーの体験を全面的に向上させます。
   image:
     src: /assets/logo.png
-    alt: Snap Hutao Remastered
+    alt: Snap.Hutao.Extended
   actions:
     - theme: brand
       text: はじめる

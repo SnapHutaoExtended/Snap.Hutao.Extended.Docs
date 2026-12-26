@@ -11,6 +11,10 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/statemen
 
 # 用戶使用協議和法律聲明
 
+::: info Snap.Hutao.Extended
+下文保留上游專案的原始說明，所述團隊及服務屬於上游。Snap.Hutao.Extended 由 SnapHutaoExtended 獨立維護，服務位於 [hutao.dakang233.com](https://hutao.dakang233.com/)。
+:::
+
 ## 總則
 
 - 本“用戶使用協議和法律聲明”（以下簡稱“條款”或“使用協議”）適用於 [SnapHutaoRemasteringProject 開發團隊](https://github.com/SnapHutaoRemasteringProject)（以下簡稱“本團隊”或“我方”）開發的全部軟件作品、各開發項目的官方網站、附屬的自媒體賬號等。

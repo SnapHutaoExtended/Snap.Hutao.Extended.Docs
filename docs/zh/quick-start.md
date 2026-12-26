@@ -5,11 +5,17 @@ category: [功能, 教程]
 comment: false
 icon: iconfont icon-launch
 order: 5
-description: 遵循这篇快速开始文档，你将可以快速地将 胡桃重制版 设置为可用状态。
+description: Snap.Hutao.Extended · 快速开始
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!1797064093.png
 ---
 
 # 快速开始
+
+::: info Snap.Hutao.Extended
+[Snap.Hutao.Extended · Windows x64](/zh/download)
+
+选择 Windows x64 安装器，确认 Dakang233 Root CA 和发布者 SnapHutaoExtended。首次启动时，可在数据目录页选择旧版数据库，或手动指定包含 Userdata.db 的文件夹。导入会创建副本，登录信息需重新填写。
+:::
 
 遵循这篇快速开始文档，你将可以快速地将胡桃工具箱设置为可用状态。
 
@@ -36,46 +42,19 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 
 > **2025年1月发布的 Windows [KB5049981](https://support.microsoft.com/en-us/topic/january-14-2025-kb5049981-os-builds-19044-5371-and-19045-5371-12f3788f-6e7d-4524-8ab3-27d1666e0510) 补丁是在 Windows 10 平台运行 Snap Hutao 的必要条件，其已包含在 Windows 10 Build 19045.5371 及更高版本中。**
 
-## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> 下载胡桃工具箱
+## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> 下载Snap.Hutao.Extended
 
-### 全新安装
+从[下载页](/zh/download)获取 x64 安装器。Snap.Hutao.Extended 可以和原版、Remastered、Snap.Furina 并存。
 
-推荐通过 [下载页面](/zh/download) 获取 `Setup.exe`。如需 MSIX，请查看 [GitHub Releases](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/releases/latest) 中该版本的发布说明和附件，仅安装由项目提供的已签名 MSIX。
+::: warning Dakang233 Root CA
+安装器会请求管理员权限。只有在你信任 Dakang233 Root CA 时才确认。该根证书会加入本机受信任的根证书颁发机构，影响这台电脑上的所有用户。代码签名发布者为 SnapHutaoExtended。
 
-## 二次开发衍生版本
-
-来自社区力量！
-:::tabs 
-
-== Snap Hutao Remastered
-
-<div class="vp-card-container">
-<VPCard
-title="Snap Hutao Remastered"
-desc="重做了高级功能的项目"
-logo="/images/202312/github-mark.svg"
-link="https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered"
-background="rgba(155, 233, 168, 0.15)"
-/>
-</div>
-
-== Snap Hutao 原版修复
-<div class="vp-card-container">
-<VPCard
-title="Snap Hutao 原版"
-desc="WDG 呈现"
-logo="/images/202312/github-mark.svg"
-link="https://github.com/wangdage12/Snap.Hutao"
-background="rgba(155, 233, 168, 0.15)"
-/>
-</div>
+SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
-如果你有兴趣通过你的力量让 Snap Hutao Remastered 项目变得更好，欢迎[加入我们](development/join.md)！
+## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> 更新Snap.Hutao.Extended
 
-## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> 更新胡桃工具箱
-
-Setup 版可通过应用内更新。从正式版 MSIX 2.0.1 升级时，可直接安装已签名的 2.0.2 MSIX，保留原有数据。切换到 Setup 版时，请先查看[数据迁移指南](/zh/advanced/msix-migration)。
+在应用内检查更新，或重新运行最新安装器。首次启动时可从数据目录页导入旧数据。重启后替换当前数据库并备份为 `Userdata.before-import-*.db`，记录不会合并。请重新登录并设置实时便笺。
 
 ## <HopeIcon icon="iconfont icon-expansion" size="1.7rem" color="rgb(7, 163, 161)" /> 安装可选组件
 
@@ -172,7 +151,7 @@ HoYoLAB 默认阻止中国大陆网络连接。
 ---
 
 ::: warning
-以下故障排查仅适用于从项目发布渠道获取的已签名 MSIX。若该版本未提供已签名 MSIX，请使用 `Setup.exe`。
+以下故障排查仅适用于从项目发布渠道获取的已签名 MSIX。若该版本未提供已签名 MSIX，请使用 `Snap.Hutao.Extended.Deployment.exe`。
 :::
 
 ### 我的计算机无法打开 MSIX 格式的安装包
@@ -184,7 +163,7 @@ HoYoLAB 默认阻止中国大陆网络连接。
 
 ### MSIX 安装包提示 `无法验证此应用包的发布者证书`
 
-手动安装 [SnapHutaoRemasteringProjectRootCA.cer](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/raw/main/SnapHutaoRemasteringProjectRootCA.cer) 证书到 `可信任的根证书授权机构`（或遵循视频安装步骤）。
+安装器会请求管理员权限。只有在你信任 Dakang233 Root CA 时才确认。该根证书会加入本机受信任的根证书颁发机构，影响这台电脑上的所有用户。代码签名发布者为 SnapHutaoExtended。
 
 ### MSIX 安装包提示组策略错误或需要开发者许可证
 

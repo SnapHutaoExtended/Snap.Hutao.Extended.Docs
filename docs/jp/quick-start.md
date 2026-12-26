@@ -5,11 +5,17 @@ category: [機能, チュートリアル]
 comment: false
 icon: iconfont icon-launch
 order: 5
-description: このクイックスタートドキュメントに従うことで、Snap Hutaoを素早く利用可能な状態に設定できます。
+description: Snap.Hutao.Extended · クイックスタート
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!1797064093.png
 ---
 
 # クイックスタート
+
+::: info Snap.Hutao.Extended
+[Snap.Hutao.Extended · Windows x64](/jp/download)
+
+Windows x64 用インストーラーで Dakang233 Root CA と発行元 SnapHutaoExtended を確認します。初回起動時に旧版のデータベース、または Userdata.db があるフォルダーを選択できます。コピーの取り込み後に再度ログインしてください。
+:::
 
 ::: important
 この翻訳はGoogle Geminiモデルによって作成されたものであり、PRによる修正を歓迎します。
@@ -40,46 +46,19 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 
 > **2025年1月のWindows更新プログラム [KB5049981](https://support.microsoft.com/en-us/topic/january-14-2025-kb5049981-os-builds-19044-5371-and-19045-5371-12f3788f-6e7d-4524-8ab3-27d1666e0510) は、Windows 10上でSnap Hutaoを実行するための必須条件です。これはBuild 19045.5371以降に含まれています。**
 
-## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Snap Hutao のダウンロード
+## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Snap.Hutao.Extended のダウンロード
 
-### 新規インストール
+[ダウンロードページ](/jp/download)から x64 インストーラーを入手してください。Snap.Hutao.Extended は原版、Remastered、Snap.Furina と併用できます。
 
-[ダウンロードページ](/jp/download)から `Setup.exe` を入手できます。MSIX が必要な場合は、[GitHub Releases](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/releases/latest) のリリースノートと添付ファイルを確認し、プロジェクトが配布する署名済み MSIX を使用してください。
+::: warning Dakang233 Root CA
+管理者権限が必要です。Dakang233 Root CA を信頼する場合のみ承認してください。ローカルコンピューターの信頼されたルート証明書ストアに追加され、すべてのユーザーに影響します。コード署名の発行元は SnapHutaoExtended です。
 
-## コミュニティ開発の派生バージョン
-
-コミュニティの力から！
-:::tabs 
-
-== Snap Hutao Remastered
-
-<div class="vp-card-container">
-<VPCard
-title="Snap Hutao Remastered"
-desc="高度な機能を再設計したプロジェクト"
-logo="/images/202312/github-mark.svg"
-link="https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered"
-background="rgba(155, 233, 168, 0.15)"
-/>
-</div>
-
-== Snap Hutao オリジナル修正
-<div class="vp-card-container">
-<VPCard
-title="Snap Hutao オリジナル"
-desc="WDG 提供"
-logo="/images/202312/github-mark.svg"
-link="https://github.com/wangdage12/Snap.Hutao"
-background="rgba(155, 233, 168, 0.15)"
-/>
-</div>
+SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
-もしあなたの力で Snap Hutao プロジェクトをより良くすることに興味がある場合は、ぜひ[ご参加ください](development/join.md)！
+## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Snap.Hutao.Extended のアップデート
 
-## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Snap Hutao のアップデート
-
-Setup 版はアプリ内で更新できます。正式版 MSIX 2.0.1 からは、署名済みの 2.0.2 MSIX を上書きインストールすると既存のデータを引き継げます。Setup 版へ切り替える場合は[データ移行ガイド](/jp/advanced/msix-migration)を参照してください。
+アプリ内で更新を確認するか、最新のインストーラーを実行してください。初回起動時にデータフォルダー画面で旧データを選択します。再起動時に現在のデータベースは `Userdata.before-import-*.db` に保存され、統合せずに置き換えられます。再ログインし、リアルタイムノートを再設定してください。
 
 ## <HopeIcon icon="iconfont icon-expansion" size="1.7rem" color="rgb(7, 163, 161)" /> オプションコンポーネントのインストール
 
@@ -176,7 +155,7 @@ Cookie 情報を適切に保管し、アカウントのリスクを回避して�
 ---
 
 ::: warning
-以下の対処方法は、プロジェクトが配布する署名済み MSIX が対象です。署名済み MSIX が提供されていない場合は `Setup.exe` を使用してください。
+以下の対処方法は、プロジェクトが配布する署名済み MSIX が対象です。署名済み MSIX が提供されていない場合は `Snap.Hutao.Extended.Deployment.exe` を使用してください。
 :::
 
 ### コンピューターで MSIX 形式のインストールパッケージを開くことができません
@@ -188,7 +167,7 @@ Cookie 情報を適切に保管し、アカウントのリスクを回避して�
 
 ### MSIX インストールパッケージに「このアプリパッケージの発行元証明書を検証できません」と表示されます
 
-[SnapHutaoRemasteringProjectRootCA.cer](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/raw/main/SnapHutaoRemasteringProjectRootCA.cer) 証明書を `信頼されたルート証明機関` に手動でインストールします。
+管理者権限が必要です。Dakang233 Root CA を信頼する場合のみ承認してください。ローカルコンピューターの信頼されたルート証明書ストアに追加され、すべてのユーザーに影響します。コード署名の発行元は SnapHutaoExtended です。
 
 ### MSIX インストールパッケージにグループポリシーエラーまたは開発者ライセンスが必要と表示されます
 

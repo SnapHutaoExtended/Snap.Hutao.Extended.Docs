@@ -10,6 +10,10 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Data Pengguna dan Pemberitahuan Privasi
 
+::: info Snap.Hutao.Extended
+Teks di bawah menjelaskan proyek asal dan layanannya. SnapHutaoExtended mengelola Snap.Hutao.Extended secara mandiri di [hutao.dakang233.com](https://hutao.dakang233.com/).
+:::
+
 Snap Hutao berkomitmen untuk melindungi privasi dan keamanan data pengguna. Berikut adalah informasi detail mengenai penanganan data pengguna dan hak privasi kami.
 
 ## Data Informasi Pribadi

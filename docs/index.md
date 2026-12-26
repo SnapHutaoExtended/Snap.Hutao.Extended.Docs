@@ -1,8 +1,8 @@
 ---
 layout: home
 hero:
-  name: Snap Hutao Remastered
-  text: 胡桃重制版
+  name: Snap.Hutao.Extended
+  text: 文档 · Documentation
   tagline: 重定向中...  Redirecting...
 ---
 
@@ -14,7 +14,8 @@ const { site } = useData()
 const router = useRouter()
 
 onMounted(() => {
-  const lang = navigator.language.split('-')[0]
+  const language = navigator.language.toLowerCase()
+  const lang = /^zh-(tw|hk|mo|hant)/.test(language) ? 'tw' : language.startsWith('ja') ? 'jp' : language.split('-')[0]
   const supportedLangs = ['zh', 'en', 'ru', 'id', 'jp', 'tw']
   const targetLang = supportedLangs.includes(lang) ? lang : 'zh'
   
@@ -26,5 +27,3 @@ onMounted(() => {
   }
 })
 </script>
-
-<meta name="algolia-site-verification"  content="E74D0D0EDA48B6B3" />

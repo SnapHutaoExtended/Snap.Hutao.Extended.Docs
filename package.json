@@ -1,7 +1,7 @@
 {
-  "name": "snap.hutao.remastered.docs",
+  "name": "snap.hutao.extended.docs",
   "version": "2.0.0",
-  "description": "Documents site for Snap Hutao Remastered project",
+  "description": "Documentation for Snap.Hutao.Extended",
   "license": "MIT",
   "type": "module",
   "scripts": {

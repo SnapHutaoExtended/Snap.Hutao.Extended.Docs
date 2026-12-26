@@ -1,8 +1,6 @@
-﻿# Snap.Hutao.Docs-Remastered
+# Snap.Hutao.Extended.Docs
 
-This repository contains the documentation for the [Snap Hutao Remastered project](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered). You can view the live documentation at [hutaorp.org](https://hutaorp.org/).
-
-We welcome contributions to our documentation! If you're interested in helping with translations, please check our [Localization Guide](/i18n.html).
+The [documentation site](https://hutao.dakang233.com/docs/) covers Snap.Hutao.Extended. It builds on [Snap Hutao Remastered Docs](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs). The upstream terms and privacy notices are preserved with attribution. The client uses language-neutral links for [terms](https://hutao.dakang233.com/docs/statements/tos.html), [privacy](https://hutao.dakang233.com/docs/statements/privacy-notice.html) and [feedback](https://hutao.dakang233.com/docs/statements/bug-report.html).
 
 ## How to Run Locally
 
@@ -18,13 +16,13 @@ Once the prerequisites are met, follow these steps:
 1.  **Clone the Repository:**
     Open your terminal or command prompt and run the following command to clone this project to your local machine:
     ```bash
-    git clone https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs.git
+    git clone https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs.git
     ```
     You can also click the "Code" button on the GitHub page and select any option you prefer to clone the repository.
 
 2.  **Navigate to the Project Directory:**
     ```bash
-    cd Snap.Hutao.Remastered.Docs
+    cd Snap.Hutao.Extended.Docs
     ```
 
 3.  **Install Dependencies:**
@@ -44,11 +42,11 @@ After the setup is complete, you can start the local development server:
     pnpm run docs:dev
     ```
 2.  **View the Documentation:**
-    The server will start, and you can access the local documentation by opening your browser and navigating to `http://localhost:5173`. The site will automatically update as you make changes to the source files.
+    The server will start, and you can access the local documentation by opening your browser and navigating to `http://localhost:5173/docs/`. The site will automatically update as you make changes to the source files.
 
-## Good news
+## Publishing
 
-The Snap Hutao Remastered documentation is now build with vitepress from vuepress!
+Run `pnpm run docs:build` and deploy the contents of `docs/dist/` under `wwwroot/docs/` in the Extended server. The site uses the `/docs/` base path. The server handles language redirects and extensionless URLs. Download links use its Extended installer feed.
 
 ## Localization and catalog generation
 

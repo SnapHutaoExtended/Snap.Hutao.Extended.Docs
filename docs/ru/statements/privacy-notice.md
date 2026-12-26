@@ -10,6 +10,10 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/statemen
 
 # Пользовательские данные и права конфиденциальности
 
+::: info Snap.Hutao.Extended
+Ниже приведён исходный текст о команде и сервисах вышестоящего проекта. SnapHutaoExtended самостоятельно поддерживает Snap.Hutao.Extended и сервисы на [hutao.dakang233.com](https://hutao.dakang233.com/).
+:::
+
 ::: important
 Это перевод, выполненный моделью Google Gemini. Мы приветствуем исправления через Pull Request.
 :::

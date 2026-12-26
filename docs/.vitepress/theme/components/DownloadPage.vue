@@ -18,7 +18,7 @@
     <div class="download-status-card" role="note">
       <p>{{ t('channel_notice') }}</p>
       <p class="direct-link-hint">
-        <a href="https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/releases/latest" target="_blank" rel="noopener noreferrer">{{ t('releases_link') }}</a>
+        <a href="https://hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller" target="_blank" rel="noopener noreferrer">{{ t('releases_link') }}</a>
       </p>
     </div>
 
@@ -190,17 +190,17 @@ function isBrowser(mirror: Mirror): boolean {
 // Locale detection
 const locale = computed(() => {
   const path = route.path || ''
-  const match = path.match(/^\/(zh|en|id|jp|ru|tw)\//)
+  const match = path.match(/^\/docs\/(zh|en|id|jp|ru|tw)\//)
   return match ? match[1] : 'zh'
 })
 
 // Localization
 const messages: Record<string, Record<string, string>> = {
   zh: {
-    title: '感谢您下载 Snap.Hutao.Remastered',
-    subtitle: '开源 | 免费 | 为 Windows 打造的胡桃工具箱重制版',
-    channel_notice: '此页面自动下载 Setup.exe 安装程序。',
-    releases_link: 'GitHub 发布页',
+    title: '感谢您下载 Snap.Hutao.Extended',
+    subtitle: 'Windows x64 · Dakang233 Root CA',
+    channel_notice: '此页面自动下载 Snap.Hutao.Extended.Deployment.exe 安装程序。',
+    releases_link: 'Windows App Installer',
     checking: '正在获取最新版本信息...',
     error: '获取版本信息失败',
     retry: '重试',
@@ -218,10 +218,10 @@ const messages: Record<string, Record<string, string>> = {
     browser: '浏览器',
   },
   en: {
-    title: 'Thank you for downloading Snap.Hutao.Remastered',
-    subtitle: 'Open Source | Free | Hutao Toolbox Remastered for Windows',
-    channel_notice: 'This page automatically downloads the Setup.exe installer.',
-    releases_link: 'GitHub Releases',
+    title: 'Thank you for downloading Snap.Hutao.Extended',
+    subtitle: 'Windows x64 · Dakang233 Root CA',
+    channel_notice: 'This page automatically downloads the Snap.Hutao.Extended.Deployment.exe installer.',
+    releases_link: 'Windows App Installer',
     checking: 'Checking for the latest version...',
     error: 'Failed to get version information',
     retry: 'Retry',
@@ -239,10 +239,10 @@ const messages: Record<string, Record<string, string>> = {
     browser: 'Browser',
   },
   id: {
-    title: 'Terima kasih telah mengunduh Snap.Hutao.Remastered',
-    subtitle: 'Sumber Terbuka | Gratis | Toolkit untuk Windows',
-    channel_notice: 'Halaman ini otomatis mengunduh penginstal Setup.exe.',
-    releases_link: 'GitHub Releases',
+    title: 'Terima kasih telah mengunduh Snap.Hutao.Extended',
+    subtitle: 'Windows x64 · Dakang233 Root CA',
+    channel_notice: 'Halaman ini otomatis mengunduh penginstal Snap.Hutao.Extended.Deployment.exe.',
+    releases_link: 'Windows App Installer',
     checking: 'Memeriksa versi terbaru...',
     error: 'Gagal mendapatkan informasi versi',
     retry: 'Coba lagi',
@@ -260,10 +260,10 @@ const messages: Record<string, Record<string, string>> = {
     browser: 'Peramban',
   },
   jp: {
-    title: 'Snap.Hutao.Remastered をダウンロードいただきありがとうございます',
-    subtitle: 'オープンソース | 無料 | Windows向け多機能ツールボックス',
-    channel_notice: 'このページでは Setup.exe インストーラーを自動でダウンロードします。',
-    releases_link: 'GitHub のリリースページ',
+    title: 'Snap.Hutao.Extended をダウンロードいただきありがとうございます',
+    subtitle: 'Windows x64 · Dakang233 Root CA',
+    channel_notice: 'このページでは Snap.Hutao.Extended.Deployment.exe インストーラーを自動でダウンロードします。',
+    releases_link: 'Windows App Installer',
     checking: '最新バージョンを確認中...',
     error: 'バージョン情報の取得に失敗しました',
     retry: '再試行',
@@ -281,10 +281,10 @@ const messages: Record<string, Record<string, string>> = {
     browser: 'ブラウザ',
   },
   ru: {
-    title: 'Спасибо за скачивание Snap.Hutao.Remastered',
-    subtitle: 'Открытый исходный код | Бесплатно | Инструментарий для Windows',
-    channel_notice: 'Эта страница автоматически загружает установщик Setup.exe.',
-    releases_link: 'Выпуски на GitHub',
+    title: 'Спасибо за скачивание Snap.Hutao.Extended',
+    subtitle: 'Windows x64 · Dakang233 Root CA',
+    channel_notice: 'Эта страница автоматически загружает установщик Snap.Hutao.Extended.Deployment.exe.',
+    releases_link: 'Windows App Installer',
     checking: 'Получение информации о последней версии...',
     error: 'Не удалось получить информацию о версии',
     retry: 'Повторить',
@@ -302,10 +302,10 @@ const messages: Record<string, Record<string, string>> = {
     browser: 'Браузер',
   },
   tw: {
-    title: '感謝您下載 Snap.Hutao.Remastered',
-    subtitle: '開源 | 免費 | 為 Windows 打造的胡桃工具箱重製版',
-    channel_notice: '本頁會自動下載 Setup.exe 安裝程式。',
-    releases_link: 'GitHub 發佈頁面',
+    title: '感謝您下載 Snap.Hutao.Extended',
+    subtitle: 'Windows x64 · Dakang233 Root CA',
+    channel_notice: '本頁會自動下載 Snap.Hutao.Extended.Deployment.exe 安裝程式。',
+    releases_link: 'Windows App Installer',
     checking: '正在獲取最新版本資訊...',
     error: '獲取版本資訊失敗',
     retry: '重試',
@@ -328,18 +328,6 @@ function t(key: string): string {
   return (messages[locale.value] || messages.zh)[key] || key
 }
 
-// API URL
-function getApiUrl(): string {
-  if (typeof window === 'undefined') return 'https://api.snaphutaorp.org/patch/hutao?type=Installer'
-  const hostname = window.location.hostname
-  if (hostname === 'hutaorp.org' || hostname.endsWith('.hutaorp.org') ||
-      hostname === 'snap.hutaorp.org' || hostname.endsWith('.snap.hutaorp.org')) {
-    return 'https://api.hutaorp.org/patch/hutao?type=Installer'
-  }
-  return 'https://api.snaphutaorp.org/patch/hutao?type=Installer'
-}
-
-// Direct download URL (R2 mirror)
 const directUrl = computed(() => {
   if (!data.value) return '#'
   const direct = data.value.mirrors?.find(m => isDirect(m))
@@ -361,7 +349,7 @@ async function fetchData() {
   data.value = null
 
   try {
-    const url = getApiUrl()
+    const url = '/patch/hutao?type=installer&channel=extended'
     const response = await fetch(url, { cache: 'no-store' })
     if (!response.ok) throw new Error(`HTTP ${response.status}`)
     const json: ApiResponse = await response.json()

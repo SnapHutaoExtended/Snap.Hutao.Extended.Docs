@@ -10,7 +10,16 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 ---
 
 # Log Pembaruan
-## 2.0.2 Release<Badge text="Terbaru" type="tip" />
+
+## Snap.Hutao.Extended 2.1.3.0 <Badge text="Terbaru" type="tip" />
+
+Snap.Hutao.Extended memiliki paket Windows tersendiri dan dapat dipasang bersama versi asli, Remastered, dan Snap.Furina.
+
+Saat pertama kali membuka aplikasi, pilih basis data lama di halaman folder data untuk mengimpornya. Berkas asli tetap tersimpan. Setelah impor, masuk kembali dan hubungkan kembali Catatan Real-Time.
+
+Gambar, metadata, dan pembaruan diunduh dari hutao.dakang233.com. Saat pertama kali memasang aplikasi, cocokkan sidik jari Dakang233 Root CA dengan panduan instalasi.
+
+## 2.0.2 Release
 
 Rilis ini menambahkan ubin aktif Catatan Real-time untuk Windows 10, meningkatkan **deteksi status dan pengelolaan proses game**, membuka pengaturan Island Catherine Redirect untuk semua pengguna, serta memperbaiki masalah masuk ke MiYouShe yang dialami sebagian pengguna.
 

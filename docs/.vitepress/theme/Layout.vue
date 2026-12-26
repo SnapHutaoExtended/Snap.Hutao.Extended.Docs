@@ -3,7 +3,6 @@ import DefaultTheme from 'vitepress/theme'
 import { useData, useRoute } from 'vitepress'
 import { nextTick, provide, onMounted, watch } from 'vue'
 import mediumZoom from 'medium-zoom'
-import HeroSponsors from '../components/HeroSponsors.vue'
 
 const { isDark } = useData()
 const route = useRoute()
@@ -37,7 +36,7 @@ const handleRedirect = () => {
   if (typeof window === 'undefined') return
 
   const path = window.location.pathname
-  const base = '/'
+  const base = import.meta.env.BASE_URL
   const supportedLangs = ['zh', 'en', 'ru', 'id', 'jp', 'tw']
 
   const detectTargetLang = () => {
@@ -45,7 +44,7 @@ const handleRedirect = () => {
     if (raw.startsWith('ja')) return 'jp'
     if (raw.startsWith('zh')) {
       // zh-hk/zh-tw/zh-mo -> tw
-      if (raw.includes('-tw') || raw.includes('-hk') || raw.includes('-mo')) return 'tw'
+      if (raw.includes('-hant') || raw.includes('-tw') || raw.includes('-hk') || raw.includes('-mo')) return 'tw'
       return 'zh'
     }
     const primary = raw.split('-')[0]
@@ -97,11 +96,7 @@ watch(
 </script>
 
 <template>
-  <DefaultTheme.Layout>
-    <template #home-hero-actions-after>
-      <HeroSponsors v-if="route.path !== '/'" />
-    </template>
-  </DefaultTheme.Layout>
+  <DefaultTheme.Layout />
 </template>
 
 <style>
