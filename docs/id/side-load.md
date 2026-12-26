@@ -1,5 +1,5 @@
 # Instalasi MSIX
 
-Unduh `Setup.exe` dari [halaman unduhan](/id/download). Jika memerlukan MSIX, periksa catatan dan lampiran versi tersebut di [GitHub Releases](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/releases/latest), lalu gunakan MSIX bertanda tangan yang disediakan proyek.
+Unduh penginstal Snap.Hutao.Extended yang telah ditandatangani dari [halaman unduhan](/id/download). Untuk memasang melalui Windows, gunakan [App Installer](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller).
 
 Untuk pemasangan atau pembaruan versi terbaru, lihat [Panduan Awal](/id/quick-start).

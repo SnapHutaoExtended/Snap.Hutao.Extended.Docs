@@ -10,7 +10,15 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # 更新ログ
 
-## Snap.Hutao.Extended 2.1.4.0 <Badge text="最新版" type="tip" />
+## Snap.Hutao.Extended 2.1.6.0 <Badge text="最新版" type="tip" />
+
+アプリのパッケージや初回起動時の画像をダウンロード中に接続が切れた場合、自動で再試行します。サーバーでファイルに変更がないことを確認できれば、中断した位置から再開します。インストーラーや初期設定画面は開いたままにしてください。
+
+## Snap.Hutao.Extended 2.1.5.0
+
+インストーラー、初回起動用のリソース、画像、更新ファイルは static-hutao.dakang233.com からダウンロードします。メタデータは選択した言語の分を取得し、失敗した場合は GitHub から同期します。ドキュメントは [docs.hutao.dakang233.com](https://docs.hutao.dakang233.com/jp/) に移行しました。
+
+## Snap.Hutao.Extended 2.1.4.0
 
 ゲームのパスが未設定の場合、ホームの起動カードにパスの選択を促す案内が表示されます。ログインやキャラクターの選択が必要な場合は、チェックインカードに手順が表示されます。
 

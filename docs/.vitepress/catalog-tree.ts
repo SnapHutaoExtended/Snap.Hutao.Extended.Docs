@@ -295,7 +295,7 @@ export const catalogTrees = {
           "path": "zh/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.4.0",
+          "title": "Snap.Hutao.Extended 2.1.6.0",
           "path": "zh/statements/latest"
         },
         "privacy-notice": {
@@ -621,7 +621,7 @@ export const catalogTrees = {
           "path": "en/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.4.0",
+          "title": "Snap.Hutao.Extended 2.1.6.0",
           "path": "en/statements/latest"
         },
         "privacy-notice": {
@@ -955,7 +955,7 @@ export const catalogTrees = {
           "path": "ru/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.4.0",
+          "title": "Snap.Hutao.Extended 2.1.6.0",
           "path": "ru/statements/latest"
         },
         "privacy-notice": {
@@ -1285,7 +1285,7 @@ export const catalogTrees = {
           "path": "id/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.4.0",
+          "title": "Snap.Hutao.Extended 2.1.6.0",
           "path": "id/statements/latest"
         },
         "privacy-notice": {
@@ -1611,7 +1611,7 @@ export const catalogTrees = {
           "path": "jp/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.4.0",
+          "title": "Snap.Hutao.Extended 2.1.6.0",
           "path": "jp/statements/latest"
         },
         "privacy-notice": {
@@ -1933,7 +1933,7 @@ export const catalogTrees = {
           "path": "tw/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.4.0",
+          "title": "Snap.Hutao.Extended 2.1.6.0",
           "path": "tw/statements/latest"
         },
         "privacy-notice": {

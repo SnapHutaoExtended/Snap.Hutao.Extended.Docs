@@ -1,6 +1,10 @@
 # Snap.Hutao.Extended.Docs
 
-The [documentation site](https://hutao.dakang233.com/docs/) covers Snap.Hutao.Extended. It builds on [Snap Hutao Remastered Docs](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs). The upstream terms and privacy notices are preserved with attribution. The client uses language-neutral links for [terms](https://hutao.dakang233.com/docs/statements/tos.html), [privacy](https://hutao.dakang233.com/docs/statements/privacy-notice.html) and [feedback](https://hutao.dakang233.com/docs/statements/bug-report.html).
+The [documentation site](https://docs.hutao.dakang233.com/) covers Snap.Hutao.Extended. It builds on [Snap Hutao Remastered Docs](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs). The upstream terms and privacy notices are preserved with attribution. The client uses language-neutral links for [terms](https://docs.hutao.dakang233.com/statements/tos.html), [privacy](https://docs.hutao.dakang233.com/statements/privacy-notice.html) and [feedback](https://docs.hutao.dakang233.com/statements/bug-report.html).
+
+## Windows downloads
+
+The download page reads the installation feed from R2. The [GitHub Releases link](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest) also works while the feed is unavailable. When publishing a mirrored build, update the release tag, signed installer filename and SHA-256 in `docs/.vitepress/theme/components/DownloadPage.vue` after comparing the two published files. The direct mirror button appears only for the matching file. Run `corepack pnpm lint` and `corepack pnpm docs:build` before publishing the output to the Pages repository.
 
 ## How to Run Locally
 
@@ -42,11 +46,11 @@ After the setup is complete, you can start the local development server:
     pnpm run docs:dev
     ```
 2.  **View the Documentation:**
-    The server will start, and you can access the local documentation by opening your browser and navigating to `http://localhost:5173/docs/`. The site will automatically update as you make changes to the source files.
+    The server will start, and you can access the local documentation by opening your browser and navigating to `http://localhost:5173/`. The site will automatically update as you make changes to the source files.
 
 ## Publishing
 
-Run `pnpm run docs:build` and deploy the contents of `docs/dist/` under `wwwroot/docs/` in the Extended server. The site uses the `/docs/` base path. The server handles language redirects and extensionless URLs. Download links use its Extended installer feed.
+Run `pnpm run docs:build`. Publish only the generated `docs/dist/` tree including `CNAME` and `.nojekyll` to the root of the `main` branch of [the public Pages repository](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Pages). The build emits language-neutral HTML entry points for desktop links. The download widget reads the [installer manifest](https://static-hutao.dakang233.com/patch/installer.json) directly from R2. The private source tree and its Git history stay outside the Pages repository.
 
 ## Localization and catalog generation
 

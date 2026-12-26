@@ -10,7 +10,15 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # 更新日志
 
-## Snap.Hutao.Extended 2.1.4.0 <Badge text="最新版" type="tip" />
+## Snap.Hutao.Extended 2.1.6.0 <Badge text="最新版" type="tip" />
+
+如果安装器下载应用包或首次启动下载图片时网络中断，程序会自动重试。服务器确认文件未更改后，从上次中断的位置继续。请保持安装器或启动向导开启。
+
+## Snap.Hutao.Extended 2.1.5.0
+
+安装包、首启资源、图片和更新从 static-hutao.dakang233.com 下载。元数据优先按所选语言下载，失败时通过 GitHub 同步。文档已迁至 [docs.hutao.dakang233.com](https://docs.hutao.dakang233.com/zh/)。
+
+## Snap.Hutao.Extended 2.1.4.0
 
 如果尚未设置游戏路径，首页的「启动游戏」卡片会提示你选择路径。尚未登录或选择角色时，「签到」卡片会显示所需操作。
 

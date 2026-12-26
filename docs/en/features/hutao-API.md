@@ -64,20 +64,6 @@ After successfully submitting data for the first time, you will receive a 3-day 
 
 - Uploading may take a few seconds. A success message will be displayed when complete.
 
-### Using a Browser
-
-::: info
-This method does not apply to HoYoLAB.
-:::
-
-1. Open the [JavaScript script](/upload-abyss-data.js) link and copy the code.
-2. Create a new bookmark in your browser:
-   - Enter a suitable name.
-   - Paste the copied code into the bookmark URL.
-     ![add-bookmark](https://img.alicdn.com/imgextra/i3/1797064093/O1CN01p0KOqU1g6dvfDQO6e_!!1797064093.png_.webp)
-3. Open MiYouShe and wait for the page to load, then click the bookmark.
-4. Confirm the upload prompt to complete the upload.
-
 ## Data Sharing
 
 Snap Hutao Remastered jointly maintains the Hutao Database with other developers. Users can view Spiral Abyss statistics and upload data in multiple applications. Currently, collaborating applications include:

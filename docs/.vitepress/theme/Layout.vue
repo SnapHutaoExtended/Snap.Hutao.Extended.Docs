@@ -79,7 +79,7 @@ const handleRedirect = () => {
 
   const targetLang = detectTargetLang()
   const targetPath = (base + targetLang + '/' + normalized).replace(/\/{2,}/g, '/')
-  window.location.replace(targetPath)
+  window.location.replace(targetPath + window.location.search + window.location.hash)
 }
 
 onMounted(() => {

@@ -11,7 +11,15 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Update Logs
 
-## Snap.Hutao.Extended 2.1.4.0 <Badge text="Latest" type="tip" />
+## Snap.Hutao.Extended 2.1.6.0 <Badge text="Latest" type="tip" />
+
+The installer and first-run wizard now retry interrupted package and image downloads. If the server confirms that the file is unchanged, the download resumes where it stopped. Keep the installer or wizard open.
+
+## Snap.Hutao.Extended 2.1.5.0
+
+Installers, initial resources, images and updates now download from static-hutao.dakang233.com. The app fetches metadata for your selected language first and falls back to GitHub. Documentation has moved to [docs.hutao.dakang233.com](https://docs.hutao.dakang233.com/en/).
+
+## Snap.Hutao.Extended 2.1.4.0
 
 The Game Launcher card now prompts you to choose a game path when one is missing. The Check-in card explains when you need to sign in or select a character.
 

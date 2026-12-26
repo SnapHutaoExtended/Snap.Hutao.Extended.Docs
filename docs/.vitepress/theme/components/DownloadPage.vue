@@ -17,8 +17,9 @@
     <!-- Installation package information -->
     <div class="download-status-card" role="note">
       <p>{{ t('channel_notice') }}</p>
-      <p class="direct-link-hint">
-        <a href="https://hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller" target="_blank" rel="noopener noreferrer">{{ t('releases_link') }}</a>
+      <p class="direct-link-hint alternatives">
+        <a href="https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest" target="_blank" rel="noopener noreferrer" @click="cancelAutoDownload">{{ t('github_backup') }}</a>
+        <a href="https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller" target="_blank" rel="noopener noreferrer" @click="cancelAutoDownload">{{ t('releases_link') }}</a>
       </p>
     </div>
 
@@ -51,7 +52,7 @@
     <!-- Download Content -->
     <div v-else-if="data" class="download-content">
       <!-- Countdown / Auto-download -->
-      <div class="download-status-card">
+      <div v-if="autoDownload" class="download-status-card">
         <template v-if="countdown > 0">
           <div class="countdown-ring">
             <svg viewBox="0 0 60 60">
@@ -114,7 +115,7 @@
             v-for="mirror in data.mirrors"
             :key="mirror.mirror_name"
             :href="mirror.url"
-            :class="['mirror-btn', isDirect(mirror) ? 'primary' : 'secondary']"
+            :class="['mirror-btn', mirror.url === directUrl ? 'primary' : 'secondary']"
             :target="isBrowser(mirror) ? '_blank' : '_self'"
             @click="handleMirrorClick($event, mirror)"
           >
@@ -168,6 +169,7 @@ const route = useRoute()
 const loading = ref(true)
 const error = ref<string | null>(null)
 const data = ref<ApiResponse['data'] | null>(null)
+const autoDownload = ref(true)
 const countdown = ref(5)
 const copied = ref(false)
 let timer: ReturnType<typeof setInterval> | null = null
@@ -190,7 +192,7 @@ function isBrowser(mirror: Mirror): boolean {
 // Locale detection
 const locale = computed(() => {
   const path = route.path || ''
-  const match = path.match(/^\/docs\/(zh|en|id|jp|ru|tw)\//)
+  const match = path.match(/^\/(zh|en|id|jp|ru|tw)\//)
   return match ? match[1] : 'zh'
 })
 
@@ -200,6 +202,7 @@ const messages: Record<string, Record<string, string>> = {
     title: '感谢您下载 Snap.Hutao.Extended',
     subtitle: 'Windows x64 · Dakang233 Root CA',
     channel_notice: '此页面自动下载 Snap.Hutao.Extended.Deployment.exe 安装程序。',
+    github_backup: 'GitHub 备用下载',
     releases_link: 'Windows App Installer',
     checking: '正在获取最新版本信息...',
     error: '获取版本信息失败',
@@ -221,6 +224,7 @@ const messages: Record<string, Record<string, string>> = {
     title: 'Thank you for downloading Snap.Hutao.Extended',
     subtitle: 'Windows x64 · Dakang233 Root CA',
     channel_notice: 'This page automatically downloads the Snap.Hutao.Extended.Deployment.exe installer.',
+    github_backup: 'Download from GitHub',
     releases_link: 'Windows App Installer',
     checking: 'Checking for the latest version...',
     error: 'Failed to get version information',
@@ -242,6 +246,7 @@ const messages: Record<string, Record<string, string>> = {
     title: 'Terima kasih telah mengunduh Snap.Hutao.Extended',
     subtitle: 'Windows x64 · Dakang233 Root CA',
     channel_notice: 'Halaman ini otomatis mengunduh penginstal Snap.Hutao.Extended.Deployment.exe.',
+    github_backup: 'Unduh dari GitHub',
     releases_link: 'Windows App Installer',
     checking: 'Memeriksa versi terbaru...',
     error: 'Gagal mendapatkan informasi versi',
@@ -263,6 +268,7 @@ const messages: Record<string, Record<string, string>> = {
     title: 'Snap.Hutao.Extended をダウンロードいただきありがとうございます',
     subtitle: 'Windows x64 · Dakang233 Root CA',
     channel_notice: 'このページでは Snap.Hutao.Extended.Deployment.exe インストーラーを自動でダウンロードします。',
+    github_backup: 'GitHub からダウンロード',
     releases_link: 'Windows App Installer',
     checking: '最新バージョンを確認中...',
     error: 'バージョン情報の取得に失敗しました',
@@ -284,6 +290,7 @@ const messages: Record<string, Record<string, string>> = {
     title: 'Спасибо за скачивание Snap.Hutao.Extended',
     subtitle: 'Windows x64 · Dakang233 Root CA',
     channel_notice: 'Эта страница автоматически загружает установщик Snap.Hutao.Extended.Deployment.exe.',
+    github_backup: 'Скачать с GitHub',
     releases_link: 'Windows App Installer',
     checking: 'Получение информации о последней версии...',
     error: 'Не удалось получить информацию о версии',
@@ -305,6 +312,7 @@ const messages: Record<string, Record<string, string>> = {
     title: '感謝您下載 Snap.Hutao.Extended',
     subtitle: 'Windows x64 · Dakang233 Root CA',
     channel_notice: '本頁會自動下載 Snap.Hutao.Extended.Deployment.exe 安裝程式。',
+    github_backup: 'GitHub 備用下載',
     releases_link: 'Windows App Installer',
     checking: '正在獲取最新版本資訊...',
     error: '獲取版本資訊失敗',
@@ -349,15 +357,29 @@ async function fetchData() {
   data.value = null
 
   try {
-    const url = '/patch/hutao?type=installer&channel=extended'
-    const response = await fetch(url, { cache: 'no-store' })
+    const url = 'https://static-hutao.dakang233.com/patch/installer.json'
+    const response = await fetch(url, { cache: 'no-store', credentials: 'omit', redirect: 'error' })
     if (!response.ok) throw new Error(`HTTP ${response.status}`)
     const json: ApiResponse = await response.json()
     if (!json || !json.data) throw new Error('Invalid response')
-    const mirrors = Array.isArray(json.data.mirrors) ? json.data.mirrors : []
+    const mirrors = Array.isArray(json.data.mirrors)
+      ? json.data.mirrors.filter(m => isDirect(m) && /^https:\/\/static-hutao\.dakang233\.com\/_assets\/Snap\.Hutao\.Extended\.Deployment_[0-9.]+_x64\.exe$/.test(m.url))
+      : []
     if (mirrors.length === 0) throw new Error('No download mirrors available')
-    data.value = { ...json.data, mirrors }
-    startCountdown()
+    // The R2 feed may be published ahead of or behind the matching GitHub release.
+    // Only group mirrors under one digest when both refer to the same signed file.
+    const verified: Mirror[] = [{ ...mirrors[0], mirror_name: 'R2' }]
+    if (json.data.file_name === 'Snap.Hutao.Extended.Deployment_1.0.5_x64.exe'
+      && mirrors[0].url.endsWith('/' + json.data.file_name)
+      && (json.data.validation || json.data.sha256)?.toUpperCase() === 'D496631D41763324C5737174FC5611BC6331654A6B85664FCAB98DB021C2B7C8') {
+      verified.push({
+        mirror_name: 'GitHub Releases',
+        mirror_type: 'direct',
+        url: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.6.0/' + json.data.file_name,
+      })
+    }
+    data.value = { ...json.data, mirrors: verified }
+    if (autoDownload.value) startCountdown()
   } catch (e: any) {
     error.value = e.message || 'Unknown error'
   } finally {
@@ -402,7 +424,17 @@ function startDownload() {
   triggerDownload()
 }
 
+function cancelAutoDownload() {
+  autoDownload.value = false
+  if (timer) clearInterval(timer)
+  timer = null
+}
+
 function handleMirrorClick(event: MouseEvent, mirror: Mirror) {
+  if (mirror.url !== directUrl.value) {
+    cancelAutoDownload()
+    return
+  }
   if (isDirect(mirror)) {
     // The anchor already points at the direct URL, but prevent the default navigation
     // so the download is triggered exactly once by startDownload().
@@ -436,9 +468,7 @@ onMounted(() => {
   fetchData()
 })
 
-onUnmounted(() => {
-  if (timer) clearInterval(timer)
-})
+onUnmounted(cancelAutoDownload)
 </script>
 
 <style scoped>
@@ -446,6 +476,7 @@ onUnmounted(() => {
   max-width: 720px;
   margin: 0 auto;
   padding: 48px 24px 80px;
+  overflow-wrap: anywhere;
 }
 
 /* Hero */
@@ -570,6 +601,13 @@ onUnmounted(() => {
 .direct-link-hint {
   color: var(--vp-c-text-2) !important;
   font-size: 14px !important;
+}
+
+.alternatives {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
 }
 
 .direct-link-hint a {

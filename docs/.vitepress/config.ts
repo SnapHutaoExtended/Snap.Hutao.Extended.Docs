@@ -11,7 +11,7 @@ import { generateSidebar } from 'vitepress-sidebar'
 // 注意：正则中的反斜杠在模板字符串里需要写成 \\。
 const languageRedirectScript = `(function () {
         try {
-            var base = '/docs/'
+            var base = '/'
             var langs = ['zh', 'en', 'ru', 'id', 'jp', 'tw']
             var pathname = window.location.pathname || '/'
             var relative = pathname.indexOf(base) === 0 ? pathname.slice(base.length) : pathname
@@ -47,7 +47,7 @@ const languageRedirectScript = `(function () {
     })()`
 
 export default defineConfig({
-    base: '/docs/',
+    base: '/',
     title: 'Snap.Hutao.Extended',
     outDir: './dist',
     publicDir: 'public',
@@ -141,7 +141,7 @@ export default defineConfig({
         }
     },
     head: [
-        ['link', { rel: 'icon', href: '/docs/favicon.ico' }],
+        ['link', { rel: 'icon', href: '/favicon.ico' }],
     ],
     // 仅 404 页面需要即时重定向：静态托管在找不到无语言前缀的路径时返回 404.html。
     // 插入到 <meta charset> 之后、<head> 中所有阻塞资源之前，确保重定向先于首屏渲染。
@@ -162,10 +162,6 @@ export default defineConfig({
             lang: 'en-US',
             link: '/en/',
             themeConfig: {
-                editLink: {
-                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
-                    text: 'Edit this page on GitHub'
-                },
                 nav: [
                     { text: 'Home', link: '/en/' },
                     { text: 'Document', link: '/en/menu' },
@@ -197,10 +193,6 @@ export default defineConfig({
             lang: 'zh-CN',
             link: '/zh/',
             themeConfig: {
-                editLink: {
-                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
-                    text: '在 GitHub 上编辑此页'
-                },
                 nav: [
                     { text: '首页', link: '/zh/' },
                     { text: '文档', link: '/zh/menu' },
@@ -232,10 +224,6 @@ export default defineConfig({
             lang: 'ru-RU',
             link: '/ru/',
             themeConfig: {
-                editLink: {
-                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
-                    text: 'Редактировать эту страницу на GitHub'
-                },
                 nav: [
                     { text: 'Главная', link: '/ru/' },
                     { text: 'Документация', link: '/ru/menu' },
@@ -267,10 +255,6 @@ export default defineConfig({
             lang: 'id-ID',
             link: '/id/',
             themeConfig: {
-                editLink: {
-                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
-                    text: 'Edit halaman ini di GitHub'
-                },
                 nav: [
                     { text: 'Beranda', link: '/id/' },
                     { text: 'Dokumentasi', link: '/id/menu' },
@@ -302,10 +286,6 @@ export default defineConfig({
             lang: 'ja-JP',
             link: '/jp/',
             themeConfig: {
-                editLink: {
-                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
-                    text: 'GitHub でこのページを編集'
-                },
                 nav: [
                     { text: 'ホーム', link: '/jp/' },
                     { text: 'ドキュメント', link: '/jp/menu' },
@@ -337,10 +317,6 @@ export default defineConfig({
             lang: 'zh-TW',
             link: '/tw/',
             themeConfig: {
-                editLink: {
-                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
-                    text: '在 GitHub 上編輯此頁'
-                },
                 nav: [
                     { text: '首頁', link: '/tw/' },
                     { text: '文檔', link: '/tw/menu' },
@@ -503,10 +479,6 @@ export default defineConfig({
         footer: {
             message: '<a href="https://hutao.dakang233.com/">Snap.Hutao.Extended</a> · SnapHutaoExtended',
             copyright: `版权所有 © 2023-${new Date().getFullYear()} DGP-Studio with 2025-${new Date().getFullYear()} Millennium-Science-Technology-R-D-Institute with 2025-${new Date().getFullYear()} SnapHutao Remastering Project` ,
-        },
-        editLink: {
-            pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/edit/main/docs/:path',
-            text: 'Edit this page on GitHub'
         },
     },
     vue: {

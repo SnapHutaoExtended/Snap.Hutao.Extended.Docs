@@ -63,20 +63,6 @@ Setelah berhasil mengirimkan data untuk pertama kalinya setiap periode, Anda aka
 
 - Proses unggah mungkin memakan waktu beberapa detik. Pesan sukses akan ditampilkan setelah selesai.
 
-### Menggunakan Browser
-
-::: info
-Metode ini tidak berlaku untuk HoYoLAB.
-:::
-
-1. Buka tautan [skrip JavaScript](/upload-abyss-data.js) dan salin kodenya.
-2. Buat bookmark baru di browser Anda:
-   - Masukkan nama yang sesuai.
-   - Tempel kode yang disalin ke URL bookmark.
-     ![tambah-bookmark](https://img.alicdn.com/imgextra/i3/1797064093/O1CN01p0KOqU1g6dvfDQO6e_!!1797064093.png_.webp)
-3. Buka MiYouShe dan tunggu halaman dimuat, lalu klik bookmark.
-4. Konfirmasikan prompt unggah untuk menyelesaikan unggahan.
-
 ## Berbagi Data
 
 Snap Hutao bersama-sama memelihara Database Hutao dengan pengembang lain. Pengguna dapat melihat statistik Spiral Abyss dan mengunggah data di beberapa aplikasi. Saat ini, aplikasi yang berkolaborasi meliputi:

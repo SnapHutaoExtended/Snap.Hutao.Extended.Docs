@@ -11,7 +11,15 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Log Pembaruan
 
-## Snap.Hutao.Extended 2.1.4.0 <Badge text="Terbaru" type="tip" />
+## Snap.Hutao.Extended 2.1.6.0 <Badge text="Terbaru" type="tip" />
+
+Penginstal dan panduan penyiapan awal kini mencoba kembali unduhan paket dan gambar yang terputus. Jika server mengonfirmasi bahwa berkas tidak berubah, unduhan dilanjutkan dari posisi terakhir. Biarkan penginstal atau panduan tetap terbuka.
+
+## Snap.Hutao.Extended 2.1.5.0
+
+Penginstal, sumber daya awal, gambar, dan pembaruan kini diunduh dari static-hutao.dakang233.com. Aplikasi mengambil metadata untuk bahasa yang dipilih terlebih dahulu dan beralih ke GitHub jika gagal. Dokumentasi telah pindah ke [docs.hutao.dakang233.com](https://docs.hutao.dakang233.com/id/).
+
+## Snap.Hutao.Extended 2.1.4.0
 
 Kartu peluncur di beranda kini meminta Anda memilih lokasi game jika belum diatur. Kartu check-in memberi tahu Anda kapan harus masuk atau memilih karakter.
 
