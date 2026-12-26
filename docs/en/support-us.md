@@ -1,30 +1,30 @@
 ---
-pageClass: link-box
+title: "Support Snap Hutao Extended"
 externalLinkIcon: false
 comment: false
 icon: iconfont icon-like
 index: false
 headerDepth: 2
-description: The Snap Hutao Remastered project accepts donations from the community to sustain its operations, and we sincerely thank everyone who has supported this project.
+description: "SnapHutaoExtended maintains Snap Hutao Unofficial Extended (HutaoUE) independently. You can help by reporting issues you encounter."
 ---
 
-# Support Us
+# Support Snap Hutao Extended {#support-us}
 
-Snap Hutao Remastered, as an open-source project licensed under the MIT License, is dedicated to creating a completely free, ad-free, and privacy-focused program. Our development team members are currently self-funding the project's operation and, through modern technology, have minimized operating costs as much as possible. The current major expenses are for the network system components required for server operation (you can find our summarized annual expenditures at the bottom of this page). If you have surplus funds to support Snap Hutao Remastered, your generous donation will not only assist the development team but will also benefit every Snap Hutao Remastered user. Currently, you can donate to us through the following channels:
+SnapHutaoExtended maintains Snap Hutao Unofficial Extended (HutaoUE) independently. You can help by reporting issues you encounter.
 
-## Donation Channels
+## Donations {#donation-channels}
 
-We accept donations through the following methods:
+This page does not collect donations for Extended. The original project and Remastered manage their own sponsorship channels.
 
-<Sponsor lang="en" />
+## Feedback {#sponsors}
 
-## Sponsors
+Include your app version and steps to reproduce the problem in a [bug report](/en/statements/bug-report). Remove personal details. Keep databases, backups and verification codes private.
 
-> We refuse any sponsorship aimed at obtaining user data.
+[Passport](/en/features/hutao-passport) · [Release notes](/en/statements/update-log)
 
-If you are a corporate entity and wish to support Snap Hutao Remastered through your product, please contact us via email at [support@dgp-studio.cn](mailto://support@dgp-studio.cn). We will display all sponsors on our [homepage](README.md#sponsorship).
+## Upstream expense history {#annual-expenses}
 
-## Annual Expenses
+The 2023 and 2024 figures below come from the upstream documentation. They describe costs incurred by earlier projects.
 
 ### 2023 Total
 

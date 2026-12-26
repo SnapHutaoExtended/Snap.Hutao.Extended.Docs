@@ -1,16 +1,23 @@
 ---
-pageClass: link-box
+title: "支持胡桃延續版"
 externalLinkIcon: false
 comment: false
 icon: iconfont icon-like
 index: false
 headerDepth: 2
-description: The Snap Hutao Remastered project accepts donations from the community to sustain its operations, and we sincerely thank everyone who has supported this project.
+description: "胡桃非官方延續版（HutaoUE）由 SnapHutaoExtended 獨立維護。歡迎回報使用時遇到的問題。"
 ---
 
-# Support Us
-Snap Hutao Remastered 作為一個基於 MIT 許可證的開源項目，致力於打造一款完全免費、無廣告且注重隱私的程序。我們的開發團隊成員目前自費承擔項目的運營費用，並通過現代技術手段將運營成本降至最低。目前的主要支出是用於服務器運行所需的網絡系統組件（您可以在本頁底部找到我們總結的年度支出情況）。如果您有多餘的資金支持 Snap Hutao Remastered，您的慷慨捐贈不僅將幫助開發團隊，還將惠及每一位 Snap Hutao Remastered 用戶。目前，您可以通過以下渠道向我們捐贈：
+# 支持胡桃延續版 {#support-us}
 
-## 捐贈渠道
+胡桃非官方延續版（HutaoUE）由 SnapHutaoExtended 獨立維護。歡迎回報使用時遇到的問題。
 
-暫無捐贈通道
+## 捐贈管道 {#捐贈渠道}
+
+本頁尚未開放延續版的捐贈管道。原版和 Remastered 的贊助管道由各自的團隊管理。
+
+## 回報與建議
+
+請依[問題回報說明](/tw/statements/bug-report)提供應用程式版本與重現步驟，並先遮蔽個人資訊。請勿上傳資料庫、備份或驗證碼。
+
+[胡桃通行證](/tw/features/hutao-passport) · [更新日誌](/tw/statements/update-log)

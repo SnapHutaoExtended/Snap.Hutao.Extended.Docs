@@ -1,35 +1,30 @@
 ---
-pageClass: link-box
+title: "Snap Hutao Extended へのご協力"
 externalLinkIcon: false
 comment: false
 icon: iconfont icon-like
 index: false
 headerDepth: 2
-description: Snap Hutaoプロジェクトは、プロジェクトの運営を維持するためにコミュニティからの寄付を受け付けています。このプロジェクトを支援してくださるすべての方々に心から感謝いたします。
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/support-us.html
+description: "Snap Hutao Unofficial Extended（HutaoUE）は SnapHutaoExtended が独立して保守しています。不具合の報告にご協力ください。"
 ---
 
-# 支援のお願い
+# Snap Hutao Extended へのご協力 {#支援のお願い}
 
-::: important
-この翻訳は Google Gemini モデルによって作成されたものであり、PRによる修正を歓迎します。
-:::
+Snap Hutao Unofficial Extended（HutaoUE）は SnapHutaoExtended が独立して保守しています。不具合の報告にご協力ください。
 
-Snap Hutaoは、MITライセンスのオープンソースプロジェクトとして、完全無料、広告なし、ユーザーのプライバシーを重視したプログラムの構築を目指しています。私たちの開発チームメンバーは現在、プロジェクトの運営を自己資金で賄っており、最新の技術を用いて運営コストを可能な限り削減しています。現在の主な支出項目は、サーバーの運用に必要なネットワークシステムコンポーネントです（このページの下部で、年間の支出をまとめています）。もし余剰資金があり、Snap Hutaoを支援していただけるのであれば、皆様の寛大なご寄付は、開発チームだけでなく、すべてのSnap Hutaoユーザーの利益となります。現在、以下の方法でご寄付いただけます。
+## 寄付について {#寄付方法}
 
-## 寄付方法
+このページでは Extended への寄付を受け付けていません。オリジナル版と Remastered の支援窓口は、それぞれのチームが管理しています。
 
-以下の方法で寄付を受け付けています。
+## 不具合の報告 {#スポンサー}
 
-<Sponsor/>
+[報告方法](/jp/statements/bug-report)に沿って、アプリのバージョンと再現手順をお知らせください。個人情報を伏せ、データベース、バックアップ、確認コードは送信しないでください。
 
-## スポンサー
+[アカウント](/jp/features/hutao-passport) · [更新履歴](/jp/statements/update-log)
 
-> ユーザーデータの取得を目的としたスポンサーはお断りします。
+## 過去のプロジェクトの支出 {#年間支出}
 
-もしあなたが企業で、あなたの製品を通じてSnap Hutaoを支援したい場合は、[support@dgp-studio.cn](mailto://support@dgp-studio.cn)までメールでご連絡ください。すべてのスポンサーは、私たちの[ホームページ](README.md#赞助商)に掲載されます。
-
-## 年間支出
+以下の 2023 年と 2024 年の金額は、過去のプロジェクトの資料に記載されている当時の支出です。
 
 ### 2023年合計
 

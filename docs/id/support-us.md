@@ -1,31 +1,30 @@
 ---
-pageClass: link-box
+title: "Dukung Snap Hutao Extended"
 externalLinkIcon: false
 comment: false
 icon: iconfont icon-like
 index: false
 headerDepth: 2
-description: Proyek Snap Hutao menerima donasi dari komunitas untuk mendukung operasionalnya, dan kami dengan tulus berterima kasih kepada semua yang telah mendukung proyek ini.
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/support-us.html
+description: "SnapHutaoExtended mengelola Snap Hutao Unofficial Extended (HutaoUE) secara mandiri. Anda dapat membantu dengan melaporkan masalah yang ditemui."
 ---
 
-# Dukung Kami
+# Dukung Snap Hutao Extended {#dukung-kami}
 
-Snap Hutao, sebagai proyek open-source berlisensi MIT, dibuat sebagai program yang sepenuhnya gratis, bebas iklan, dan berfokus pada privasi. Anggota tim pengembang kami saat ini mendanai sendiri operasional proyek dan, melalui teknologi modern, telah meminimalkan biaya operasional sebanyak mungkin. Pengeluaran utama saat ini adalah untuk komponen sistem jaringan yang diperlukan untuk operasi server (Anda dapat menemukan ringkasan pengeluaran tahunan kami di bagian bawah halaman ini). Jika Anda memiliki dana lebih untuk mendukung Snap Hutao, donasi Anda tidak hanya akan membantu tim pengembang tetapi juga akan bermanfaat bagi setiap pengguna Snap Hutao. Saat ini, Anda dapat berdonasi kepada kami melalui saluran berikut:
+SnapHutaoExtended mengelola Snap Hutao Unofficial Extended (HutaoUE) secara mandiri. Anda dapat membantu dengan melaporkan masalah yang ditemui.
 
-## Saluran Donasi
+## Donasi {#saluran-donasi}
 
-Kami menerima donasi melalui metode berikut:
+Halaman ini tidak menerima donasi untuk Extended. Proyek asli dan Remastered mengelola saluran dukungan masing-masing.
 
-<Sponsor lang="en" />
+## Masukan {#sponsor}
 
-## Sponsor
+Cantumkan versi aplikasi dan langkah untuk mengulangi masalah dalam [laporan bug](/id/statements/bug-report). Samarkan informasi pribadi. Jangan unggah basis data, cadangan, atau kode verifikasi.
 
-> Kami menolak setiap sponsor yang bertujuan untuk mendapatkan data pengguna.
+[Paspor](/id/features/hutao-passport) · [Catatan perubahan](/id/statements/update-log)
 
-Jika Anda adalah sebuah perusahaan atau badan usaha dan ingin mendukung Snap Hutao melalui produk Anda, silakan hubungi kami melalui email di [support@dgp-studio.cn](mailto://support@dgp-studio.cn). Kami akan menampilkan semua sponsor di [halaman utama](README.md#sponsorship) kami.
+## Riwayat pengeluaran proyek terdahulu {#pengeluaran-tahunan}
 
-## Pengeluaran Tahunan
+Angka tahun 2023 dan 2024 di bawah ini berasal dari dokumentasi proyek terdahulu dan mencatat biaya proyek tersebut.
 
 ### Total 2023
 

@@ -1,51 +1,33 @@
 ---
+title: "Paspor Snap Hutao Extended"
 headerDepth: 2
 category: [Feature, Tutorial]
 order: 16
 tag: [Snap Hutao Passport, Snap Hutao Cloud]
 comment: false
-description: Paspor Snap Hutao adalah sistem akun di bawah proyek Snap Hutao, yang memungkinkan pemain untuk login ke sistem Snap Hutao Cloud dan mengakses manfaat terkait.
+description: "SnapHutaoExtended mengelola layanan Paspor Snap Hutao Unofficial Extended (HutaoUE) secara mandiri"
 ---
 
-# Paspor Snap Hutao
+# Paspor Snap Hutao Extended {#paspor-snap-hutao}
 
-![halaman_akun](/images/202501/hutao_account.webp)
+SnapHutaoExtended mengelola layanan Paspor Snap Hutao Unofficial Extended (HutaoUE) secara mandiri. Buka menu Paspor di bilah sisi atau kunjungi [portal akun](https://hutao.dakang233.com/).
 
-Paspor Snap Hutao adalah sistem akun yang dibuat oleh tim DGP-Studio untuk Snap Hutao. Sistem ini digunakan untuk menyediakan layanan berbasis cloud, termasuk layanan Riwayat Gacha Snap Hutao Cloud. Anda dapat membuka halaman Paspor Snap Hutao dengan mengklik tombolnya di menu sebelah kiri klien, untuk melihat dan mengelola Paspor Snap Hutao Anda.
+## Masuk dan mendaftar {#deskripsi-layanan-cloud}
 
-## Deskripsi Layanan Cloud
+Gunakan alamat email akun Extended. Pengguna baru dapat [mendaftar dengan email](https://hutao.dakang233.com/register/). Saat ini opsi masuk melalui GitHub belum tersedia. Akun dan data cloud dari proyek asli dan Remastered tidak berpindah secara otomatis.
 
-Fitur-fitur terkait cloud mengonsumsi sumber daya server yang signifikan, oleh karena itu, mereka memiliki batas waktu penggunaan. Saat ini, Snap Hutao menyediakan cara berikut untuk mengaktifkan sinkronisasi cloud:
+## Akun lokal dan riwayat permohonan {#layanan-riwayat-gacha-snap-hutao-cloud}
 
-1.  Bagi pengguna yang mendukung Snap Hutao di AfDian, kami akan secara otomatis menambahkan waktu penggunaan ke Paspor Snap Hutao yang cocok dengan alamat email AfDian, sebagai tanda penghargaan dari tim pengembang.
-    - Setelah pembayaran, Anda akan menerima tanda terima email. Anda dapat mengklik tombol "Segarkan" di sebelah kanan Paspor Snap Hutao untuk menyegarkan status perpanjangan. Karena adanya penundaan sinkronisasi data, jika penyegaran gagal, harap tunggu sekitar 5 menit dan coba lagi.
-2.  Bagi semua pengguna terdaftar, setelah setiap akun Genshin Impact berhasil mengunggah catatan tantangan Spiral Abyss ke database Snap Hutao untuk **pertama kalinya di setiap periode**, Anda akan mendapatkan waktu penggunaan fitur sinkronisasi Gacha selama 3 hari.
-    - Anda dapat menggunakan layanan Riwayat Gacha Snap Hutao Cloud secara gratis dalam jangka panjang melalui metode ini.
-3.  **Pengguna yang berkontribusi pada komunitas open-source Snap Hutao (termasuk pengembangan kode, desain program, dan terjemahan) dapat langsung menghubungi tim pengembang untuk mendapatkan lisensi pengembang atau kode penukaran.**
+Saat dijalankan, aplikasi mencadangkan `Userdata.db` yang dipilih, lalu membuka atau memperbaruinya. Akun game dan riwayat permohonan tetap tersimpan. Anda mungkin perlu masuk kembali. Baca panduan [menyimpan akun dan basis data](/id/advanced/msix-migration).
 
-## Layanan Riwayat Gacha Snap Hutao Cloud
+Sebelum menyinkronkan data, periksa Paspor yang aktif, UID game, dan catatan lokal. Fitur yang tersedia mengikuti status akun di aplikasi. Donasi dan manfaat cloud dari proyek lain tidak berpindah secara otomatis.
 
-::: warning
-Ketika izin sinkronisasi cloud Paspor Snap Hutao Anda berakhir, Anda tidak akan bisa mengunggah, mengunduh, atau menghapus data, tetapi data Anda yang sudah ada tidak akan dihapus. Anda dapat mengoperasikan kembali data cadangan cloud Anda setelah izin dipulihkan.
-:::
+## Unduhan dan pembaruan {#layanan-cdn-snap-hutao-cloud}
 
-Jika Anda memiliki izin Snap Hutao Cloud, Anda akan mendapatkan hak istimewa berikut:
+[Halaman unduhan](/id/download) menyediakan tautan R2 dan GitHub. Anda dapat mengunduh penginstal, gambar, dan metadata tanpa masuk.
 
-1.  Fitur "Prediksi" di halaman Riwayat Gacha.
-2.  Fitur sinkronisasi cloud untuk Riwayat Gacha.
+## Email dan kata sandi {#ubah-email-ubah-kata-sandi-keluar-akun-segarkan-status-akun}
 
-::: info Hubungan Paspor Snap Hutao dan Akun Genshin Impact
-Catatan: Hubungan antara data akun Genshin Impact dan Paspor Snap Hutao adalah **"banyak-ke-satu"**. Artinya, satu Paspor Snap Hutao dapat terhubung dengan data Gacha dari beberapa akun Genshin Impact, tetapi satu akun Genshin Impact hanya dapat terhubung dengan satu Paspor Snap Hutao.
+Kelola email dan kata sandi melalui profil Anda. Untuk mengatur ulang kata sandi, pilih **Lupa kata sandi** di [halaman masuk](https://hutao.dakang233.com/). Masuk kembali ke aplikasi jika diminta.
 
-Jika Anda tidak dapat mengunggah catatan gacha karena alasan seperti membeli akun bekas, silakan bernegosiasi dengan pemilik akun sebelumnya demi keamanan data. Snap Hutao tidak akan dan tidak bisa menyelesaikan konflik gacha terkait.
-:::
-
-## Layanan CDN Snap Hutao Cloud
-
-Fitur ini memungkinkan pengguna mengunduh pembaruan Snap Hutao melalui server yang ditempatkan di daratan Tiongkok, yang biasanya dapat secara signifikan meningkatkan kecepatan unduh bagi pengguna di wilayah tersebut.
-
-## Ubah Email/Ubah Kata Sandi/Keluar Akun/Segarkan Status Akun
-
-Klik tombol yang sesuai dengan kebutuhan Anda. Harap dicatat, setelah mengubah kata sandi atau email, Anda akan secara otomatis login ke akun yang telah diubah.
-
-Jika Anda telah mendukung Snap Hutao di situs seperti AfDian tetapi status akun Anda belum diperbarui, Anda dapat mengklik tombol "Segarkan" di sebelah kanan akun untuk menyegarkannya secara manual. Jika status masih belum benar setelah menunggu 5 menit dan menyegarkan, silakan hubungi pengembang.
+[Masukan](/id/statements/bug-report) · [Catatan perubahan](/id/statements/update-log)

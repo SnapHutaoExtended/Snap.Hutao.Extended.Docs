@@ -213,7 +213,7 @@ export const catalogTrees = {
           "path": "zh/features/hutao-API"
         },
         "hutao-passport": {
-          "title": "胡桃账号",
+          "title": "胡桃通行证",
           "path": "zh/features/hutao-passport"
         },
         "hutao-settings": {
@@ -317,7 +317,7 @@ export const catalogTrees = {
       }
     },
     "support-us": {
-      "title": "Support Us",
+      "title": "支持胡桃延续版",
       "path": "zh/support-us"
     }
   },
@@ -535,7 +535,7 @@ export const catalogTrees = {
           "path": "en/features/hutao-API"
         },
         "hutao-passport": {
-          "title": "Snap Hutao Remastered Passport",
+          "title": "Snap Hutao Extended Passport",
           "path": "en/features/hutao-passport"
         },
         "hutao-settings": {
@@ -647,7 +647,7 @@ export const catalogTrees = {
       }
     },
     "support-us": {
-      "title": "Support Us",
+      "title": "Support Snap Hutao Extended",
       "path": "en/support-us"
     }
   },
@@ -865,7 +865,7 @@ export const catalogTrees = {
           "path": "ru/features/hutao-API"
         },
         "hutao-passport": {
-          "title": "Аккаунт Snap Hutao",
+          "title": "Учётная запись Snap Hutao Extended",
           "path": "ru/features/hutao-passport"
         },
         "hutao-settings": {
@@ -977,7 +977,7 @@ export const catalogTrees = {
       }
     },
     "support-us": {
-      "title": "Поддержите нас",
+      "title": "Поддержка Snap Hutao Extended",
       "path": "ru/support-us"
     }
   },
@@ -1195,7 +1195,7 @@ export const catalogTrees = {
           "path": "id/features/hutao-API"
         },
         "hutao-passport": {
-          "title": "Paspor Snap Hutao",
+          "title": "Paspor Snap Hutao Extended",
           "path": "id/features/hutao-passport"
         },
         "hutao-settings": {
@@ -1307,7 +1307,7 @@ export const catalogTrees = {
       }
     },
     "support-us": {
-      "title": "Dukung Kami",
+      "title": "Dukung Snap Hutao Extended",
       "path": "id/support-us"
     }
   },
@@ -1525,7 +1525,7 @@ export const catalogTrees = {
           "path": "jp/features/hutao-API"
         },
         "hutao-passport": {
-          "title": "胡桃アカウント",
+          "title": "Snap Hutao Extended のアカウント",
           "path": "jp/features/hutao-passport"
         },
         "hutao-settings": {
@@ -1633,7 +1633,7 @@ export const catalogTrees = {
       }
     },
     "support-us": {
-      "title": "支援のお願い",
+      "title": "Snap Hutao Extended へのご協力",
       "path": "jp/support-us"
     }
   },
@@ -1851,7 +1851,7 @@ export const catalogTrees = {
           "path": "tw/features/hutao-API"
         },
         "hutao-passport": {
-          "title": "胡桃賬號",
+          "title": "胡桃通行證",
           "path": "tw/features/hutao-passport"
         },
         "hutao-settings": {
@@ -1955,7 +1955,7 @@ export const catalogTrees = {
       }
     },
     "support-us": {
-      "title": "Support Us",
+      "title": "支持胡桃延續版",
       "path": "tw/support-us"
     }
   }

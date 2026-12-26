@@ -1,51 +1,33 @@
 ---
+title: "Snap Hutao Extended Passport"
 headerDepth: 2
 category: [Feature, Tutorial]
 order: 16
-tag: [Snap Hutao Remastered Passport, Snap Hutao Remastered Cloud]
+tag: [Snap Hutao Extended Passport, Snap Hutao Extended Cloud]
 comment: false
-description: The Snap Hutao Remastered Passport is the account system under the Snap Hutao Remastered project, which allows players to log in to the Snap Hutao Remastered Cloud system and access related benefits.
+description: "SnapHutaoExtended runs the Passport service for Snap Hutao Unofficial Extended (HutaoUE)"
 ---
 
-# Snap Hutao Remastered Passport
+# Snap Hutao Extended Passport {#snap-hutao-remastered-passport}
 
-![account_page](/images/202501/hutao_account.webp)
+SnapHutaoExtended runs the Passport service for Snap Hutao Unofficial Extended (HutaoUE). Open Passport from the sidebar or visit the [account portal](https://hutao.dakang233.com/).
 
-The Snap Hutao Remastered Passport is an account system created by the DGP-Studio team for Snap Hutao Remastered, used to provide cloud-based services, including the Snap Hutao Remastered Cloud Wish Record service. You can navigate to the Snap Hutao Remastered Passport page by clicking the Snap Hutao Remastered Passport button in the left menu bar of the Snap Hutao Remastered client, view and manage your Snap Hutao Remastered Passport.
+## Sign in or register {#cloud-service-description}
 
-## Cloud Service Description
+Use the email address for your Extended account. New users can [register by email](https://hutao.dakang233.com/register/). GitHub sign-in is currently unavailable. Accounts and cloud records from the original project and Remastered do not transfer automatically.
 
-Cloud-related features consume a significant amount of server resources, therefore, they have time limits. Currently, Snap Hutao Remastered provides the following ways to enable cloud synchronization:
+## Local accounts and wish records {#snap-hutao-remastered-cloud-wish-record-service}
 
-1.  For users who support Snap Hutao Remastered on AfDian, we will automatically add usage time to the Snap Hutao Remastered Passport that matches the AfDian email account as a token of appreciation from the Snap Hutao Remastered development team.
-    - After payment, you should receive an email receipt. You can click the "Refresh" button on the right side of the Snap Hutao Remastered Passport to refresh the renewal status. Due to data synchronization delays, if the refresh fails, please wait about 5 minutes and try again.
-2.  For all registered users, after each Genshin Impact account successfully uploads the Spiral Abyss challenge record to the Snap Hutao Remastered database for the **first time in each period**, you will get 3 days of Wish synchronization feature usage time.
-    - You can use the Snap Hutao Remastered Cloud Wish Record service for free in the long term through this method.
-3.  **Users who contribute to the Snap Hutao Remastered open-source community (including but not limited to code development, program design, and localization translation) can directly contact the development team to obtain a developer license or redemption code.**
+At startup, the app backs up the selected `Userdata.db` and then opens or upgrades it. Local game accounts and wish records stay in the database. You may need to sign in again. See [Keep accounts and databases](/en/advanced/msix-migration).
 
-## Snap Hutao Remastered Cloud Wish Record Service
+Check the active Passport, game UID and local records before syncing. The app shows which actions your account can use. Donations and cloud benefits from other projects do not carry over automatically.
 
-::: warning
-When your Snap Hutao Remastered Passport cloud synchronization permission expires, you will not be able to upload, download, or delete data, but your data will not be deleted. You can re-operate your cloud backup data after restoring your permissions.
-:::
+## Downloads and updates {#snap-hutao-remastered-cloud-cdn-service}
 
-If you have Snap Hutao Remastered Cloud permission, you will have the following privileges:
+The [download page](/en/download) offers R2 and GitHub links. Installers, images and metadata are available without signing in.
 
-1.  The "Prediction" feature on the Wish Record page
-2.  Cloud synchronization feature of Wish records
+## Email and password {#change-email-change-password-log-out-account-refresh-account-status}
 
-::: info Snap Hutao Remastered Passport and Genshin Impact Account Relationship
-Note: The relationship between Genshin Impact account data and Snap Hutao Remastered Passport is "**many-to-one**". That is, one Snap Hutao Remastered Passport can be associated with the Wish data of multiple Genshin Impact accounts, but one Genshin Impact account can only be associated with one Snap Hutao Remastered Passport.
+Manage your email and password in your profile. To reset your password, choose **Forgot password** on the [sign-in page](https://hutao.dakang233.com/). Sign back into the app if prompted.
 
-If you are unable to upload wish records due to reasons such as purchasing a second-hand account, please negotiate with the previous account holder for data security reasons. Snap Hutao Remastered will not and cannot resolve related wish conflicts.
-:::
-
-## Snap Hutao Remastered Cloud CDN Service
-
-This feature allows users to download Snap Hutao Remastered updates through servers deployed in mainland China. Usually, this method can significantly improve the download speed for users in mainland China.
-
-## Change Email/Change Password/Log Out Account/Refresh Account Status
-
-Click the corresponding button according to your needs. Please note that after changing your password or email, you will be automatically logged into the modified account.
-
-If you have supported Snap Hutao Remastered on websites like AfDian but your account status is not updated, you can click the "Refresh" button on the right side of the account to manually refresh the status. If the status is still not displayed correctly after waiting for 5 minutes and manually refreshing, please contact the developers.
+[Feedback](/en/statements/bug-report) · [Release notes](/en/statements/update-log)

@@ -68,7 +68,7 @@ export default defineConfig({
                     if (tokens[i].type !== 'heading_open') continue
                     const heading = tokens[i + 1]
                     const label = heading.content
-                        .replace(/\s+\{#[\w-]+\}\s*$/, '')
+                        .replace(/\s+\{#[\p{L}\p{M}\p{N}_-]+\}\s*$/u, '')
                         .replace(/\s+<Badge\b[^>]*\/>\s*$/, '')
                     if (label.trim()) heading.content = label
                 }
