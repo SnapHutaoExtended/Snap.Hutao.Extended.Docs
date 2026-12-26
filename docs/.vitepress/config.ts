@@ -61,6 +61,19 @@ export default defineConfig({
         config(md: any) {
             md.use(tabsMarkdownPlugin)
 
+            // VitePress uses the raw inline source for the permalink's accessible name.
+            // Keep the parsed heading children and explicit IDs intact for rendering.
+            md.core.ruler.before('anchor', 'plain-permalink-titles', ({ tokens }) => {
+                for (let i = 0; i + 1 < tokens.length; i++) {
+                    if (tokens[i].type !== 'heading_open') continue
+                    const heading = tokens[i + 1]
+                    const label = heading.content
+                        .replace(/\s+\{#[\w-]+\}\s*$/, '')
+                        .replace(/\s+<Badge\b[^>]*\/>\s*$/, '')
+                    if (label.trim()) heading.content = label
+                }
+            })
+
             // 注册自定义容器：
             // 输出与其它容器相同的结构，但使用 .caution 类以供样式覆盖
             // 因为 VitePress 内置只支持 tip/warning/danger/info/details

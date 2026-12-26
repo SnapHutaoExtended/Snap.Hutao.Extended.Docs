@@ -37,33 +37,57 @@ Untuk memperbarui versi 2.1.7.0, periksa pembaruan di aplikasi. Tutup edisi lain
 
 [Catatan Perubahan Lengkap](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/tag/v2.1.8.0)
 
-## Snap.Hutao.Extended 2.1.7.0
+## 2.1.7.0 Release {#snap-hutao-extended-2-1-7-0}
 
-Jika hanya ada satu `Userdata.db`, aplikasi akan mencadangkan lalu membukanya. Jika ada beberapa, pilih berdasarkan edisi, lokasi lengkap, ukuran, dan waktu modifikasi. Membatalkan pilihan akan menutup aplikasi. Untuk lokasi lain, pilih foldernya di halaman folder data saat penyiapan atau di Pengaturan.
+### 🎉 Fitur Baru {#v217-new}
 
-Basis data yang kompatibel langsung dibuka. Jika struktur lama perlu diperbarui, aplikasi menguji salinan lebih dahulu lalu menjalankan pembaruan dalam satu transaksi. Akun, akun game, catatan, riwayat permohonan, dan pengaturan tetap tersimpan. Layanan mungkin meminta verifikasi ulang.
+- **【🎉Baru】** Jika hanya ada satu `Userdata.db`, aplikasi akan mencadangkan lalu membukanya. Jika ada beberapa, pilih berdasarkan edisi, lokasi lengkap, ukuran, dan waktu modifikasi. Membatalkan pilihan akan menutup aplikasi. Untuk lokasi lain, pilih foldernya di halaman folder data saat penyiapan atau di Pengaturan.
 
-Basis data baru disimpan di `Dokumen\Hutao`. Basis data di lokasi permanen tetap digunakan di tempatnya. Basis data di `Packages` disalin lengkap. Jika sudah ada berkas dengan nama yang sama, aplikasi membuat folder terpisah di `Snap.Hutao.Extended.Libraries`. Simpan cadangan asli bersama berkas jurnal di `Dokumen\Hutao\Snap.Hutao.Extended.Backups`. Jangan unggah ke tempat umum karena cadangan memuat informasi pribadi.
+### ✨ Peningkatan {#v217-improvements}
+
+- **【✨Peningkatan】** Basis data yang kompatibel langsung dibuka. Jika struktur lama perlu diperbarui, aplikasi menguji salinan lebih dahulu lalu menjalankan pembaruan dalam satu transaksi. Akun, akun game, catatan, riwayat permohonan, dan pengaturan tetap tersimpan. Layanan mungkin meminta verifikasi ulang.
+- **【✨Peningkatan】** Basis data baru disimpan di `Dokumen\Hutao`. Basis data di lokasi permanen tetap digunakan di tempatnya. Basis data di `Packages` disalin lengkap. Jika sudah ada berkas dengan nama yang sama, aplikasi membuat folder terpisah di `Snap.Hutao.Extended.Libraries`.
+
+### Catatan Penggunaan {#v217-notes}
+
+Simpan cadangan asli bersama berkas jurnal di `Dokumen\Hutao\Snap.Hutao.Extended.Backups`. Jangan unggah ke tempat umum karena cadangan memuat informasi pribadi.
 
 [Simpan akun dan basis data](/id/advanced/msix-migration)
 
-## Snap.Hutao.Extended 2.1.6.0
+## 2.1.6.0 Release {#snap-hutao-extended-2-1-6-0}
 
-Penginstal dan panduan penyiapan awal kini mencoba kembali unduhan paket dan gambar yang terputus. Jika server mengonfirmasi bahwa berkas tidak berubah, unduhan dilanjutkan dari posisi terakhir. Biarkan penginstal atau panduan tetap terbuka.
+### ✨ Peningkatan {#v216-improvements}
 
-## Snap.Hutao.Extended 2.1.5.0
+- **【✨Peningkatan】** Penginstal dan panduan penyiapan awal kini mencoba kembali unduhan paket dan gambar yang terputus. Jika server mengonfirmasi bahwa berkas tidak berubah, unduhan dilanjutkan dari posisi terakhir.
 
-Penginstal, sumber daya awal, gambar, dan pembaruan kini diunduh dari static-hutao.dakang233.com. Aplikasi mengambil metadata untuk bahasa yang dipilih terlebih dahulu dan beralih ke GitHub jika gagal. Dokumentasi telah pindah ke [docs.hutao.dakang233.com](https://docs.hutao.dakang233.com/id/).
+### Catatan Penggunaan {#v216-notes}
 
-## Snap.Hutao.Extended 2.1.4.0
+Biarkan penginstal atau panduan tetap terbuka.
 
-Kartu peluncur di beranda kini meminta Anda memilih lokasi game jika belum diatur. Kartu check-in memberi tahu Anda kapan harus masuk atau memilih karakter.
+## 2.1.5.0 Release {#snap-hutao-extended-2-1-5-0}
 
-## Snap.Hutao.Extended 2.1.3.0
+### ✨ Peningkatan {#v215-improvements}
+
+- **【✨Peningkatan】** Penginstal, sumber daya awal, gambar, dan pembaruan kini diunduh dari static-hutao.dakang233.com.
+- **【✨Peningkatan】** Aplikasi mengambil metadata untuk bahasa yang dipilih terlebih dahulu dan beralih ke GitHub jika gagal.
+- **【✨Peningkatan】** Dokumentasi telah pindah ke [docs.hutao.dakang233.com](https://docs.hutao.dakang233.com/id/).
+
+## 2.1.4.0 Release {#snap-hutao-extended-2-1-4-0}
+
+### ✨ Peningkatan {#v214-improvements}
+
+- **【✨Peningkatan】** Kartu peluncur di beranda kini meminta Anda memilih lokasi game jika belum diatur.
+- **【✨Peningkatan】** Kartu check-in memberi tahu Anda kapan harus masuk atau memilih karakter.
+
+## 2.1.3.0 Release {#snap-hutao-extended-2-1-3-0}
 
 Snap.Hutao.Extended memiliki paket Windows tersendiri dan dapat dipasang bersama versi asli, Remastered, dan Snap.Furina.
 
-Saat pertama kali membuka aplikasi, pilih basis data lama di halaman folder data untuk mengimpornya. Berkas asli tetap tersimpan. Setelah impor, masuk kembali dan hubungkan kembali Catatan Real-Time.
+### 🎉 Fitur Baru {#v213-new}
+
+- **【🎉Baru】** Saat pertama kali membuka aplikasi, pilih basis data lama di halaman folder data untuk mengimpornya. Berkas asli tetap tersimpan. Setelah impor, masuk kembali dan hubungkan kembali Catatan Real-Time.
+
+### Catatan Penggunaan {#v213-notes}
 
 Gambar, metadata, dan pembaruan diunduh dari hutao.dakang233.com. Saat pertama kali memasang aplikasi, cocokkan sidik jari Dakang233 Root CA dengan panduan instalasi.
 

@@ -6,6 +6,12 @@ The [documentation site](https://docs.hutao.dakang233.com/) covers Snap Hutao Un
 
 The download page reads the installation feed from R2. The [GitHub Releases link](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest) also works while the feed is unavailable. When publishing a mirrored build, update the release tag, signed installer filename and SHA-256 in `docs/.vitepress/theme/components/DownloadPage.vue` after comparing the two published files. The direct mirror button appears only for the matching file. Run `corepack pnpm lint` and `corepack pnpm docs:build` before publishing the output to the Pages repository.
 
+## Release notes
+
+Use the 2.0.2 entry in each language's update log as the style reference. Begin with the version and `Release`, then a brief summary. Group changes under 🎉, ✨ and 🔨 with matching localized labels on each bullet. Omit empty groups. Put upgrade or backup advice in the usage notes. Link to the full changelog.
+
+Keep `statements/latest.md` and the newest entry in `statements/update-log.md` in sync across all six languages. Only the newest version has the latest badge. Keep existing heading IDs when reformatting the history. The GitHub announcement uses the same change list, followed by installation and signature details.
+
 ## How to Run Locally
 
 ### Initial Setup

@@ -36,33 +36,57 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 [完整更新记录](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/tag/v2.1.8.0)
 
-## Snap.Hutao.Extended 2.1.7.0
+## 2.1.7.0 Release {#snap-hutao-extended-2-1-7-0}
 
-找到一个 `Userdata.db` 时，应用先备份再打开。找到多个库时，请按来源、文件路径、大小和修改时间选择。取消会退出。未列出的库可以在数据文件夹页或设置中选择其所在文件夹。
+### 🎉 新增功能 {#v217-new}
 
-兼容的库直接使用。只有旧结构需要升级时，才先验证副本，再通过事务升级。账号、游戏账号、便笺、祈愿记录和设置都会保留。服务端仍可能要求重新验证身份。
+- **【🎉新增】** 找到一个 `Userdata.db` 时，应用先备份再打开。找到多个库时，请按来源、文件路径、大小和修改时间选择。取消会退出。未列出的库可以在数据文件夹页或设置中选择其所在文件夹。
 
-新库默认存放在 `文档\Hutao`。已有持久目录中的库继续原地使用。`Packages` 中的库会完整转存。若目标已有同名库，应用会在 `Snap.Hutao.Extended.Libraries` 中另建目录。原始备份位于 `文档\Hutao\Snap.Hutao.Extended.Backups`，请连同数据库日志一起保管。备份包含个人信息，不要公开上传。
+### ✨ 功能优化 {#v217-improvements}
+
+- **【✨优化】** 兼容的库直接使用。只有旧结构需要升级时，才先验证副本，再通过事务升级。账号、游戏账号、便笺、祈愿记录和设置都会保留。服务端仍可能要求重新验证身份。
+- **【✨优化】** 新库默认存放在 `文档\Hutao`。已有持久目录中的库继续原地使用。`Packages` 中的库会完整转存。若目标已有同名库，应用会在 `Snap.Hutao.Extended.Libraries` 中另建目录。
+
+### 使用提示 {#v217-notes}
+
+原始备份位于 `文档\Hutao\Snap.Hutao.Extended.Backups`，请连同数据库日志一起保管。备份包含个人信息，不要公开上传。
 
 [保留账号和数据库](/zh/advanced/msix-migration)
 
-## Snap.Hutao.Extended 2.1.6.0
+## 2.1.6.0 Release {#snap-hutao-extended-2-1-6-0}
 
-如果安装器下载应用包或首次启动下载图片时网络中断，程序会自动重试。服务器确认文件未更改后，从上次中断的位置继续。请保持安装器或启动向导开启。
+### ✨ 功能优化 {#v216-improvements}
 
-## Snap.Hutao.Extended 2.1.5.0
+- **【✨优化】** 如果安装器下载应用包或首次启动下载图片时网络中断，程序会自动重试。服务器确认文件未更改后，从上次中断的位置继续。
 
-安装包、首启资源、图片和更新从 static-hutao.dakang233.com 下载。元数据优先按所选语言下载，失败时通过 GitHub 同步。文档已迁至 [docs.hutao.dakang233.com](https://docs.hutao.dakang233.com/zh/)。
+### 使用提示 {#v216-notes}
 
-## Snap.Hutao.Extended 2.1.4.0
+请保持安装器或启动向导开启。
 
-如果尚未设置游戏路径，首页的「启动游戏」卡片会提示你选择路径。尚未登录或选择角色时，「签到」卡片会显示所需操作。
+## 2.1.5.0 Release {#snap-hutao-extended-2-1-5-0}
 
-## Snap.Hutao.Extended 2.1.3.0
+### ✨ 功能优化 {#v215-improvements}
+
+- **【✨优化】** 安装包、首启资源、图片和更新从 static-hutao.dakang233.com 下载。
+- **【✨优化】** 元数据优先按所选语言下载，失败时通过 GitHub 同步。
+- **【✨优化】** 文档已迁至 [docs.hutao.dakang233.com](https://docs.hutao.dakang233.com/zh/)。
+
+## 2.1.4.0 Release {#snap-hutao-extended-2-1-4-0}
+
+### ✨ 功能优化 {#v214-improvements}
+
+- **【✨优化】** 如果尚未设置游戏路径，首页的「启动游戏」卡片会提示你选择路径。
+- **【✨优化】** 尚未登录或选择角色时，「签到」卡片会显示所需操作。
+
+## 2.1.3.0 Release {#snap-hutao-extended-2-1-3-0}
 
 Snap.Hutao.Extended 使用独立的 Windows 包，可与原版、Remastered 和 Snap.Furina 共存。
 
-首次运行时，可在数据文件夹页选择一个旧版数据库导入。原文件会保留，导入后请重新登录并重新绑定实时便笺。
+### 🎉 新增功能 {#v213-new}
+
+- **【🎉新增】** 首次运行时，可在数据文件夹页选择一个旧版数据库导入。原文件会保留，导入后请重新登录并重新绑定实时便笺。
+
+### 使用提示 {#v213-notes}
 
 客户端从 hutao.dakang233.com 获取图片资源、元数据和更新。首次安装时请按安装指南核对 Dakang233 Root CA 的指纹。
 
