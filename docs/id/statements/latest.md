@@ -15,7 +15,9 @@ backToTop: false
 pageInfo: false
 ---
 
-# Snap.Hutao.Extended 2.1.3.0
+# Snap.Hutao.Extended 2.1.4.0
+
+Kartu peluncur di beranda kini meminta Anda memilih lokasi game jika belum diatur. Kartu check-in memberi tahu Anda kapan harus masuk atau memilih karakter.
 
 Snap.Hutao.Extended memiliki paket Windows tersendiri dan dapat dipasang bersama versi asli, Remastered, dan Snap.Furina.
 

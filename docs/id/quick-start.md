@@ -15,6 +15,8 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!
 [Snap.Hutao.Extended · Windows x64](/id/download)
 
 Gunakan penginstal Windows x64 dan periksa Dakang233 Root CA serta penerbit SnapHutaoExtended. Saat pertama kali dibuka, pilih basis data lama atau folder yang berisi Userdata.db. Impor membuat salinan. Masuk kembali setelahnya.
+
+Unduhan awal berukuran sekitar 687,5 MiB. Semua pilihan kualitas dan paket saat ini memakai kumpulan berkas pemulihan yang sama. Anda dapat melewati unduhan awal dan mengunduh gambar saat diperlukan.
 :::
 
 Ikuti panduan mulai cepat ini untuk menyiapkan Snap Hutao dengan cepat.

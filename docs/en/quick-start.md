@@ -15,6 +15,8 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!
 [Snap.Hutao.Extended · Windows x64](/en/download)
 
 Use the Windows x64 installer and check for Dakang233 Root CA and publisher SnapHutaoExtended. On first launch, select a previous database or browse to a folder containing Userdata.db. Import creates a copy. Sign in again afterwards.
+
+The initial download is about 687.5 MiB. All quality and package options currently use the same restored files. You can skip the download and fetch images as needed.
 :::
 
 Follow this quick start guide to quickly set up Snap Hutao Remastered.

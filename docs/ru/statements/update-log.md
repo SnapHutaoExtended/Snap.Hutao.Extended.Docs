@@ -10,7 +10,11 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Журнал обновлений
 
-## Snap.Hutao.Extended 2.1.3.0 <Badge text="Последняя версия" type="tip" />
+## Snap.Hutao.Extended 2.1.4.0 <Badge text="Последняя версия" type="tip" />
+
+Если путь к игре ещё не задан, на карточке запуска появится подсказка. Карточка ежедневных отметок подскажет, когда нужно войти в учётную запись или выбрать персонажа.
+
+## Snap.Hutao.Extended 2.1.3.0
 
 У Snap.Hutao.Extended отдельный пакет Windows. Приложение можно установить вместе с оригинальной версией, Remastered и Snap.Furina.
 

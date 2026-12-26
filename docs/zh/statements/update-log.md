@@ -10,7 +10,11 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # 更新日志
 
-## Snap.Hutao.Extended 2.1.3.0 <Badge text="最新版" type="tip" />
+## Snap.Hutao.Extended 2.1.4.0 <Badge text="最新版" type="tip" />
+
+如果尚未设置游戏路径，首页的「启动游戏」卡片会提示你选择路径。尚未登录或选择角色时，「签到」卡片会显示所需操作。
+
+## Snap.Hutao.Extended 2.1.3.0
 
 Snap.Hutao.Extended 使用独立的 Windows 包，可与原版、Remastered 和 Snap.Furina 共存。
 

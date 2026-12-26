@@ -11,7 +11,11 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Log Pembaruan
 
-## Snap.Hutao.Extended 2.1.3.0 <Badge text="Terbaru" type="tip" />
+## Snap.Hutao.Extended 2.1.4.0 <Badge text="Terbaru" type="tip" />
+
+Kartu peluncur di beranda kini meminta Anda memilih lokasi game jika belum diatur. Kartu check-in memberi tahu Anda kapan harus masuk atau memilih karakter.
+
+## Snap.Hutao.Extended 2.1.3.0
 
 Snap.Hutao.Extended memiliki paket Windows tersendiri dan dapat dipasang bersama versi asli, Remastered, dan Snap.Furina.
 

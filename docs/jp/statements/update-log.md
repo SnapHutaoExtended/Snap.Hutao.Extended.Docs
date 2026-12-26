@@ -10,7 +10,11 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # 更新ログ
 
-## Snap.Hutao.Extended 2.1.3.0 <Badge text="最新版" type="tip" />
+## Snap.Hutao.Extended 2.1.4.0 <Badge text="最新版" type="tip" />
+
+ゲームのパスが未設定の場合、ホームの起動カードにパスの選択を促す案内が表示されます。ログインやキャラクターの選択が必要な場合は、チェックインカードに手順が表示されます。
+
+## Snap.Hutao.Extended 2.1.3.0
 
 Snap.Hutao.Extended は独立した Windows パッケージです。オリジナル版、Remastered、Snap.Furina と併用できます。
 

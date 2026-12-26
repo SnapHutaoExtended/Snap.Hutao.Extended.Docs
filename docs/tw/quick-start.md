@@ -15,6 +15,8 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 [Snap.Hutao.Extended · Windows x64](/tw/download)
 
 選擇 Windows x64 安裝程式，確認 Dakang233 Root CA 和發行者 SnapHutaoExtended。第一次啟動時，可選擇舊版資料庫或指定包含 Userdata.db 的資料夾。匯入會建立副本，之後請重新登入。
+
+首次啟動的資源約為 687.5 MiB。目前各畫質及套件選項共用同一套還原資源。你也可以略過預先下載，使用時再取得。
 :::
 
 遵循這篇快速開始文檔，你將可以快速地將胡桃工具箱設置為可用狀態。

@@ -15,6 +15,8 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 [Snap.Hutao.Extended · Windows x64](/jp/download)
 
 Windows x64 用インストーラーで Dakang233 Root CA と発行元 SnapHutaoExtended を確認します。初回起動時に旧版のデータベース、または Userdata.db があるフォルダーを選択できます。コピーの取り込み後に再度ログインしてください。
+
+初回ダウンロードは約 687.5 MiB です。現在は画質やパッケージの選択にかかわらず、同じ復元済みファイルを使用します。事前ダウンロードをスキップして必要な画像だけを取得することもできます。
 :::
 
 ::: important
