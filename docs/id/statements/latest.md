@@ -1,4 +1,5 @@
 ---
+description: "Pembaruan ini meningkatkan sinkronisasi pencapaian dan isi tas melalui Yae serta memperbaiki hilangnya informasi pengguna perlengkapan. Aplikasi dan penginstal kini bernama Snap Hutao Extended."
 comment: false
 externalLinkIcon: false
 index: false
@@ -15,20 +16,34 @@ backToTop: false
 pageInfo: false
 ---
 
-# Snap.Hutao.Extended 2.1.7.0
+# 2.1.8.0 Release
 
-Periksa Dakang233 Root CA dan penerbit SnapHutaoExtended sebelum memasang aplikasi. Tutup semua versi lama, termasuk yang masih berjalan di baki sistem, sebelum membuka versi 2.1.7.0 atau lebih baru.
+Pembaruan ini meningkatkan **sinkronisasi pencapaian dan isi tas melalui Yae** serta memperbaiki hilangnya informasi pengguna perlengkapan. Aplikasi dan penginstal kini bernama Snap Hutao Extended.
 
-Jika hanya ada satu `Userdata.db`, aplikasi akan mencadangkan lalu membukanya. Jika ada beberapa, pilih berdasarkan edisi, lokasi lengkap, ukuran, dan waktu modifikasi. Membatalkan pilihan akan menutup aplikasi. Untuk lokasi lain, pilih foldernya di halaman folder data saat penyiapan atau di Pengaturan.
+## 🎉 Fitur Baru
 
-Basis data yang kompatibel langsung dibuka. Jika struktur lama perlu diperbarui, aplikasi menguji salinan lebih dahulu lalu menjalankan pembaruan dalam satu transaksi. Akun, akun game, catatan, riwayat permohonan, dan pengaturan tetap tersimpan. Layanan mungkin meminta verifikasi ulang.
+- **【🎉Baru】** Penginstal mengikuti bahasa tampilan pilihan Windows dan tersedia dalam bahasa Inggris, Mandarin Sederhana, dan Mandarin Tradisional.
+- **【🎉Baru】** Jika hanya data item yang diterima, aplikasi memberi tahu bahwa informasi karakter yang memakai perlengkapan tidak tersedia.
 
-Basis data baru disimpan di `Dokumen\Hutao`. Basis data di lokasi permanen tetap digunakan di tempatnya. Basis data di `Packages` disalin lengkap. Jika sudah ada berkas dengan nama yang sama, aplikasi membuat folder terpisah di `Snap.Hutao.Extended.Libraries`. Simpan cadangan asli bersama berkas jurnal di `Dokumen\Hutao\Snap.Hutao.Extended.Backups`. Jangan unggah ke tempat umum karena cadangan memuat informasi pribadi.
+## ✨ Peningkatan
 
-Salinan yang diimpor oleh versi 2.1.6.0 atau sebelumnya mungkin tidak berisi akun. Pilih basis data asli yang masih menyimpan catatan lengkap. Aplikasi tidak menggabungkan basis data secara otomatis. Jika kedua basis data berisi catatan baru, simpan keduanya dan jangan menimpa berkas. Jika basis data rusak, sedang digunakan, atau tidak didukung, aplikasi akan berhenti. Periksa lokasi asli dan izin akses, tutup aplikasi lain yang menggunakannya, lalu coba lagi.
+- **【✨Peningkatan】** Menu Mulai, judul jendela, dan penginstal menampilkan Snap Hutao Extended. Nama lengkap Snap Hutao Unofficial Extended (HutaoUE) tercantum di Pengaturan.
+- **【✨Peningkatan】** Pembaruan Yae.Lib ke 5.6.1 meningkatkan kompatibilitas sinkronisasi di berbagai versi gim.
+
+## 🔨 Perbaikan Masalah
+
+- **【🔨Perbaikan】** Memperbaiki kegagalan sinkronisasi pencapaian atau isi tas saat sebagian data karakter tidak tersedia.
+- **【🔨Perbaikan】** Jika suatu perlengkapan cocok dengan tepat satu data di profil aktif, informasi pemakai sebelumnya disimpan. Jika tidak ada kecocokan yang pasti, pemakainya tetap tidak diketahui.
+- **【🔨Perbaikan】** Penginstal tidak lagi menawarkan versi yang lebih lama sebagai pembaruan.
+
+## Catatan Penggunaan
+
+Untuk memperbarui versi 2.1.7.0, periksa pembaruan di aplikasi. Tutup edisi lain terlebih dahulu. Jika ada beberapa berkas `Userdata.db`, pilih berdasarkan lokasi, ukuran, dan waktu modifikasi. Jangan menimpa salinan lainnya.
+
+[Catatan Perubahan Lengkap](/id/statements/update-log)
 
 [Simpan akun dan basis data](/id/advanced/msix-migration)
 
-[Panduan instalasi](/id/quick-start) · [Riwayat versi](/id/statements/update-log) · [Laporkan masalah](/id/statements/bug-report)
+[Panduan instalasi](/id/quick-start) · [Laporkan masalah](/id/statements/bug-report)
 
 [简体中文](/zh/statements/latest) · [繁體中文](/tw/statements/latest) · [English](/en/statements/latest) · [日本語](/jp/statements/latest) · [Bahasa Indonesia](/id/statements/latest) · [Русский](/ru/statements/latest)

@@ -4,13 +4,13 @@ category: [Объявления]
 icon: iconfont icon-debug
 order: 2
 comment: false
-description: Snap.Hutao.Extended · Перед отправкой
+description: Snap Hutao Extended · Перед отправкой
 ---
 
 # Отправка отчета об ошибке
 
-::: info Snap.Hutao.Extended
-Укажите версию Snap.Hutao.Extended, шаги воспроизведения и версию Windows. При наличии доступа к репозиторию оставьте сообщение в [трекере Extended](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues).
+::: info Snap Hutao Extended
+Укажите версию Snap Hutao Extended, шаги воспроизведения и версию Windows. При наличии доступа к репозиторию оставьте сообщение в [трекере Extended](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues).
 :::
 
 ## Перед отправкой

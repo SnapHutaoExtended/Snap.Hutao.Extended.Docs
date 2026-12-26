@@ -1,16 +1,17 @@
 ---
 layout: home
 
-title: Главная
-titleTemplate: Snap.Hutao.Extended
+title: Snap Hutao Extended
+titleTemplate: false
+description: "Snap Hutao Unofficial Extended (HutaoUE) объединяет запуск игры, историю молитв, достижения и заметки в реальном времени. Проект независимо поддерживает SnapHutaoExtended."
 
 hero:
-  name: Snap.Hutao.Extended
-  text: Открытый многофункциональный инструментарий для Windows
-  tagline: Продвинутый лаунчер, экспорт истории молитв, заметки в реальном времени и многое другое для игроков на ПК.
+  name: Snap Hutao Extended
+  text: Инструменты для Genshin Impact в Windows
+  tagline: Snap Hutao Unofficial Extended (HutaoUE) объединяет запуск игры, историю молитв, достижения и заметки в реальном времени. Проект независимо поддерживает SnapHutaoExtended.
   image:
     src: /assets/logo.png
-    alt: Snap.Hutao.Extended
+    alt: Snap Hutao Extended
   actions:
     - theme: brand
       text: Начать

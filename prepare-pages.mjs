@@ -31,14 +31,14 @@ for (const [path, available] of pages) {
   writeFileSync(out, [
     '<!doctype html><html><head><meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width,initial-scale=1">',
-    '<meta name="robots" content="noindex"><title>Snap.Hutao.Extended</title>',
+    '<meta name="robots" content="noindex"><title>Snap Hutao Extended</title>',
     '<script>(function(){',
     'var available=' + JSON.stringify(available) + ';',
     'var lang=(navigator.language || "en").toLowerCase();',
     'var target=lang.startsWith("zh") ? (/-(tw|hk|mo|hant)(-|$)/.test(lang) ? "tw" : "zh") : lang.startsWith("ja") ? "jp" : lang.split("-")[0];',
     'if(!available.includes(target))target=available.includes("en")?"en":available[0];',
     'location.replace("/"+target+"/' + path + '"+location.search+location.hash);',
-    '})();</script></head><body><main><h1>Snap.Hutao.Extended</h1>',
+    '})();</script></head><body><main><h1>Snap Hutao Extended</h1>',
     '<nav>' + links.join(' · ') + '</nav></main></body></html>',
   ].join('\n'))
 }

@@ -10,8 +10,8 @@ order: 4
 
 # Пользовательское соглашение и Юридические уведомления
 
-::: info Snap.Hutao.Extended
-Ниже приведён исходный текст о команде и сервисах вышестоящего проекта. SnapHutaoExtended самостоятельно поддерживает Snap.Hutao.Extended и сервисы на [hutao.dakang233.com](https://hutao.dakang233.com/).
+::: info Snap Hutao Extended
+Ниже приведён исходный текст о команде и сервисах вышестоящего проекта. SnapHutaoExtended самостоятельно поддерживает Snap Hutao Extended и сервисы на [hutao.dakang233.com](https://hutao.dakang233.com/).
 :::
 
 ## Общие положения

@@ -5,14 +5,14 @@ category: [機能, チュートリアル]
 comment: false
 icon: iconfont icon-launch
 order: 5
-description: Snap.Hutao.Extended · クイックスタート
+description: Snap Hutao Extended · クイックスタート
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!1797064093.png
 ---
 
 # クイックスタート
 
-::: info Snap.Hutao.Extended
-[Snap.Hutao.Extended · Windows x64](/jp/download)
+::: info Snap Hutao Unofficial Extended (HutaoUE)
+[Snap Hutao Extended · Windows x64](/jp/download)
 
 インストール前に Dakang233 Root CA と発行元 SnapHutaoExtended を確認してください。タスクトレイを含め、旧版をすべて終了してから 2.1.7.0 以降を起動します。
 
@@ -50,9 +50,9 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 
 > **2025年1月のWindows更新プログラム [KB5049981](https://support.microsoft.com/en-us/topic/january-14-2025-kb5049981-os-builds-19044-5371-and-19045-5371-12f3788f-6e7d-4524-8ab3-27d1666e0510) は、Windows 10上でSnap Hutaoを実行するための必須条件です。これはBuild 19045.5371以降に含まれています。**
 
-## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Snap.Hutao.Extended のダウンロード
+## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Snap Hutao Extended のダウンロード
 
-[ダウンロードページ](/jp/download)から x64 インストーラーを入手してください。Snap.Hutao.Extended は原版、Remastered、Snap.Furina と併用できます。
+[ダウンロードページ](/jp/download)から x64 インストーラーを入手してください。Snap Hutao Extended は原版、Remastered、Snap.Furina と併用できます。
 
 ::: warning Dakang233 Root CA
 管理者権限が必要です。Dakang233 Root CA を信頼する場合のみ承認してください。ローカルコンピューターの信頼されたルート証明書ストアに追加され、すべてのユーザーに影響します。コード署名の発行元は SnapHutaoExtended です。
@@ -60,7 +60,7 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
-## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Snap.Hutao.Extended のアップデート
+## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Snap Hutao Extended のアップデート
 
 アプリ内で更新を確認するか、最新のインストーラーを実行してください。
 

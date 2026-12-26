@@ -199,9 +199,9 @@ const locale = computed(() => {
 // Localization
 const messages: Record<string, Record<string, string>> = {
   zh: {
-    title: '感谢您下载 Snap.Hutao.Extended',
+    title: '感谢您下载胡桃延续版',
     subtitle: 'Windows x64 · Dakang233 Root CA',
-    channel_notice: '此页面自动下载 Snap.Hutao.Extended.Deployment.exe 安装程序。',
+    channel_notice: '此页面自动下载 Snap.Hutao.Extended.Deployment_1.0.6_x64.exe 安装程序。',
     github_backup: 'GitHub 备用下载',
     releases_link: 'Windows App Installer',
     checking: '正在获取最新版本信息...',
@@ -221,9 +221,9 @@ const messages: Record<string, Record<string, string>> = {
     browser: '浏览器',
   },
   en: {
-    title: 'Thank you for downloading Snap.Hutao.Extended',
+    title: 'Thank you for downloading Snap Hutao Extended',
     subtitle: 'Windows x64 · Dakang233 Root CA',
-    channel_notice: 'This page automatically downloads the Snap.Hutao.Extended.Deployment.exe installer.',
+    channel_notice: 'This page automatically downloads the Snap.Hutao.Extended.Deployment_1.0.6_x64.exe installer.',
     github_backup: 'Download from GitHub',
     releases_link: 'Windows App Installer',
     checking: 'Checking for the latest version...',
@@ -243,9 +243,9 @@ const messages: Record<string, Record<string, string>> = {
     browser: 'Browser',
   },
   id: {
-    title: 'Terima kasih telah mengunduh Snap.Hutao.Extended',
+    title: 'Terima kasih telah mengunduh Snap Hutao Extended',
     subtitle: 'Windows x64 · Dakang233 Root CA',
-    channel_notice: 'Halaman ini otomatis mengunduh penginstal Snap.Hutao.Extended.Deployment.exe.',
+    channel_notice: 'Halaman ini otomatis mengunduh penginstal Snap.Hutao.Extended.Deployment_1.0.6_x64.exe.',
     github_backup: 'Unduh dari GitHub',
     releases_link: 'Windows App Installer',
     checking: 'Memeriksa versi terbaru...',
@@ -265,9 +265,9 @@ const messages: Record<string, Record<string, string>> = {
     browser: 'Peramban',
   },
   jp: {
-    title: 'Snap.Hutao.Extended をダウンロードいただきありがとうございます',
+    title: 'Snap Hutao Extended をダウンロードいただきありがとうございます',
     subtitle: 'Windows x64 · Dakang233 Root CA',
-    channel_notice: 'このページでは Snap.Hutao.Extended.Deployment.exe インストーラーを自動でダウンロードします。',
+    channel_notice: 'このページでは Snap.Hutao.Extended.Deployment_1.0.6_x64.exe インストーラーを自動でダウンロードします。',
     github_backup: 'GitHub からダウンロード',
     releases_link: 'Windows App Installer',
     checking: '最新バージョンを確認中...',
@@ -287,9 +287,9 @@ const messages: Record<string, Record<string, string>> = {
     browser: 'ブラウザ',
   },
   ru: {
-    title: 'Спасибо за скачивание Snap.Hutao.Extended',
+    title: 'Спасибо за скачивание Snap Hutao Extended',
     subtitle: 'Windows x64 · Dakang233 Root CA',
-    channel_notice: 'Эта страница автоматически загружает установщик Snap.Hutao.Extended.Deployment.exe.',
+    channel_notice: 'Эта страница автоматически загружает установщик Snap.Hutao.Extended.Deployment_1.0.6_x64.exe.',
     github_backup: 'Скачать с GitHub',
     releases_link: 'Windows App Installer',
     checking: 'Получение информации о последней версии...',
@@ -309,9 +309,9 @@ const messages: Record<string, Record<string, string>> = {
     browser: 'Браузер',
   },
   tw: {
-    title: '感謝您下載 Snap.Hutao.Extended',
+    title: '感謝您下載胡桃延續版',
     subtitle: 'Windows x64 · Dakang233 Root CA',
-    channel_notice: '本頁會自動下載 Snap.Hutao.Extended.Deployment.exe 安裝程式。',
+    channel_notice: '本頁會自動下載 Snap.Hutao.Extended.Deployment_1.0.6_x64.exe 安裝程式。',
     github_backup: 'GitHub 備用下載',
     releases_link: 'Windows App Installer',
     checking: '正在獲取最新版本資訊...',
@@ -369,13 +369,13 @@ async function fetchData() {
     // The R2 feed may be published ahead of or behind the matching GitHub release.
     // Only group mirrors under one digest when both refer to the same signed file.
     const verified: Mirror[] = [{ ...mirrors[0], mirror_name: 'R2' }]
-    if (json.data.file_name === 'Snap.Hutao.Extended.Deployment_1.0.5_x64.exe'
+    if (json.data.file_name === 'Snap.Hutao.Extended.Deployment_1.0.6_x64.exe'
       && mirrors[0].url.endsWith('/' + json.data.file_name)
-      && (json.data.validation || json.data.sha256)?.toUpperCase() === 'D496631D41763324C5737174FC5611BC6331654A6B85664FCAB98DB021C2B7C8') {
+      && (json.data.validation || json.data.sha256)?.toUpperCase() === '212BAA9CC211BDDF6C613F03C21C18028044CBF65356CAE629FDB83394E972FD') {
       verified.push({
         mirror_name: 'GitHub Releases',
         mirror_type: 'direct',
-        url: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.7.0/' + json.data.file_name,
+        url: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.8.0/' + json.data.file_name,
       })
     }
     data.value = { ...json.data, mirrors: verified }

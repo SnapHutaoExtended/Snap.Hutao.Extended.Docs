@@ -4,22 +4,17 @@ category: [Announcement, Project, Features]
 comment: false
 icon: iconfont icon-workingDirectory
 order: 6
-description: Snap Hutao adalah proyek program open-source di GitHub, dan kami sangat menghargai kolaborasi dari komunitas untuk menjaga agar proyek ini tetap dinamis.
+description: Snap Hutao Unofficial Extended (HutaoUE) menggabungkan peluncur gim, riwayat Permohonan, pencapaian, dan catatan waktu nyata. Dikelola secara independen oleh SnapHutaoExtended.
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!1797064093.png
 ---
 
 # Deskripsi Proyek
 
-::: center
-![banner](https://img.alicdn.com/imgextra/i3/1797064093/O1CN01eHCaOA1g6e2ZLa3PA_!!1797064093.png_.webp)
-<a href="https://trendshift.io/repositories/2009" target="_blank"><img src="https://trendshift.io/api/badge/repositories/2009" alt="DGP-Studio%2FSnap.Hutao | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-:::
+**Snap Hutao Unofficial Extended (HutaoUE)** adalah edisi yang dikelola secara independen oleh SnapHutaoExtended. Edisi ini berbasis Snap Hutao dan Snap Hutao Remastered dan tidak berafiliasi dengan kedua tim tersebut. Cari **Snap Hutao Extended** di menu Mulai, bilah judul, dan penginstal.
 
-Snap Hutao adalah toolkit Genshin Impact open-source di bawah lisensi MIT, yang dirancang khusus untuk platform Windows modern guna meningkatkan pengalaman bermain bagi para pemain desktop. Dengan menggabungkan sumber daya resmi dengan fitur-fitur baru yang dikembangkan oleh tim, Snap Hutao menawarkan serangkaian alat yang komprehensif dan praktis tanpa bergantung pada perangkat seluler. Selain itu, Snap Hutao secara ketat memastikan keamanan alat dengan tidak merusak atau memodifikasi file game.
+[Simpan akun dan basis data](/id/advanced/msix-migration)
 
-Proyek Snap Hutao dikemas menggunakan format MSIX. MSIX adalah format pengemasan aplikasi asli Windows yang menyediakan instalasi, pembaruan, dan penghapusan yang lebih baik. Dengan teknologi *sandboxing*-nya, aplikasi yang dikemas dengan MSIX beroperasi di lingkungan terisolasi, mencegah modifikasi langsung ke sumber daya sistem dan secara signifikan meningkatkan keamanan dan stabilitas sistem. Selain itu, format MSIX memastikan tidak ada file sisa atau entri registri yang tertinggal setelah dihapus, menjaga kebersihan sistem.
-
-## Masalah Desktop Genshin Impact yang Diselesaikan oleh Snap Hutao
+## Masalah Desktop Genshin Impact yang Diselesaikan oleh Snap Hutao Extended
 
 | Fitur | Seluler | Desktop | Solusi Snap Hutao |
 | :---: | :---: | :---: | :---: |

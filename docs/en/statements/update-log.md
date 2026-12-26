@@ -11,7 +11,33 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Update Logs
 
-## Snap.Hutao.Extended 2.1.7.0 <Badge text="Latest" type="tip" />
+## 2.1.8.0 Release <Badge text="Latest" type="tip" />
+
+This release improves **achievement and backpack sync with Yae** and fixes lost equipment assignments. The app and installer now use the name Snap Hutao Extended.
+
+### 🎉 New Features
+
+- **【🎉New】** Setup is available in English, Simplified Chinese and Traditional Chinese and follows your preferred Windows UI language.
+- **【🎉New】** Backpack sync tells you when it retrieved items without information about who equipped them.
+
+### ✨ Improvements
+
+- **【✨Improved】** Look for Snap Hutao Extended in Start, window titles and Setup. Settings shows the full name, Snap Hutao Unofficial Extended (HutaoUE).
+- **【✨Improved】** Updated Yae.Lib to 5.6.1 for better compatibility when syncing achievements and inventory across game versions.
+
+### 🔨 Bug Fixes
+
+- **【🔨Fix】** Fixed a problem that could prevent achievement or backpack sync when some character data was missing.
+- **【🔨Fix】** Backpack sync now retains the previous owner of a uniquely matched piece of equipment in the current profile. Unmatched items show an unknown owner.
+- **【🔨Fix】** Setup no longer offers an older version as an update.
+
+### Usage Notes
+
+To upgrade from 2.1.7.0, check for updates in the app. Close other editions first. If you find multiple copies of `Userdata.db`, choose by path, size and modification time. Keep the other copies intact.
+
+[Full Changelog](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/tag/v2.1.8.0)
+
+## Snap.Hutao.Extended 2.1.7.0
 
 With one `Userdata.db`, the app backs it up and opens it. With several, choose by edition, path, size and modification time. Cancel to exit. For a location outside the list, select its folder in the setup wizard or Settings.
 

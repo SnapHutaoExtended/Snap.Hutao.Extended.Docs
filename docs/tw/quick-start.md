@@ -5,14 +5,14 @@ category: [功能, 教程]
 comment: false
 icon: iconfont icon-launch
 order: 5
-description: Snap.Hutao.Extended · 快速開始
+description: 胡桃延續版 · 快速開始
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!1797064093.png
 ---
 
 # 快速開始
 
-::: info Snap.Hutao.Extended
-[Snap.Hutao.Extended · Windows x64](/tw/download)
+::: info 胡桃非官方延續版（HutaoUE）
+[胡桃延續版 · Windows x64](/tw/download)
 
 安裝前核對 Dakang233 Root CA 和發行者 SnapHutaoExtended。請先完全結束舊版胡桃，包含通知區域中的背景程式，再啟動 2.1.7.0 或更新版本。
 
@@ -46,9 +46,9 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 
 > **2025年1月發佈的 Windows [KB5049981](https://support.microsoft.com/en-us/topic/january-14-2025-kb5049981-os-builds-19044-5371-and-19045-5371-12f3788f-6e7d-4524-8ab3-27d1666e0510) 補丁是在 Windows 10 平臺運行 Snap Hutao 的必要條件，其已包含在 Windows 10 Build 19045.5371 及更高版本中。**
 
-## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> 下載Snap.Hutao.Extended
+## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> 下載胡桃延續版
 
-從[下載頁](/tw/download)取得 x64 安裝程式。Snap.Hutao.Extended 可與原版、Remastered、Snap.Furina 並存。
+從[下載頁](/tw/download)取得 x64 安裝程式。胡桃延續版 可與原版、Remastered、Snap.Furina 並存。
 
 ::: warning Dakang233 Root CA
 安裝程式會要求管理員權限。請僅在信任 Dakang233 Root CA 時確認。此根憑證會加入本機受信任的根憑證授權單位，影響這部電腦的所有使用者。程式碼簽署發行者為 SnapHutaoExtended。
@@ -56,7 +56,7 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
-## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> 更新Snap.Hutao.Extended
+## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> 更新胡桃延續版
 
 在應用程式中檢查更新，或重新執行最新版安裝程式。
 

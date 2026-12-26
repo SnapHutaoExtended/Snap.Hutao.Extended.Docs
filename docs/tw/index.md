@@ -1,16 +1,17 @@
 ﻿---
 layout: home
 
-title: 首頁
-titleTemplate: Snap.Hutao.Extended
+title: 胡桃延續版
+titleTemplate: false
+description: "胡桃非官方延續版（HutaoUE）由 SnapHutaoExtended 獨立維護，提供遊戲啟動、祈願紀錄、成就管理與即時便箋等功能。"
 
 hero:
-  name: Snap.Hutao.Extended
-  text: 為 Windows 平臺打造的開源多功能工具箱
-  tagline: 程序基於胡桃工具箱二次開發，涵蓋高級啟動器、祈願記錄導出、實時便箋等功能，全面提升桌面端玩家的遊戲體驗。
+  name: 胡桃延續版
+  text: 為 Windows 玩家打造的原神工具箱
+  tagline: 胡桃非官方延續版（HutaoUE）由 SnapHutaoExtended 獨立維護，提供遊戲啟動、祈願紀錄、成就管理與即時便箋等功能。
   image:
     src: /assets/logo.png
-    alt: Snap.Hutao.Extended
+    alt: 胡桃延續版
   actions:
     - theme: brand
       text: 開始使用

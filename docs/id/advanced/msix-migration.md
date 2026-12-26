@@ -19,4 +19,4 @@ Salinan yang diimpor oleh versi 2.1.6.0 atau sebelumnya mungkin tidak berisi aku
 
 Hubungkan dahulu drive eksternal. Jika berkas sebelumnya tidak tersedia, aplikasi tidak otomatis beralih ke basis data lain. Beberapa kolom lama tetap tersimpan di tabel riwayat `__Extended_` meskipun tidak lagi ditampilkan.
 
-[Panduan cepat](/id/quick-start) · [Menghapus Snap.Hutao.Extended](/id/advanced/uninstall)
+[Panduan cepat](/id/quick-start) · [Menghapus Snap Hutao Extended](/id/advanced/uninstall)

@@ -1,7 +1,7 @@
 ---
 layout: home
 hero:
-  name: Snap.Hutao.Extended
+  name: Snap Hutao Extended
   text: 文档 · Documentation
   tagline: 重定向中...  Redirecting...
 ---

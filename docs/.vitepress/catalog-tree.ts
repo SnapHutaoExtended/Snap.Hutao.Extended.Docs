@@ -37,7 +37,7 @@ export const catalogTrees = {
           "path": "zh/advanced/msix-migration"
         },
         "uninstall": {
-          "title": "卸载 Snap.Hutao.Extended",
+          "title": "卸载 胡桃延续版",
           "path": "zh/advanced/uninstall"
         }
       }
@@ -263,7 +263,7 @@ export const catalogTrees = {
       "path": "zh/i18n"
     },
     "index": {
-      "title": "首页",
+      "title": "胡桃延续版",
       "path": "zh"
     },
     "menu": {
@@ -295,7 +295,7 @@ export const catalogTrees = {
           "path": "zh/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.7.0",
+          "title": "2.1.8.0 Release",
           "path": "zh/statements/latest"
         },
         "privacy-notice": {
@@ -359,7 +359,7 @@ export const catalogTrees = {
           "path": "en/advanced/msix-migration"
         },
         "uninstall": {
-          "title": "Uninstall Snap.Hutao.Extended",
+          "title": "Uninstall Snap Hutao Extended",
           "path": "en/advanced/uninstall"
         }
       }
@@ -585,7 +585,7 @@ export const catalogTrees = {
       "path": "en/i18n"
     },
     "index": {
-      "title": "Home",
+      "title": "Snap Hutao Extended",
       "path": "en"
     },
     "menu": {
@@ -621,7 +621,7 @@ export const catalogTrees = {
           "path": "en/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.7.0",
+          "title": "2.1.8.0 Release",
           "path": "en/statements/latest"
         },
         "privacy-notice": {
@@ -689,7 +689,7 @@ export const catalogTrees = {
           "path": "ru/advanced/msix-migration"
         },
         "uninstall": {
-          "title": "Удаление Snap.Hutao.Extended",
+          "title": "Удаление Snap Hutao Extended",
           "path": "ru/advanced/uninstall"
         }
       }
@@ -915,7 +915,7 @@ export const catalogTrees = {
       "path": "ru/i18n"
     },
     "index": {
-      "title": "Главная",
+      "title": "Snap Hutao Extended",
       "path": "ru"
     },
     "menu": {
@@ -955,7 +955,7 @@ export const catalogTrees = {
           "path": "ru/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.7.0",
+          "title": "2.1.8.0 Release",
           "path": "ru/statements/latest"
         },
         "privacy-notice": {
@@ -1019,7 +1019,7 @@ export const catalogTrees = {
           "path": "id/advanced/msix-migration"
         },
         "uninstall": {
-          "title": "Menghapus Snap.Hutao.Extended",
+          "title": "Menghapus Snap Hutao Extended",
           "path": "id/advanced/uninstall"
         }
       }
@@ -1245,7 +1245,7 @@ export const catalogTrees = {
       "path": "id/i18n"
     },
     "index": {
-      "title": "Beranda",
+      "title": "Snap Hutao Extended",
       "path": "id"
     },
     "menu": {
@@ -1285,7 +1285,7 @@ export const catalogTrees = {
           "path": "id/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.7.0",
+          "title": "2.1.8.0 Release",
           "path": "id/statements/latest"
         },
         "privacy-notice": {
@@ -1349,7 +1349,7 @@ export const catalogTrees = {
           "path": "jp/advanced/msix-migration"
         },
         "uninstall": {
-          "title": "Snap.Hutao.Extended のアンインストール",
+          "title": "Snap Hutao Extended のアンインストール",
           "path": "jp/advanced/uninstall"
         }
       }
@@ -1575,7 +1575,7 @@ export const catalogTrees = {
       "path": "jp/i18n"
     },
     "index": {
-      "title": "ホーム",
+      "title": "Snap Hutao Extended",
       "path": "jp"
     },
     "menu": {
@@ -1611,7 +1611,7 @@ export const catalogTrees = {
           "path": "jp/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.7.0",
+          "title": "2.1.8.0 Release",
           "path": "jp/statements/latest"
         },
         "privacy-notice": {
@@ -1675,7 +1675,7 @@ export const catalogTrees = {
           "path": "tw/advanced/msix-migration"
         },
         "uninstall": {
-          "title": "解除安裝 Snap.Hutao.Extended",
+          "title": "解除安裝 胡桃延續版",
           "path": "tw/advanced/uninstall"
         }
       }
@@ -1901,7 +1901,7 @@ export const catalogTrees = {
       "path": "tw/i18n"
     },
     "index": {
-      "title": "首頁",
+      "title": "胡桃延續版",
       "path": "tw"
     },
     "menu": {
@@ -1933,7 +1933,7 @@ export const catalogTrees = {
           "path": "tw/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.7.0",
+          "title": "2.1.8.0 Release",
           "path": "tw/statements/latest"
         },
         "privacy-notice": {

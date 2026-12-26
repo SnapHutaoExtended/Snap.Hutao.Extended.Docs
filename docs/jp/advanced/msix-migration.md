@@ -19,4 +19,4 @@ description: アカウントとデータベースの引き継ぎ
 
 外付けドライブを先に接続してください。前回のデータベースがオフラインの場合、別のデータベースには自動で切り替わりません。画面に表示されなくなった一部の旧項目も `__Extended_` 履歴テーブルに残ります。
 
-[クイックスタート](/jp/quick-start) · [Snap.Hutao.Extended のアンインストール](/jp/advanced/uninstall)
+[クイックスタート](/jp/quick-start) · [Snap Hutao Extended のアンインストール](/jp/advanced/uninstall)

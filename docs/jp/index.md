@@ -1,16 +1,17 @@
 ---
 layout: home
 
-title: ホーム
-titleTemplate: Snap.Hutao.Extended
+title: Snap Hutao Extended
+titleTemplate: false
+description: "Snap Hutao Unofficial Extended（HutaoUE）は、ゲームの起動、祈願履歴、アチーブメント管理、リアルタイムノートをまとめて使えるツールです。SnapHutaoExtended が独自に保守しています。"
 
 hero:
-  name: Snap.Hutao.Extended
-  text: Windows向けオープンソース多機能ツールボックス
-  tagline: 高度なランチャー、祈願記録の出力、リアルタイムノートなど、PCプレイヤーの体験を全面的に向上させます。
+  name: Snap Hutao Extended
+  text: Windows 向け「原神」ツールボックス
+  tagline: Snap Hutao Unofficial Extended (HutaoUE)は、ゲームの起動、祈願履歴、アチーブメント管理、リアルタイムノートをまとめて使えるツールです。SnapHutaoExtended が独自に保守しています。
   image:
     src: /assets/logo.png
-    alt: Snap.Hutao.Extended
+    alt: Snap Hutao Extended
   actions:
     - theme: brand
       text: はじめる

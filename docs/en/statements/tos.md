@@ -12,8 +12,8 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # User Agreement and Legal Notices
 
-::: info Snap.Hutao.Extended
-The text below describes the upstream project and its services. SnapHutaoExtended independently maintains Snap.Hutao.Extended and runs its services at [hutao.dakang233.com](https://hutao.dakang233.com/).
+::: info Snap Hutao Extended
+The text below describes the upstream project and its services. SnapHutaoExtended independently maintains Snap Hutao Extended and runs its services at [hutao.dakang233.com](https://hutao.dakang233.com/).
 :::
 
 ## General Provisions

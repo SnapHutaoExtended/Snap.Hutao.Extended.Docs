@@ -19,4 +19,4 @@ A copy imported by 2.1.6.0 or earlier may lack accounts. Choose the original tha
 
 Connect removable drives first. If the previously selected file is offline, the app will not switch to another database automatically. Some retired fields remain in `__Extended_` history tables even when they no longer appear in the interface.
 
-[Quick start](/en/quick-start) · [Uninstall Snap.Hutao.Extended](/en/advanced/uninstall)
+[Quick start](/en/quick-start) · [Uninstall Snap Hutao Extended](/en/advanced/uninstall)

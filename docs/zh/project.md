@@ -4,15 +4,14 @@ category: [公告, 项目, 功能]
 comment: false
 icon: iconfont icon-workingDirectory
 order: 6
-description: Snap Hutao Remastered 是一个开源于 GitHub 的程序项目，我们广泛接受来自社区的合作以让这个项目获得更多的活力。
+description: 胡桃非官方延续版（HutaoUE）由 SnapHutaoExtended 独立维护，提供游戏启动、祈愿记录、成就管理和实时便笺等功能。
 ---
 
 # 项目说明
 
-胡桃重制版是一款基于 MIT 协议开源的原神工具箱，是依托原胡桃工具箱项目开发的，专为现代化 Windows 平台设计，旨在改善桌面端玩家的游戏体验。通过结合官方资源与团队自主设计的全新功能，它提供了一套全面而实用的工具集，无需依赖任何移动设备。同时，它严格遵守非破坏性原则，不对游戏客户端进行任何修改，确保工具箱的使用安全性。
+**胡桃非官方延续版（HutaoUE）** 由 SnapHutaoExtended 基于胡桃工具箱和胡桃重制版独立维护，与 DGP Studio 和重制版团队没有隶属关系。开始菜单、窗口和安装器中显示的名称为「胡桃延续版」。
 
-Snap Hutao Remastered 项目采用 MSIX 格式进行打包。
-MSIX 是一种 Windows 原生的应用程序打包格式，其特性包括简化的软件安装、更新和卸载流程。通过沙盒技术，MSIX 打包的应用程序在隔离环境中运行，避免对系统资源的直接修改，从而显著提高系统安全性和稳定性。此外，MSIX 格式在卸载后不会留下任何残余文件或注册表条目，保障系统的整洁性。这些优势使 MSIX 成为开发者与用户管理软件的强大工具，提供流畅、安全、整洁的软件体验。
+[保留账号和数据库](/zh/advanced/msix-migration)
 
 ## 胡桃能解决的原神桌面端缺陷
 

@@ -1,16 +1,17 @@
 ﻿---
 layout: home
 
-title: Home
-titleTemplate: Snap.Hutao.Extended
+title: Snap Hutao Extended
+titleTemplate: false
+description: "Snap Hutao Unofficial Extended (HutaoUE) brings the game launcher, Wish history, achievements and real-time notes together. Maintained by SnapHutaoExtended."
 
 hero:
-  name: Snap.Hutao.Extended
-  text: Open-source multifunctional toolkit for Windows platform
-  tagline: The program is based on the secondary development of Hutao Toolbox, including advanced launcher, wish record export, real-time notes and other functions, comprehensively improving the gaming experience for desktop players. The documentation is universal for the Hutao project, include any branch!
+  name: Snap Hutao Extended
+  text: A Genshin Impact toolkit for Windows
+  tagline: Snap Hutao Unofficial Extended (HutaoUE) brings the game launcher, Wish history, achievements and real-time notes together. Maintained by SnapHutaoExtended.
   image:
     src: /assets/logo.png
-    alt: Snap.Hutao.Extended
+    alt: Snap Hutao Extended
   actions:
     - theme: brand
       text: Get Started

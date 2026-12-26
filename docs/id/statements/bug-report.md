@@ -4,13 +4,13 @@ category: [Announcement]
 icon: iconfont icon-debug
 order: 2
 comment: false
-description: Snap.Hutao.Extended · Sebelum mengirim laporan
+description: Snap Hutao Extended · Sebelum mengirim laporan
 ---
 
 # Mengirimkan Laporan Bug
 
-::: info Snap.Hutao.Extended
-Sertakan versi Snap.Hutao.Extended, langkah reproduksi dan versi Windows. Pengguna dengan akses repositori dapat melapor melalui [Issues Extended](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues).
+::: info Snap Hutao Extended
+Sertakan versi Snap Hutao Extended, langkah reproduksi dan versi Windows. Pengguna dengan akses repositori dapat melapor melalui [Issues Extended](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues).
 :::
 
 ## Sebelum mengirim laporan

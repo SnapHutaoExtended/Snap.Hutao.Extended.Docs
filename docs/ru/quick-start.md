@@ -5,14 +5,14 @@ category: [Функции, Руководство]
 comment: false
 icon: iconfont icon-launch
 order: 5
-description: Snap.Hutao.Extended · Быстрый старт
+description: Snap Hutao Extended · Быстрый старт
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!1797064093.png
 ---
 
 # Быстрый старт
 
-::: info Snap.Hutao.Extended
-[Snap.Hutao.Extended · Windows x64](/ru/download)
+::: info Snap Hutao Unofficial Extended (HutaoUE)
+[Snap Hutao Extended · Windows x64](/ru/download)
 
 Перед установкой проверьте Dakang233 Root CA и издателя SnapHutaoExtended. Полностью закройте старые версии, включая приложения в области уведомлений, и запустите версию 2.1.7.0 или новее.
 
@@ -50,9 +50,9 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 
 > **Обновление Windows от января 2025 года [KB5049981](https://support.microsoft.com/en-us/topic/january-14-2025-kb5049981-os-builds-19044-5371-and-19045-5371-12f3788f-6e7d-4524-8ab3-27d1666e0510) обязательно для запуска Snap Hutao на Windows 10. Оно включено в версию 19045.5371 и выше.**
 
-## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Загрузка Snap.Hutao.Extended
+## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Загрузка Snap Hutao Extended
 
-Скачайте установщик x64 на [странице загрузки](/ru/download). Snap.Hutao.Extended можно установить рядом с оригиналом, Remastered и Snap.Furina.
+Скачайте установщик x64 на [странице загрузки](/ru/download). Snap Hutao Extended можно установить рядом с оригиналом, Remastered и Snap.Furina.
 
 ::: warning Dakang233 Root CA
 Установщик запросит права администратора. Подтверждайте установку только при доверии к Dakang233 Root CA. Корневой сертификат будет добавлен для всех пользователей компьютера. Издатель подписи — SnapHutaoExtended.
@@ -60,7 +60,7 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
-## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Обновление Snap.Hutao.Extended
+## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Обновление Snap Hutao Extended
 
 Проверьте обновления в приложении или запустите последнюю версию установщика.
 

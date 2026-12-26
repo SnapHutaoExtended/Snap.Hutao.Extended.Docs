@@ -1,16 +1,17 @@
 ---
 layout: home
 
-title: Beranda
-titleTemplate: Snap.Hutao.Extended
+title: Snap Hutao Extended
+titleTemplate: false
+description: "Snap Hutao Unofficial Extended (HutaoUE) menggabungkan peluncur gim, riwayat Permohonan, pencapaian, dan catatan waktu nyata. Dikelola secara independen oleh SnapHutaoExtended."
 
 hero:
-  name: Snap.Hutao.Extended
-  text: Toolkit Serbaguna Open-source untuk Windows
-  tagline: Fitur peluncur tingkat lanjut, ekspor riwayat permohonan, catatan waktu nyata, dan lainnya untuk pemain desktop.
+  name: Snap Hutao Extended
+  text: Perangkat Genshin Impact untuk Windows
+  tagline: Snap Hutao Unofficial Extended (HutaoUE) menggabungkan peluncur gim, riwayat Permohonan, pencapaian, dan catatan waktu nyata. Dikelola secara independen oleh SnapHutaoExtended.
   image:
     src: /assets/logo.png
-    alt: Snap.Hutao.Extended
+    alt: Snap Hutao Extended
   actions:
     - theme: brand
       text: Mulai

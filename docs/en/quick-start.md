@@ -5,14 +5,14 @@ category: [Functionality, Tutorial]
 comment: false
 icon: iconfont icon-launch
 order: 5
-description: Snap.Hutao.Extended · Quick start
+description: Snap Hutao Extended · Quick start
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!1797064093.png
 ---
 
 # Quick Start
 
-::: info Snap.Hutao.Extended
-[Snap.Hutao.Extended · Windows x64](/en/download)
+::: info Snap Hutao Unofficial Extended (HutaoUE)
+[Snap Hutao Extended · Windows x64](/en/download)
 
 Check Dakang233 Root CA and the publisher SnapHutaoExtended before installing. Close every older copy of Snap Hutao, including tray processes, before starting version 2.1.7.0 or later.
 
@@ -46,9 +46,9 @@ Go to [**Download Page**](/en/download) to get the latest installer
 
 > **The January 2025 Windows update [KB5049981](https://support.microsoft.com/en-us/topic/january-14-2025-kb5049981-os-builds-19044-5371-and-19045-5371-12f3788f-6e7d-4524-8ab3-27d1666e0510) is a mandatory requirement for running Snap Hutao Remastered on Windows 10. It is included in Windows 10 Build 19045.5371 and later.**
 
-## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Download Snap.Hutao.Extended
+## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Download Snap Hutao Extended
 
-Get the x64 installer from the [download page](/en/download). Snap.Hutao.Extended installs alongside the original, Remastered and Snap.Furina.
+Get the x64 installer from the [download page](/en/download). Snap Hutao Extended installs alongside the original, Remastered and Snap.Furina.
 
 ::: warning Dakang233 Root CA
 The installer requests administrator access. Confirm only if you trust Dakang233 Root CA. Adding it to the local machine’s trusted root store affects all users of this computer. The code-signing publisher is SnapHutaoExtended.
@@ -56,7 +56,7 @@ The installer requests administrator access. Confirm only if you trust Dakang233
 SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
-## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Update Snap.Hutao.Extended
+## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Update Snap Hutao Extended
 
 Check for updates in the app or run the latest installer again.
 

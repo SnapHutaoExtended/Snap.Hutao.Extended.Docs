@@ -19,4 +19,4 @@ description: 保留账号和数据库
 
 如果原路径在移动硬盘上，先接好硬盘。曾经指定的库离线时，程序不会自动切换到其他库。部分旧版停用的字段会保存在库内的 `__Extended_` 历史表中，界面可能不再展示这些字段。
 
-[快速开始](/zh/quick-start) · [卸载 Snap.Hutao.Extended](/zh/advanced/uninstall)
+[快速开始](/zh/quick-start) · [卸载 胡桃延续版](/zh/advanced/uninstall)

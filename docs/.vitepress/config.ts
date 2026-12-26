@@ -46,9 +46,12 @@ const languageRedirectScript = `(function () {
         }
     })()`
 
+const upstreamCopyright = `版权所有 © 2023-${new Date().getFullYear()} DGP-Studio with 2025-${new Date().getFullYear()} Millennium-Science-Technology-R-D-Institute with 2025-${new Date().getFullYear()} SnapHutao Remastering Project`
+
 export default defineConfig({
     base: '/',
-    title: 'Snap.Hutao.Extended',
+    title: 'Snap Hutao Extended',
+    description: 'Snap Hutao Unofficial Extended (HutaoUE) · SnapHutaoExtended',
     outDir: './dist',
     publicDir: 'public',
     ignoreDeadLinks: true,
@@ -154,14 +157,21 @@ export default defineConfig({
     },
     locales: {
         root: {
+            title: '胡桃延续版',
             label: ' ',
             lang: 'zh-CN',
         },
         en: {
+            title: 'Snap Hutao Extended',
+            description: "Snap Hutao Unofficial Extended (HutaoUE) brings the game launcher, Wish history, achievements and real-time notes together. Maintained by SnapHutaoExtended.",
             label: 'English',
             lang: 'en-US',
             link: '/en/',
             themeConfig: {
+                footer: {
+                    message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · SnapHutaoExtended',
+                    copyright: upstreamCopyright,
+                },
                 nav: [
                     { text: 'Home', link: '/en/' },
                     { text: 'Document', link: '/en/menu' },
@@ -173,7 +183,7 @@ export default defineConfig({
                             {
                                 text: 'Service Availability',
                                 items: [
-                                    { text: 'Snap.Hutao.Extended', link: 'https://hutao.dakang233.com/' },
+                                    { text: 'Snap Hutao Extended', link: 'https://hutao.dakang233.com/' },
                                 ],
                             },
                             {
@@ -189,10 +199,16 @@ export default defineConfig({
             }
         },
         zh: {
+            title: '胡桃延续版',
+            description: "胡桃非官方延续版（HutaoUE）由 SnapHutaoExtended 独立维护，提供游戏启动、祈愿记录、成就管理和实时便笺等功能。",
             label: '简体中文',
             lang: 'zh-CN',
             link: '/zh/',
             themeConfig: {
+                footer: {
+                    message: '<a href="https://hutao.dakang233.com/">胡桃延续版</a> · SnapHutaoExtended',
+                    copyright: upstreamCopyright,
+                },
                 nav: [
                     { text: '首页', link: '/zh/' },
                     { text: '文档', link: '/zh/menu' },
@@ -204,7 +220,7 @@ export default defineConfig({
                             {
                                 text: '服务可用性',
                                 items: [
-                                    { text: 'Snap.Hutao.Extended', link: 'https://hutao.dakang233.com/' },
+                                    { text: '胡桃延续版', link: 'https://hutao.dakang233.com/' },
                                 ],
                             },
                             {
@@ -220,10 +236,16 @@ export default defineConfig({
             }
         },
         ru: {
+            title: 'Snap Hutao Extended',
+            description: "Snap Hutao Unofficial Extended (HutaoUE) объединяет запуск игры, историю молитв, достижения и заметки в реальном времени. Проект независимо поддерживает SnapHutaoExtended.",
             label: 'Русский',
             lang: 'ru-RU',
             link: '/ru/',
             themeConfig: {
+                footer: {
+                    message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · SnapHutaoExtended',
+                    copyright: upstreamCopyright,
+                },
                 nav: [
                     { text: 'Главная', link: '/ru/' },
                     { text: 'Документация', link: '/ru/menu' },
@@ -235,7 +257,7 @@ export default defineConfig({
                             {
                                 text: 'Доступность сервиса',
                                 items: [
-                                    { text: 'Snap.Hutao.Extended', link: 'https://hutao.dakang233.com/' },
+                                    { text: 'Snap Hutao Extended', link: 'https://hutao.dakang233.com/' },
                                 ],
                             },
                             {
@@ -251,10 +273,16 @@ export default defineConfig({
             }
         },
         id: {
+            title: 'Snap Hutao Extended',
+            description: "Snap Hutao Unofficial Extended (HutaoUE) menggabungkan peluncur gim, riwayat Permohonan, pencapaian, dan catatan waktu nyata. Dikelola secara independen oleh SnapHutaoExtended.",
             label: 'Bahasa Indonesia',
             lang: 'id-ID',
             link: '/id/',
             themeConfig: {
+                footer: {
+                    message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · SnapHutaoExtended',
+                    copyright: upstreamCopyright,
+                },
                 nav: [
                     { text: 'Beranda', link: '/id/' },
                     { text: 'Dokumentasi', link: '/id/menu' },
@@ -266,7 +294,7 @@ export default defineConfig({
                             {
                                 text: 'Ketersediaan Layanan',
                                 items: [
-                                    { text: 'Snap.Hutao.Extended', link: 'https://hutao.dakang233.com/' },
+                                    { text: 'Snap Hutao Extended', link: 'https://hutao.dakang233.com/' },
                                 ],
                             },
                             {
@@ -282,10 +310,16 @@ export default defineConfig({
             }
         },
         jp: {
+            title: 'Snap Hutao Extended',
+            description: "Snap Hutao Unofficial Extended（HutaoUE）は、ゲームの起動、祈願履歴、アチーブメント管理、リアルタイムノートをまとめて使えるツールです。SnapHutaoExtended が独自に保守しています。",
             label: '日本語',
             lang: 'ja-JP',
             link: '/jp/',
             themeConfig: {
+                footer: {
+                    message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · SnapHutaoExtended',
+                    copyright: upstreamCopyright,
+                },
                 nav: [
                     { text: 'ホーム', link: '/jp/' },
                     { text: 'ドキュメント', link: '/jp/menu' },
@@ -297,7 +331,7 @@ export default defineConfig({
                             {
                                 text: 'サービスの可用性',
                                 items: [
-                                    { text: 'Snap.Hutao.Extended', link: 'https://hutao.dakang233.com/' },
+                                    { text: 'Snap Hutao Extended', link: 'https://hutao.dakang233.com/' },
                                 ],
                             },
                             {
@@ -313,10 +347,16 @@ export default defineConfig({
             }
         },
         tw: {
+            title: '胡桃延續版',
+            description: "胡桃非官方延續版（HutaoUE）由 SnapHutaoExtended 獨立維護，提供遊戲啟動、祈願紀錄、成就管理與即時便箋等功能。",
             label: '繁體中文',
             lang: 'zh-TW',
             link: '/tw/',
             themeConfig: {
+                footer: {
+                    message: '<a href="https://hutao.dakang233.com/">胡桃延續版</a> · SnapHutaoExtended',
+                    copyright: upstreamCopyright,
+                },
                 nav: [
                     { text: '首頁', link: '/tw/' },
                     { text: '文檔', link: '/tw/menu' },
@@ -328,7 +368,7 @@ export default defineConfig({
                             {
                                 text: '服務可用性',
                                 items: [
-                                    { text: 'Snap.Hutao.Extended', link: 'https://hutao.dakang233.com/' },
+                                    { text: '胡桃延續版', link: 'https://hutao.dakang233.com/' },
                                 ],
                             },
                             {
@@ -477,8 +517,8 @@ export default defineConfig({
             { icon: 'github', link: 'https://github.com/SnapHutaoExtended' },
         ],
         footer: {
-            message: '<a href="https://hutao.dakang233.com/">Snap.Hutao.Extended</a> · SnapHutaoExtended',
-            copyright: `版权所有 © 2023-${new Date().getFullYear()} DGP-Studio with 2025-${new Date().getFullYear()} Millennium-Science-Technology-R-D-Institute with 2025-${new Date().getFullYear()} SnapHutao Remastering Project` ,
+            message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · SnapHutaoExtended',
+            copyright: upstreamCopyright,
         },
     },
     vue: {

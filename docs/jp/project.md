@@ -4,26 +4,17 @@ category: [公告, プロジェクト, 機能]
 comment: false
 icon: iconfont icon-workingDirectory
 order: 6
-description: Snap Hutao は GitHub でオープンソースのプログラムプロジェクトです。私たちは、このプロジェクトがより活発になるために、コミュニティからの協力を広く受け入れています。
+description: Snap Hutao Unofficial Extended（HutaoUE）は、ゲームの起動、祈願履歴、アチーブメント管理、リアルタイムノートをまとめて使えるツールです。SnapHutaoExtended が独自に保守しています。
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!1797064093.png
 ---
 
 # プロジェクト説明
 
-::: center
-![banner](https://img.alicdn.com/imgextra/i1/1797064093/O1CN01vWmKzl1g6e2VIEODU_!!1797064093.png_.webp)
-<a href="https://trendshift.io/repositories/2009" target="_blank"><img src="https://trendshift.io/api/badge/repositories/2009" alt="DGP-Studio%2FSnap.Hutao | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-:::
+**Snap Hutao Unofficial Extended (HutaoUE)** は、Snap Hutao と Snap Hutao Remastered をもとに SnapHutaoExtended が独自に保守する非公式版です。両開発チームとは別のプロジェクトです。スタートメニュー、ウィンドウ、インストーラーには「Snap Hutao Extended」と表示されます。
 
-::: important
-この翻訳はGoogle Geminiモデルによって作成されたものであり、PRによる修正を歓迎します。
-:::
+[アカウントとデータベースの引き継ぎ](/jp/advanced/msix-migration)
 
-Snap Hutao は、MIT ライセンスに基づいてオープンソース化された「原神」ツールボックスであり、モダンな Windows プラットフォーム向けに設計され、デスクトップ版プレイヤーのゲーム体験を向上させることを目的としています。公式リソースとチームが独自に設計した新機能を組み合わせることで、モバイルデバイスに依存することなく、包括的で実用的なツールセットを提供します。同時に、非破壊原則を厳守し、ゲームクライアントには一切変更を加えないため、ツールボックスの安全な使用を保証します。
-
-Snap Hutao プロジェクトは、MSIX 形式でパッケージ化されています。MSIX は、Windows ネイティブのアプリケーションパッケージ形式であり、ソフトウェアのインストール、更新、アンインストールプロセスを簡素化するなどの特徴があります。サンドボックス技術により、MSIX でパッケージ化されたアプリケーションは隔離された環境で実行され、システムリソースを直接変更することを回避し、システムの安全性と安定性を大幅に向上させます。さらに、MSIX 形式は、アンインストール後に残りのファイルやレジストリエントリを残さないため、システムのクリーンさを保証します。これらの利点により、MSIX は開発者とユーザーがソフトウェアを管理するための強力なツールとなり、スムーズで安全、かつクリーンなソフトウェア体験を提供します。
-
-## Snap Hutao が解決する「原神」デスクトップ版の欠点
+## Snap Hutao Extended が解決する「原神」デスクトップ版の欠点
 
 |              機能              | モバイル版                         | デスクトップ版                                              | Snap Hutao のソリューション                                                                         |
 | :----------------------------: | ---------------------------------- | ----------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |

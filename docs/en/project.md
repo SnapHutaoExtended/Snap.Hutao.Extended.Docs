@@ -4,22 +4,17 @@ category: [Announcement, Project, Features]
 comment: false
 icon: iconfont icon-workingDirectory
 order: 6
-description: Snap Hutao Remastered is an open-source program project on GitHub, and we highly appreciate collaborations from the community to keep this project dynamic.
+description: Snap Hutao Unofficial Extended (HutaoUE) brings the game launcher, Wish history, achievements and real-time notes together. Maintained by SnapHutaoExtended.
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!1797064093.png
 ---
 
 # Project Description
 
-::: center
-![banner](https://img.alicdn.com/imgextra/i3/1797064093/O1CN01eHCaOA1g6e2ZLa3PA_!!1797064093.png_.webp)
-<a href="https://trendshift.io/repositories/2009" target="_blank"><img src="https://trendshift.io/api/badge/repositories/2009" alt="DGP-Studio%2FSnap.Hutao | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-:::
+**Snap Hutao Unofficial Extended (HutaoUE)** is maintained independently by SnapHutaoExtended. It builds on Snap Hutao and Snap Hutao Remastered and has no affiliation with either team. Look for **Snap Hutao Extended** in Start, the title bar and the installer.
 
-Snap Hutao Remastered is an open-source Genshin Impact toolkit under the MIT license, specifically designed for the modern Windows platform to enhance the gaming experience for desktop players. By integrating official resources with new features developed by the team, it offers a comprehensive and practical set of tools without relying on any mobile devices. Furthermore, it strictly adheres to non-destructive principles, ensuring the tool's safety by not modifying the game client.
+[Keep accounts and databases](/en/advanced/msix-migration)
 
-The Snap Hutao Remastered project is packaged using the MSIX format. MSIX is a native Windows application packaging format that provides streamlined software installation, updates, and uninstallation. With its sandboxing technology, MSIX-packaged applications operate in isolated environments, preventing direct modifications to system resources and significantly improving system security and stability. Additionally, the MSIX format ensures no residual files or registry entries remain after uninstallation, maintaining system cleanliness. These advantages make MSIX a powerful tool for both developers and users for managing software, providing a smooth, secure, and clean software experience.
-
-## Genshin Impact Desktop Issues Solved by Snap Hutao Remastered
+## Genshin Impact Desktop Issues Solved by Snap Hutao Extended
 
 |           Feature            | Mobile                                | Desktop                             | Snap Hutao Remastered Solution                                                              |
 | :--------------------------: | ------------------------------------- | ----------------------------------- | ------------------------------------------------------------------------------------------ |

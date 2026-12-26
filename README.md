@@ -1,6 +1,6 @@
 # Snap.Hutao.Extended.Docs
 
-The [documentation site](https://docs.hutao.dakang233.com/) covers Snap.Hutao.Extended. It builds on [Snap Hutao Remastered Docs](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs). The upstream terms and privacy notices are preserved with attribution. The client uses language-neutral links for [terms](https://docs.hutao.dakang233.com/statements/tos.html), [privacy](https://docs.hutao.dakang233.com/statements/privacy-notice.html) and [feedback](https://docs.hutao.dakang233.com/statements/bug-report.html).
+The [documentation site](https://docs.hutao.dakang233.com/) covers Snap Hutao Unofficial Extended (HutaoUE), shown as Snap Hutao Extended in English and 胡桃延续版 in Simplified Chinese. It builds on [Snap Hutao Remastered Docs](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs). The upstream terms and privacy notices are preserved with attribution. The client uses language-neutral links for [terms](https://docs.hutao.dakang233.com/statements/tos.html), [privacy](https://docs.hutao.dakang233.com/statements/privacy-notice.html) and [feedback](https://docs.hutao.dakang233.com/statements/bug-report.html).
 
 ## Windows downloads
 

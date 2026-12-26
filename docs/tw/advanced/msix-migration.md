@@ -19,4 +19,4 @@ description: 保留帳號與資料庫
 
 若原路徑位於外接硬碟，請先接上硬碟。原資料庫離線時不會自動切換到其他資料庫。舊版已停用的部分欄位會保留在 `__Extended_` 歷史資料表中，介面可能不再顯示。
 
-[快速開始](/tw/quick-start) · [解除安裝 Snap.Hutao.Extended](/tw/advanced/uninstall)
+[快速開始](/tw/quick-start) · [解除安裝 胡桃延續版](/tw/advanced/uninstall)

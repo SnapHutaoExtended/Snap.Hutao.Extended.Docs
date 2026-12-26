@@ -5,14 +5,14 @@ category: [Functionality, Tutorial]
 comment: false
 icon: iconfont icon-launch
 order: 5
-description: Snap.Hutao.Extended · Panduan singkat
+description: Snap Hutao Extended · Panduan singkat
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!1797064093.png
 ---
 
 # Mulai Cepat
 
-::: info Snap.Hutao.Extended
-[Snap.Hutao.Extended · Windows x64](/id/download)
+::: info Snap Hutao Unofficial Extended (HutaoUE)
+[Snap Hutao Extended · Windows x64](/id/download)
 
 Periksa Dakang233 Root CA dan penerbit SnapHutaoExtended sebelum memasang aplikasi. Tutup semua versi lama, termasuk yang masih berjalan di baki sistem, sebelum membuka versi 2.1.7.0 atau lebih baru.
 
@@ -46,9 +46,9 @@ Buka [**Halaman Unduhan**](/id/download) untuk mendapatkan pemasang terbaru
 
 > **Pembaruan Windows Januari 2025 [KB5049981](https://support.microsoft.com/en-us/topic/january-14-2025-kb5049981-os-builds-19044-5371-and-19045-5371-12f3788f-6e7d-4524-8ab3-27d1666e0510) adalah persyaratan wajib untuk menjalankan Snap Hutao di Windows 10. Ini termasuk dalam Windows 10 Build 19045.5371 dan yang lebih baru.**
 
-## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Unduh Snap.Hutao.Extended
+## <HopeIcon icon="iconfont icon-cache" size="1.8rem" color="rgb(128, 161, 255)" /> Unduh Snap Hutao Extended
 
-Unduh penginstal x64 dari [halaman unduhan](/id/download). Snap.Hutao.Extended dapat dipasang bersama versi asli, Remastered, dan Snap.Furina.
+Unduh penginstal x64 dari [halaman unduhan](/id/download). Snap Hutao Extended dapat dipasang bersama versi asli, Remastered, dan Snap.Furina.
 
 ::: warning Dakang233 Root CA
 Penginstal meminta hak administrator. Konfirmasi hanya jika Anda memercayai Dakang233 Root CA. Sertifikat akar akan dipercaya untuk semua pengguna komputer ini. Penerbit penanda tangan kode adalah SnapHutaoExtended.
@@ -56,7 +56,7 @@ Penginstal meminta hak administrator. Konfirmasi hanya jika Anda memercayai Daka
 SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
-## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Perbarui Snap.Hutao.Extended
+## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Perbarui Snap Hutao Extended
 
 Periksa pembaruan di aplikasi atau jalankan penginstal terbaru.
 

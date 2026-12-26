@@ -4,13 +4,13 @@ category: [Announcement]
 icon: iconfont icon-debug
 order: 2
 comment: false
-description: Snap.Hutao.Extended · Before you submit
+description: Snap Hutao Extended · Before you submit
 ---
 
 # Submitting a Bug Report
 
-::: info Snap.Hutao.Extended
-Include your Snap.Hutao.Extended version, steps to reproduce, and Windows version. Users with repository access can file a report in the [Extended issue tracker](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues).
+::: info Snap Hutao Extended
+Include your Snap Hutao Extended version, steps to reproduce, and Windows version. Users with repository access can file a report in the [Extended issue tracker](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues).
 :::
 
 ## Before you submit

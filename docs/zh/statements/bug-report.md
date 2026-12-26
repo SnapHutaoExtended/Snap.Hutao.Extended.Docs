@@ -4,13 +4,13 @@ category: [公告]
 icon: iconfont icon-debug
 order: 2
 comment: false
-description: Snap.Hutao.Extended · 提交问题前
+description: 胡桃延续版 · 提交问题前
 ---
 
 # 提交 BUG 报告
 
-::: info Snap.Hutao.Extended
-请在报告中注明 Snap.Hutao.Extended 版本、复现步骤和系统版本。拥有仓库访问权限的用户可在 [Extended 问题跟踪器](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues) 提交。
+::: info 胡桃延续版
+请在报告中注明 胡桃延续版 版本、复现步骤和系统版本。拥有仓库访问权限的用户可在 [Extended 问题跟踪器](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues) 提交。
 :::
 
 ## 提交问题前

@@ -4,13 +4,13 @@ category: [お知らせ]
 icon: iconfont icon-debug
 order: 2
 comment: false
-description: Snap.Hutao.Extended · 報告する前に
+description: Snap Hutao Extended · 報告する前に
 ---
 
 # バグ報告の提出
 
-::: info Snap.Hutao.Extended
-Snap.Hutao.Extended と Windows のバージョン、再現手順を記載してください。リポジトリにアクセスできる方は [Extended の Issues](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues) に報告できます。
+::: info Snap Hutao Extended
+Snap Hutao Extended と Windows のバージョン、再現手順を記載してください。リポジトリにアクセスできる方は [Extended の Issues](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues) に報告できます。
 :::
 
 ## 報告する前に
