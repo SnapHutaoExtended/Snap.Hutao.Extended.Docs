@@ -2,12 +2,21 @@
 category: [FAQ]
 order: 8
 comment: false
+description: Simpan akun dan basis data
 ---
 
-# Memperbarui MSIX atau mengganti jenis instalasi
+# Simpan akun dan basis data
 
-Paket MSIX resmi 2.0.1 dan 2.0.2 memakai identitas paket yang sama. Instal MSIX 2.0.2 bertanda tangan di atas versi 2.0.1 untuk tetap menggunakan data aplikasi yang ada.
+Periksa Dakang233 Root CA dan penerbit SnapHutaoExtended sebelum memasang aplikasi. Tutup semua versi lama, termasuk yang masih berjalan di baki sistem, sebelum membuka versi 2.1.7.0 atau lebih baru.
 
-Untuk beralih antara MSIX dan Setup, periksa direktori data di Pengaturan, tutup Snap Hutao sepenuhnya termasuk dari baki sistem, lalu cadangkan direktori tersebut. Instal edisi tujuan dan periksa direktori data yang digunakannya. Jika berbeda, tutup Snap Hutao, cadangkan berkas yang sudah ada di direktori tujuan, lalu salin data yang diperlukan, seperti `Userdata.db`. Buka kembali aplikasi dan periksa akun serta riwayat Wish. Simpan cadangan dan instalasi lama sampai pemindahan berhasil diverifikasi. Beberapa pengaturan mungkin perlu diatur kembali.
+Jika hanya ada satu `Userdata.db`, aplikasi akan mencadangkan lalu membukanya. Jika ada beberapa, pilih berdasarkan edisi, lokasi lengkap, ukuran, dan waktu modifikasi. Membatalkan pilihan akan menutup aplikasi. Untuk lokasi lain, pilih foldernya di halaman folder data saat penyiapan atau di Pengaturan.
 
-[Panduan Awal](/id/quick-start)
+Basis data yang kompatibel langsung dibuka. Jika struktur lama perlu diperbarui, aplikasi menguji salinan lebih dahulu lalu menjalankan pembaruan dalam satu transaksi. Akun, akun game, catatan, riwayat permohonan, dan pengaturan tetap tersimpan. Layanan mungkin meminta verifikasi ulang.
+
+Basis data baru disimpan di `Dokumen\Hutao`. Basis data di lokasi permanen tetap digunakan di tempatnya. Basis data di `Packages` disalin lengkap. Jika sudah ada berkas dengan nama yang sama, aplikasi membuat folder terpisah di `Snap.Hutao.Extended.Libraries`. Simpan cadangan asli bersama berkas jurnal di `Dokumen\Hutao\Snap.Hutao.Extended.Backups`. Jangan unggah ke tempat umum karena cadangan memuat informasi pribadi.
+
+Salinan yang diimpor oleh versi 2.1.6.0 atau sebelumnya mungkin tidak berisi akun. Pilih basis data asli yang masih menyimpan catatan lengkap. Aplikasi tidak menggabungkan basis data secara otomatis. Jika kedua basis data berisi catatan baru, simpan keduanya dan jangan menimpa berkas. Jika basis data rusak, sedang digunakan, atau tidak didukung, aplikasi akan berhenti. Periksa lokasi asli dan izin akses, tutup aplikasi lain yang menggunakannya, lalu coba lagi.
+
+Hubungkan dahulu drive eksternal. Jika berkas sebelumnya tidak tersedia, aplikasi tidak otomatis beralih ke basis data lain. Beberapa kolom lama tetap tersimpan di tabel riwayat `__Extended_` meskipun tidak lagi ditampilkan.
+
+[Panduan cepat](/id/quick-start) · [Menghapus Snap.Hutao.Extended](/id/advanced/uninstall)

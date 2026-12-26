@@ -33,11 +33,11 @@ export const catalogTrees = {
           "path": "zh/advanced/loopback"
         },
         "msix-migration": {
-          "title": "MSIX 升级与安装方式切换",
+          "title": "保留账号和数据库",
           "path": "zh/advanced/msix-migration"
         },
         "uninstall": {
-          "title": "卸载胡桃重制版",
+          "title": "卸载 Snap.Hutao.Extended",
           "path": "zh/advanced/uninstall"
         }
       }
@@ -295,7 +295,7 @@ export const catalogTrees = {
           "path": "zh/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.6.0",
+          "title": "Snap.Hutao.Extended 2.1.7.0",
           "path": "zh/statements/latest"
         },
         "privacy-notice": {
@@ -355,11 +355,11 @@ export const catalogTrees = {
           "path": "en/advanced/loopback"
         },
         "msix-migration": {
-          "title": "Upgrade MSIX or switch installation types",
+          "title": "Keep accounts and databases",
           "path": "en/advanced/msix-migration"
         },
         "uninstall": {
-          "title": "Uninstall Snap Hutao Remastered",
+          "title": "Uninstall Snap.Hutao.Extended",
           "path": "en/advanced/uninstall"
         }
       }
@@ -621,7 +621,7 @@ export const catalogTrees = {
           "path": "en/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.6.0",
+          "title": "Snap.Hutao.Extended 2.1.7.0",
           "path": "en/statements/latest"
         },
         "privacy-notice": {
@@ -685,11 +685,11 @@ export const catalogTrees = {
           "path": "ru/advanced/loopback"
         },
         "msix-migration": {
-          "title": "Обновление MSIX и смена типа установки",
+          "title": "Сохранение учётных записей и баз данных",
           "path": "ru/advanced/msix-migration"
         },
         "uninstall": {
-          "title": "Удаление Snap Hutao",
+          "title": "Удаление Snap.Hutao.Extended",
           "path": "ru/advanced/uninstall"
         }
       }
@@ -955,7 +955,7 @@ export const catalogTrees = {
           "path": "ru/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.6.0",
+          "title": "Snap.Hutao.Extended 2.1.7.0",
           "path": "ru/statements/latest"
         },
         "privacy-notice": {
@@ -1015,11 +1015,11 @@ export const catalogTrees = {
           "path": "id/advanced/loopback"
         },
         "msix-migration": {
-          "title": "Memperbarui MSIX atau mengganti jenis instalasi",
+          "title": "Simpan akun dan basis data",
           "path": "id/advanced/msix-migration"
         },
         "uninstall": {
-          "title": "Menghapus Instalasi Snap Hutao",
+          "title": "Menghapus Snap.Hutao.Extended",
           "path": "id/advanced/uninstall"
         }
       }
@@ -1285,7 +1285,7 @@ export const catalogTrees = {
           "path": "id/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.6.0",
+          "title": "Snap.Hutao.Extended 2.1.7.0",
           "path": "id/statements/latest"
         },
         "privacy-notice": {
@@ -1345,11 +1345,11 @@ export const catalogTrees = {
           "path": "jp/advanced/loopback"
         },
         "msix-migration": {
-          "title": "MSIX の更新とインストール形式の切り替え",
+          "title": "アカウントとデータベースの引き継ぎ",
           "path": "jp/advanced/msix-migration"
         },
         "uninstall": {
-          "title": "Snap Hutao のアンインストール",
+          "title": "Snap.Hutao.Extended のアンインストール",
           "path": "jp/advanced/uninstall"
         }
       }
@@ -1611,7 +1611,7 @@ export const catalogTrees = {
           "path": "jp/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.6.0",
+          "title": "Snap.Hutao.Extended 2.1.7.0",
           "path": "jp/statements/latest"
         },
         "privacy-notice": {
@@ -1671,11 +1671,11 @@ export const catalogTrees = {
           "path": "tw/advanced/loopback"
         },
         "msix-migration": {
-          "title": "MSIX 升級與切換安裝方式",
+          "title": "保留帳號與資料庫",
           "path": "tw/advanced/msix-migration"
         },
         "uninstall": {
-          "title": "卸載胡桃重製版",
+          "title": "解除安裝 Snap.Hutao.Extended",
           "path": "tw/advanced/uninstall"
         }
       }
@@ -1933,7 +1933,7 @@ export const catalogTrees = {
           "path": "tw/statements"
         },
         "latest": {
-          "title": "Snap.Hutao.Extended 2.1.6.0",
+          "title": "Snap.Hutao.Extended 2.1.7.0",
           "path": "tw/statements/latest"
         },
         "privacy-notice": {

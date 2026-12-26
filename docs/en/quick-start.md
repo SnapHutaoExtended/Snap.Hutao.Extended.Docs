@@ -14,7 +14,9 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!
 ::: info Snap.Hutao.Extended
 [Snap.Hutao.Extended · Windows x64](/en/download)
 
-Use the Windows x64 installer and check for Dakang233 Root CA and publisher SnapHutaoExtended. On first launch, select a previous database or browse to a folder containing Userdata.db. Import creates a copy. Sign in again afterwards.
+Check Dakang233 Root CA and the publisher SnapHutaoExtended before installing. Close every older copy of Snap Hutao, including tray processes, before starting version 2.1.7.0 or later.
+
+With one `Userdata.db`, the app backs it up and opens it. With several, choose by edition, path, size and modification time. Cancel to exit. For a location outside the list, select its folder in the setup wizard or Settings.
 
 The initial download is about 687.5 MiB. All quality and package options currently use the same restored files. You can skip the download and fetch images as needed.
 :::
@@ -56,7 +58,11 @@ SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 
 ## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Update Snap.Hutao.Extended
 
-Check for updates in the app or rerun the latest installer. Select an earlier installation on the data folder page during setup. Restarting replaces the current database and saves a backup as `Userdata.before-import-*.db`. Records are not merged. Sign in and set up Real-Time Notes again.
+Check for updates in the app or run the latest installer again.
+
+Compatible databases open directly. Only older schemas that need upgrading go through a trial on a copy and a transactional upgrade. Accounts, game accounts, notes, wish records and settings stay intact. A service may still require you to verify your identity again.
+
+[Keep accounts and databases](/en/advanced/msix-migration)
 
 ## <HopeIcon icon="iconfont icon-expansion" size="1.7rem" color="rgb(7, 163, 161)" /> Install Optional Components
 

@@ -14,7 +14,9 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 ::: info Snap.Hutao.Extended
 [Snap.Hutao.Extended · Windows x64](/zh/download)
 
-选择 Windows x64 安装器，确认 Dakang233 Root CA 和发布者 SnapHutaoExtended。首次启动时，可在数据目录页选择旧版数据库，或手动指定包含 Userdata.db 的文件夹。导入会创建副本，登录信息需重新填写。
+安装前核对 Dakang233 Root CA 和发布者 SnapHutaoExtended。完全退出旧版胡桃，包括托盘中的进程，再启动 2.1.7.0 或更高版本。
+
+找到一个 `Userdata.db` 时，应用先备份再打开。找到多个库时，请按来源、文件路径、大小和修改时间选择。取消会退出。未列出的库可以在数据文件夹页或设置中选择其所在文件夹。
 
 首启资源约 687.5 MiB。当前版本的画质和包体选项共用同一套恢复资源。也可以跳过预下载，使用时按需获取。
 :::
@@ -56,7 +58,11 @@ SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 
 ## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> 更新Snap.Hutao.Extended
 
-在应用内检查更新，或重新运行最新安装器。首次启动时可从数据目录页导入旧数据。重启后替换当前数据库并备份为 `Userdata.before-import-*.db`，记录不会合并。请重新登录并设置实时便笺。
+在应用内检查更新，或重新运行最新版安装器。
+
+兼容的库直接使用。只有旧结构需要升级时，才先验证副本，再通过事务升级。账号、游戏账号、便笺、祈愿记录和设置都会保留。服务端仍可能要求重新验证身份。
+
+[保留账号和数据库](/zh/advanced/msix-migration)
 
 ## <HopeIcon icon="iconfont icon-expansion" size="1.7rem" color="rgb(7, 163, 161)" /> 安装可选组件
 

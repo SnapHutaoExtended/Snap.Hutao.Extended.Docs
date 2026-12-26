@@ -375,7 +375,7 @@ async function fetchData() {
       verified.push({
         mirror_name: 'GitHub Releases',
         mirror_type: 'direct',
-        url: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.6.0/' + json.data.file_name,
+        url: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/download/v2.1.7.0/' + json.data.file_name,
       })
     }
     data.value = { ...json.data, mirrors: verified }

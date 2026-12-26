@@ -4,62 +4,13 @@ icon: iconfont icon-delete
 tag: [アンインストール]
 order: 9
 comment: false
-description: Snap Hutaoをアンインストールするのは簡単で迅速なプロセスです。このページのチュートリアルに従って、ご自身に最適な方法でSnap Hutaoをアンインストールできます。
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/advanced/uninstall.html&has_description=False
+description: Snap.Hutao.Extended のアンインストール
 ---
 
-::: important
-このドキュメントはGoogle Geminiモデルによって翻訳されたものであり、PRによる修正を歓迎します。
-:::
+# Snap.Hutao.Extended のアンインストール
 
-# Snap Hutao のアンインストール
+Windows の設定の「インストールされているアプリ」から Snap.Hutao.Extended をアンインストールします。旧パッケージ内にデータがある場合は、先に更新して一度起動し、設定から永続フォルダーを確認してください。パッケージ内のキャッシュは消去されますが、外部のデータベースとバックアップは残ります。`Hutao` フォルダーを残しておくと、再インストール後に同じデータベースを選べます。
 
-::: warning
-アンインストール前に、使用中のデータフォルダーをバックアップしてください。正式版 MSIX 2.0.1 から 2.0.2 への更新は、[更新ガイド](/jp/advanced/msix-migration)に沿って上書きインストールできます。
-:::
+新しいデータベースの既定の場所は `ドキュメント\Hutao` です。既存の永続フォルダーはそのまま使用します。`Packages` 内のデータベースは丸ごとコピーし、同名のファイルがあれば `Snap.Hutao.Extended.Libraries` 内に別のフォルダーを作ります。元のバックアップは `ドキュメント\Hutao\Snap.Hutao.Extended.Backups` にあります。ログファイルも一緒に保管してください。個人情報を含むため、公開しないでください。
 
-Snap Hutao のアンインストールは簡単なプロセスです。プログラムとその関連データを完全に削除したい場合は、以下の手順に従ってください。
-
-## Snap Hutao アプリケーションのアンインストール
-
-1. **スタートメニュー**を開きます。
-2. `Snap Hutao` を検索します。
-3. Snap Hutao を右クリックして **「アンインストール」** を選択します。
-
-## アプリデータの削除（不要になった場合のみ）
-
-実際のデータフォルダーは設定で確認できます。正式版 MSIX の既定は `%LOCALAPPDATA%\Packages\E8B6E2B3-D2A0-4435-A81D-2A16AAF405C8_*\LocalState\Hutao` で、アスタリスクはパッケージ名の末尾部分を表します。Setup 版は通常 `%LOCALAPPDATA%\SnapHutaoRemastered` を使用します。カスタムフォルダーや「ドキュメント」内の旧 `Hutao` フォルダーを使用している場合は、そのフォルダーをバックアップしてください。
-
-## よくある質問
-
-### 「この hutao リンクを開くには新しいアプリが必要です」というダイアログが表示されるのはなぜですか？
-
-![uninstall-error](https://img.alicdn.com/imgextra/i3/1797064093/O1CN01b3j0eY1g6duBXLJXg_!!1797064093.jpg_.webp)
-
-Snap Hutao をアンインストールした後、上の図のように「この hutao リンクを開くには新しいアプリが必要です」というメッセージが表示される場合、これはアンインストール前にリアルタイム Notes のスケジュールタスクがクリアされていないことを示しています。この問題は古いバージョンの Snap Hutao でのみ発生します。
-
-解決策：
-
-1. Snap Hutao を再インストールします。
-2. 設定でリアルタイム Notes のスケジュールタスクをクリアします。
-3. 再度 Snap Hutao をアンインストールします。
-
-システムのスケジュールタスクに関連タスクが見つからないが、問題が解決しない場合は、[こちらのドキュメント](https://github.com/DGP-Studio/Snap.Hutao.Docs/issues/18) を参照して、さらに解決策をご確認ください。
-
-### クライアントデータを完全にバックアップ/復元する方法は？
-
-::: warning データセキュリティに関する注意
-`Userdata.db` ファイルには、セキュリティ上重要な miHoYo BBS の Cookie を含む、すべてのクライアントデータが含まれています。このファイルを適切に保管し、他人と共有しないでください。
-:::
-
-#### データのバックアップ
-
-1. Snap Hutao Remastered の設定に表示されているデータフォルダーを開きます。
-2. フォルダー内の `Userdata.db` ファイルを、選択したバックアップ場所にコピーします。
-
-#### データの復元
-
-1. バックアップした `Userdata.db` ファイルを Snap Hutao のデータディレクトリにコピーし直します。
-2. Snap Hutao を起動して、データを復元します。
-
-上記の手順により、Snap Hutao のすべてのデータを安全にバックアップまたは復元できます。
+[アカウントとデータベースの引き継ぎ](/jp/advanced/msix-migration) · [クイックスタート](/jp/quick-start)

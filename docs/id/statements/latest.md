@@ -15,17 +15,19 @@ backToTop: false
 pageInfo: false
 ---
 
-# Snap.Hutao.Extended 2.1.6.0
+# Snap.Hutao.Extended 2.1.7.0
 
-Penginstal dan panduan penyiapan awal kini mencoba kembali unduhan paket dan gambar yang terputus. Jika server mengonfirmasi bahwa berkas tidak berubah, unduhan dilanjutkan dari posisi terakhir. Biarkan penginstal atau panduan tetap terbuka.
+Periksa Dakang233 Root CA dan penerbit SnapHutaoExtended sebelum memasang aplikasi. Tutup semua versi lama, termasuk yang masih berjalan di baki sistem, sebelum membuka versi 2.1.7.0 atau lebih baru.
 
-Penginstal, sumber daya awal, gambar, dan pembaruan kini diunduh dari static-hutao.dakang233.com. Aplikasi mengambil metadata untuk bahasa yang dipilih terlebih dahulu dan beralih ke GitHub jika gagal. Dokumentasi telah pindah ke [docs.hutao.dakang233.com](https://docs.hutao.dakang233.com/id/).
+Jika hanya ada satu `Userdata.db`, aplikasi akan mencadangkan lalu membukanya. Jika ada beberapa, pilih berdasarkan edisi, lokasi lengkap, ukuran, dan waktu modifikasi. Membatalkan pilihan akan menutup aplikasi. Untuk lokasi lain, pilih foldernya di halaman folder data saat penyiapan atau di Pengaturan.
 
-Snap.Hutao.Extended memiliki paket Windows tersendiri dan dapat dipasang bersama versi asli, Remastered, dan Snap.Furina.
+Basis data yang kompatibel langsung dibuka. Jika struktur lama perlu diperbarui, aplikasi menguji salinan lebih dahulu lalu menjalankan pembaruan dalam satu transaksi. Akun, akun game, catatan, riwayat permohonan, dan pengaturan tetap tersimpan. Layanan mungkin meminta verifikasi ulang.
 
-Saat pertama kali membuka aplikasi, pilih basis data lama di halaman folder data untuk mengimpornya. Berkas asli tetap tersimpan. Setelah impor, masuk kembali dan hubungkan kembali Catatan Real-Time.
+Basis data baru disimpan di `Dokumen\Hutao`. Basis data di lokasi permanen tetap digunakan di tempatnya. Basis data di `Packages` disalin lengkap. Jika sudah ada berkas dengan nama yang sama, aplikasi membuat folder terpisah di `Snap.Hutao.Extended.Libraries`. Simpan cadangan asli bersama berkas jurnal di `Dokumen\Hutao\Snap.Hutao.Extended.Backups`. Jangan unggah ke tempat umum karena cadangan memuat informasi pribadi.
 
-Gambar, metadata, dan pembaruan diunduh dari static-hutao.dakang233.com. Saat pertama kali memasang aplikasi, cocokkan sidik jari Dakang233 Root CA dengan panduan instalasi.
+Salinan yang diimpor oleh versi 2.1.6.0 atau sebelumnya mungkin tidak berisi akun. Pilih basis data asli yang masih menyimpan catatan lengkap. Aplikasi tidak menggabungkan basis data secara otomatis. Jika kedua basis data berisi catatan baru, simpan keduanya dan jangan menimpa berkas. Jika basis data rusak, sedang digunakan, atau tidak didukung, aplikasi akan berhenti. Periksa lokasi asli dan izin akses, tutup aplikasi lain yang menggunakannya, lalu coba lagi.
+
+[Simpan akun dan basis data](/id/advanced/msix-migration)
 
 [Panduan instalasi](/id/quick-start) · [Riwayat versi](/id/statements/update-log) · [Laporkan masalah](/id/statements/bug-report)
 

@@ -15,17 +15,19 @@ backToTop: false
 pageInfo: false
 ---
 
-# Snap.Hutao.Extended 2.1.6.0
+# Snap.Hutao.Extended 2.1.7.0
 
-The installer and first-run wizard now retry interrupted package and image downloads. If the server confirms that the file is unchanged, the download resumes where it stopped. Keep the installer or wizard open.
+Check Dakang233 Root CA and the publisher SnapHutaoExtended before installing. Close every older copy of Snap Hutao, including tray processes, before starting version 2.1.7.0 or later.
 
-Installers, initial resources, images and updates now download from static-hutao.dakang233.com. The app fetches metadata for your selected language first and falls back to GitHub. Documentation has moved to [docs.hutao.dakang233.com](https://docs.hutao.dakang233.com/en/).
+With one `Userdata.db`, the app backs it up and opens it. With several, choose by edition, path, size and modification time. Cancel to exit. For a location outside the list, select its folder in the setup wizard or Settings.
 
-Snap.Hutao.Extended has its own Windows package. You can keep the original app, Remastered and Snap.Furina installed alongside it.
+Compatible databases open directly. Only older schemas that need upgrading go through a trial on a copy and a transactional upgrade. Accounts, game accounts, notes, wish records and settings stay intact. A service may still require you to verify your identity again.
 
-To import an older database, select it on the data folder page during setup. The original file stays in place. After importing, sign in again and reconnect Real-Time Notes.
+New databases use `Documents\Hutao`. Existing persistent files stay in place. Files from `Packages` are copied in full. If the name is taken, the app creates a separate folder under `Snap.Hutao.Extended.Libraries`. Keep original backups and their journal files together in `Documents\Hutao\Snap.Hutao.Extended.Backups`. They contain personal information. Never post them publicly.
 
-Images, metadata and updates come from static-hutao.dakang233.com. On first installation, check the Dakang233 Root CA fingerprint against the installation guide.
+A copy imported by 2.1.6.0 or earlier may lack accounts. Choose the original that still holds the complete records. Databases are kept separate. If both contain newer records, keep both and avoid manual replacement. Startup stops if a database is damaged, busy or unsupported. Check the original path and permissions, close other clients and retry.
+
+[Keep accounts and databases](/en/advanced/msix-migration)
 
 [Installation guide](/en/quick-start) · [Release history](/en/statements/update-log) · [Report an issue](/en/statements/bug-report)
 

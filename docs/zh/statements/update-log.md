@@ -10,7 +10,17 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # 更新日志
 
-## Snap.Hutao.Extended 2.1.6.0 <Badge text="最新版" type="tip" />
+## Snap.Hutao.Extended 2.1.7.0 <Badge text="最新版" type="tip" />
+
+找到一个 `Userdata.db` 时，应用先备份再打开。找到多个库时，请按来源、文件路径、大小和修改时间选择。取消会退出。未列出的库可以在数据文件夹页或设置中选择其所在文件夹。
+
+兼容的库直接使用。只有旧结构需要升级时，才先验证副本，再通过事务升级。账号、游戏账号、便笺、祈愿记录和设置都会保留。服务端仍可能要求重新验证身份。
+
+新库默认存放在 `文档\Hutao`。已有持久目录中的库继续原地使用。`Packages` 中的库会完整转存。若目标已有同名库，应用会在 `Snap.Hutao.Extended.Libraries` 中另建目录。原始备份位于 `文档\Hutao\Snap.Hutao.Extended.Backups`，请连同数据库日志一起保管。备份包含个人信息，不要公开上传。
+
+[保留账号和数据库](/zh/advanced/msix-migration)
+
+## Snap.Hutao.Extended 2.1.6.0
 
 如果安装器下载应用包或首次启动下载图片时网络中断，程序会自动重试。服务器确认文件未更改后，从上次中断的位置继续。请保持安装器或启动向导开启。
 

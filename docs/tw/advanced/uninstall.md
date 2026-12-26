@@ -4,76 +4,13 @@ icon: iconfont icon-delete
 tag: [卸載]
 order: 9
 comment: false
-description: 卸載胡桃工具箱是一個簡單快速的過程，你可以根據本頁教程，以最適合你的程度來卸載胡桃工具箱。
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/advanced/uninstall.html&has_description=False
+description: 解除安裝 Snap.Hutao.Extended
 ---
 
-# 卸載胡桃重製版
+# 解除安裝 Snap.Hutao.Extended
 
-::: warning
-解除安裝前請備份實際的資料目錄。若只是將正式版 MSIX 從 2.0.1 升級至 2.0.2，請依照[升級指南](/tw/advanced/msix-migration)直接安裝。
-:::
+從 Windows 設定的「已安裝的應用程式」解除安裝 Snap.Hutao.Extended。若資料庫仍在舊套件內，請先更新並啟動一次，在設定中確認已使用持久目錄。解除安裝會清除套件內快取，外部資料庫和備份仍會保留。請勿刪除 `Hutao` 資料夾。重新安裝後可以再次選擇原始資料庫。
 
-卸載 Snap Hutao Remastered是一個簡單的過程。如果您希望完全移除程序及其相關數據，請按照以下步驟操作：
+新資料庫預設存放於 `文件\Hutao`。既有的持久資料庫繼續在原處使用。`Packages` 中的資料庫會完整轉存。若目標已有同名資料庫，程式會在 `Snap.Hutao.Extended.Libraries` 建立獨立目錄。原始備份位於 `文件\Hutao\Snap.Hutao.Extended.Backups`，請連同資料庫日誌一起保存。備份含個人資料，請勿公開上傳。
 
-## 卸載 Snap Hutao Remastered應用程序
-
-1. 打開 **開始菜單**。
-2. 搜索 `Snap Hutao`。
-3. 右鍵點擊 Snap Hutao Remastered並選擇 **“卸載”**。
-
-## 清除應用程式資料（確認不再需要時）
-
-請以應用程式設定所顯示的實際資料目錄為準。正式版 MSIX 的預設資料目錄是 `%LOCALAPPDATA%\Packages\E8B6E2B3-D2A0-4435-A81D-2A16AAF405C8_*\LocalState\Hutao`，Setup 版通常使用 `%LOCALAPPDATA%\SnapHutaoRemastered`。星號代表套件名稱後綴。若使用自訂目錄或沿用舊版「文件」下的 `Hutao` 資料夾，請備份實際使用的目錄。
-::: info
-下面的是原項目的內容，僅作留存參考。
-:::
-# 卸載胡桃工具箱
-
-卸載 Snap Hutao 是一個簡單的過程。如果您希望完全移除程序及其相關數據，請按照以下步驟操作：
-
-## 卸載 Snap Hutao 應用程序
-
-1. 打開 **開始菜單**。
-2. 搜索 `Snap Hutao`。
-3. 右鍵點擊 Snap Hutao 並選擇 **“卸載”**。
-
-## 清除數據文件夾（如需完全卸載）
-
-1. 打開文件資源管理器。
-2. 前往以下路徑：`%userprofile%/Documents/Hutao`。
-3. 刪除 `Hutao` 文件夾。
-
-## 常見問題
-
-### 為什麼會彈出“需要使用新應用以打開”的對話框？
-
-![uninstall-error](https://img.alicdn.com/imgextra/i3/1797064093/O1CN01b3j0eY1g6duBXLJXg_!!1797064093.jpg_.webp)
-
-如果卸載 Snap Hutao 後出現如上圖所示的“需要使用新應用以打開此 hutao 鏈接”提示，這說明在卸載前未清除實時便箋定時任務。該問題僅出現在較老版本的 Snap Hutao 中。
-
-解決方案：
-
-1. 重新安裝 Snap Hutao。
-2. 在設置中清除實時便箋定時任務。
-3. 再次卸載 Snap Hutao。
-
-若在系統定時任務中找不到相關任務但問題仍然存在，請參考 [這份文檔](https://github.com/DGP-Studio/Snap.Hutao.Docs/issues/18) 獲取進一步解決方法。
-
-### 如何完整備份/恢復客戶端數據？
-
-::: warning 數據安全提示
-`Userdata.db` 文件包含您的全部客戶端數據，包括安全敏感的米哈遊論壇 Cookie。請妥善保管此文件，不要與他人分享。
-:::
-
-#### 備份數據
-
-1. 前往胡桃數據目錄（默認路徑為 `%userprofile%/Documents/Hutao`）。
-2. 複製文件夾內的 `Userdata.db` 文件至您選擇的備份位置。
-
-#### 恢復數據
-
-1. 將備份的 `Userdata.db` 文件複製回胡桃數據目錄中。
-2. 啟動 Snap Hutao，恢復您的數據。
-
-通過以上步驟，您可以安全地備份或恢復胡桃工具箱的全部數據。
+[保留帳號與資料庫](/tw/advanced/msix-migration) · [快速開始](/tw/quick-start)

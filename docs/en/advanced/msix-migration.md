@@ -2,12 +2,21 @@
 category: [FAQ]
 order: 8
 comment: false
+description: Keep accounts and databases
 ---
 
-# Upgrade MSIX or switch installation types
+# Keep accounts and databases
 
-The official 2.0.1 and 2.0.2 MSIX packages use the same package identity. Installing the signed 2.0.2 MSIX over 2.0.1 keeps your existing app data in place.
+Check Dakang233 Root CA and the publisher SnapHutaoExtended before installing. Close every older copy of Snap Hutao, including tray processes, before starting version 2.1.7.0 or later.
 
-To switch between MSIX and Setup, find the data directory in Settings, fully exit Snap Hutao including from the system tray, and back up that directory. Install the target edition and check which data directory it uses. If the paths differ, exit Snap Hutao, back up existing files in the destination, and copy the data you need, such as `Userdata.db`, into that directory. Relaunch the app and verify your accounts and wish records. Keep the backup and original installation until you have verified the transfer. You may need to configure some settings again.
+With one `Userdata.db`, the app backs it up and opens it. With several, choose by edition, path, size and modification time. Cancel to exit. For a location outside the list, select its folder in the setup wizard or Settings.
 
-[Quick Start](/en/quick-start)
+Compatible databases open directly. Only older schemas that need upgrading go through a trial on a copy and a transactional upgrade. Accounts, game accounts, notes, wish records and settings stay intact. A service may still require you to verify your identity again.
+
+New databases use `Documents\Hutao`. Existing persistent files stay in place. Files from `Packages` are copied in full. If the name is taken, the app creates a separate folder under `Snap.Hutao.Extended.Libraries`. Keep original backups and their journal files together in `Documents\Hutao\Snap.Hutao.Extended.Backups`. They contain personal information. Never post them publicly.
+
+A copy imported by 2.1.6.0 or earlier may lack accounts. Choose the original that still holds the complete records. Databases are kept separate. If both contain newer records, keep both and avoid manual replacement. Startup stops if a database is damaged, busy or unsupported. Check the original path and permissions, close other clients and retry.
+
+Connect removable drives first. If the previously selected file is offline, the app will not switch to another database automatically. Some retired fields remain in `__Extended_` history tables even when they no longer appear in the interface.
+
+[Quick start](/en/quick-start) · [Uninstall Snap.Hutao.Extended](/en/advanced/uninstall)

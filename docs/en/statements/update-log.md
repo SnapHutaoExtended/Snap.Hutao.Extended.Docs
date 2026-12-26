@@ -11,7 +11,17 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Update Logs
 
-## Snap.Hutao.Extended 2.1.6.0 <Badge text="Latest" type="tip" />
+## Snap.Hutao.Extended 2.1.7.0 <Badge text="Latest" type="tip" />
+
+With one `Userdata.db`, the app backs it up and opens it. With several, choose by edition, path, size and modification time. Cancel to exit. For a location outside the list, select its folder in the setup wizard or Settings.
+
+Compatible databases open directly. Only older schemas that need upgrading go through a trial on a copy and a transactional upgrade. Accounts, game accounts, notes, wish records and settings stay intact. A service may still require you to verify your identity again.
+
+New databases use `Documents\Hutao`. Existing persistent files stay in place. Files from `Packages` are copied in full. If the name is taken, the app creates a separate folder under `Snap.Hutao.Extended.Libraries`. Keep original backups and their journal files together in `Documents\Hutao\Snap.Hutao.Extended.Backups`. They contain personal information. Never post them publicly.
+
+[Keep accounts and databases](/en/advanced/msix-migration)
+
+## Snap.Hutao.Extended 2.1.6.0
 
 The installer and first-run wizard now retry interrupted package and image downloads. If the server confirms that the file is unchanged, the download resumes where it stopped. Keep the installer or wizard open.
 

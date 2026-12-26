@@ -14,7 +14,9 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 ::: info Snap.Hutao.Extended
 [Snap.Hutao.Extended · Windows x64](/tw/download)
 
-選擇 Windows x64 安裝程式，確認 Dakang233 Root CA 和發行者 SnapHutaoExtended。第一次啟動時，可選擇舊版資料庫或指定包含 Userdata.db 的資料夾。匯入會建立副本，之後請重新登入。
+安裝前核對 Dakang233 Root CA 和發行者 SnapHutaoExtended。請先完全結束舊版胡桃，包含通知區域中的背景程式，再啟動 2.1.7.0 或更新版本。
+
+找到一個 `Userdata.db` 時，程式會先備份再開啟。找到多個資料庫時，請依來源、完整路徑、大小及修改時間選擇。取消會結束程式。也可以在資料夾頁或設定中選擇未列出的資料庫所在資料夾。
 
 首次啟動的資源約為 687.5 MiB。目前各畫質及套件選項共用同一套還原資源。你也可以略過預先下載，使用時再取得。
 :::
@@ -56,7 +58,11 @@ SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 
 ## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> 更新Snap.Hutao.Extended
 
-在應用程式中檢查更新，或重新執行最新安裝程式。首次啟動時可在資料夾頁匯入舊資料。重新啟動後會取代現有資料庫，將原資料庫備份為 `Userdata.before-import-*.db`，記錄不會合併。請重新登入並設定即時便箋。
+在應用程式中檢查更新，或重新執行最新版安裝程式。
+
+相容的資料庫直接使用。只有舊結構需要升級時，才先驗證副本，再使用交易升級。帳號、遊戲帳號、便箋、祈願紀錄和設定都會保留。服務仍可能要求重新驗證身分。
+
+[保留帳號與資料庫](/tw/advanced/msix-migration)
 
 ## <HopeIcon icon="iconfont icon-expansion" size="1.7rem" color="rgb(7, 163, 161)" /> 安裝可選組件
 
