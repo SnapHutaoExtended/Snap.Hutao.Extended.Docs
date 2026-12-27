@@ -131,37 +131,9 @@ Custom launch allows you to conveniently run programs external to Snap Hutao Rem
   - You can choose whether to trigger programs in the delayed launch list at the same time when launching the game or custom programs within Snap Hutao Remastered.
 - Custom launch does not support passing launch parameters.
 
-## ~~Injection Features~~
+## Game launch restrictions {#extended-launch}
 
-::: caution
-Improper use of injection features may cause damage to your device or game data. By enabling this, you agree to assume the relevant risks yourself.
-:::
-
-### Frame Rate Limit Unlock
-
-Using the [~~UnlockerIsland project~~](https://github.com/DGP-Studio/UnlockerIsland), the frame rate limit of Genshin Impact can be unlocked.
-
-- **How to Use:**
-  1. Run Snap Hutao Remastered with administrator privileges.
-  2. In the "Injection" module, set the target frame rate.
-  3. Click the "Launch Game" button.
-
-#### Factors that may cause **frame rate limit unlock failure**
-
-1. Snap Hutao Remastered is not kept running in the background.
-2. The **Vertical Sync** option is not disabled in the game.
-3. There is a "Maximum Frame Rate" setting in the graphics card driver.
-4. There are similar "Power Saving Mode" options not disabled in the graphics card driver software.
-5. Insufficient graphics card performance.
-6. MSVCRT library is not installed.
-
-### Field of View Adjustment
-
-Adjusts the camera field of view and fog visibility to provide a better visual experience.
-
-### Team Configuration Progress Bar Settings
-
-Adjusts the display status of the team configuration progress bar. Only takes effect when switching teams under **normal conditions**.
+Version 2.1.10.0 disables game injection regardless of earlier settings. Standard game launch and the separate Embedded Yae consent flow remain available.
 
 ## Inter-Process Linking
 
@@ -196,10 +168,6 @@ Requires the installation and configuration of [Discord](https://discord.com/). 
   1. Ensure that the account is logged in correctly and then enter the game.
   2. Close the game and confirm that the game process is completely terminated.
   3. Detect the account again to ensure the login status is recorded correctly.
-
-### Error Code `31-4302` Appears When Starting the Game
-
-If you encounter error code `31-4302`, you can solve this problem by enabling the "Launch Game - Injection - Let Me In" option.
 
 ### How to Recover the Game Program After a Failed Server Switch
 

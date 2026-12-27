@@ -14,6 +14,12 @@ description: The Settings page of Snap Hutao contains various options to customi
 
 The following content is presented in the order of the settings features within Snap Hutao.
 
+## Privacy settings and backgrounds {#extended-settings}
+
+You can turn off Share crash summaries in Settings. Under Appearance, select Bing Daily, Hutao Daily or the official launcher as your background source.
+
+[How Extended handles data](/en/statements/privacy-notice#extended)
+
 ## About Snap Hutao
 
 This section contains the following information:

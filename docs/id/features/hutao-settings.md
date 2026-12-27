@@ -14,6 +14,12 @@ description: Halaman Pengaturan Snap Hutao berisi berbagai opsi untuk menyesuaik
 
 Konten berikut disajikan sesuai urutan fitur pengaturan di dalam Snap Hutao.
 
+## Pengaturan privasi dan latar {#extended-settings}
+
+Anda dapat menonaktifkan Share crash summaries di Pengaturan. Untuk gambar latar, pilih gambar harian Bing, gambar harian Hutao atau wallpaper peluncur resmi di Tampilan.
+
+[Pengolahan data di Extended](/id/statements/privacy-notice#extended)
+
 ## Tentang Snap Hutao
 
 Bagian ini berisi informasi berikut:

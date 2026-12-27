@@ -36,9 +36,8 @@ All calculations are based on **player data uploaded to the Hutao Database** and
 
 ::: info Data Refresh Cycle
 
-1.  Spiral Abyss statistics data (character usage rate, character appearance rate, team appearance) are automatically updated at 4 AM on the 1st and 16th of each month in the time zone of the account's server.
-2.  If a user does not re-upload data within 30 days, their character ownership records will be cleared.
-    :::
+Extended starts a new Spiral Abyss period at 04:00 UTC+8 on the 16th of each month. Hutao Cloud retains the previous statistics. The new period starts with an empty sample until players submit records.
+:::
 
 - Click "Spiral Abyss" in the left menu bar and select the "Current Statistics" tab.
 - View Data:
@@ -54,9 +53,7 @@ All calculations are based on **player data uploaded to the Hutao Database** and
 
 ### Using the Snap Hutao Remastered Client
 
-::: important Snap Hutao Remastered Cloud Privilege Reward
-After successfully submitting data for the first time, you will receive a 3-day "Snap Hutao Remastered Cloud Wish Record Backup Service" privilege as a reward (even if you have not cleared Floor 12).
-:::
+Check the game account and period before uploading. You can review your current cloud access in Hutao Passport.
 
 1. Click "Spiral Abyss" in the left menu bar.
 2. Click "Refresh Data" in the upper right corner to ensure Snap Hutao Remastered has obtained the latest personal Spiral Abyss data.
@@ -66,7 +63,7 @@ After successfully submitting data for the first time, you will receive a 3-day 
 
 ## Data Sharing
 
-Snap Hutao Remastered jointly maintains the Hutao Database with other developers. Users can view Spiral Abyss statistics and upload data in multiple applications. Currently, collaborating applications include:
+The following integrations belong to the upstream project. Extended counts only submissions to its own service.
 
 <div class="vp-card-container">
 

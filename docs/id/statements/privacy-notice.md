@@ -4,14 +4,24 @@ category: [Announcement]
 icon: iconfont icon-license
 order: 3
 comment: false
-description: Harap baca halaman ini dengan saksama untuk memahami penanganan data pengguna dan hak privasi untuk proyek Snap Hutao.
+description: "Pengolahan data di Extended · Snap Hutao Unofficial Extended 2.1.10"
 banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statements/privacy-notice.html
 ---
 
 # Data Pengguna dan Pemberitahuan Privasi
 
-::: info Snap Hutao Extended
-Teks di bawah menjelaskan proyek asal dan layanannya. SnapHutaoExtended mengelola Snap Hutao Extended secara mandiri di [hutao.dakang233.com](https://hutao.dakang233.com/).
+## Pengolahan data di Extended {#extended}
+
+Penjelasan ini berlaku untuk Snap Hutao Unofficial Extended 2.1.10. SnapHutaoExtended mengelola [Hutao Cloud](https://hutao.dakang233.com/) secara mandiri. Kode verifikasi dikirim ke email yang diberikan untuk pendaftaran atau pemulihan kata sandi.
+
+**Ringkasan crash** nonaktif secara bawaan. Jika Share crash summaries diaktifkan, klien menyimpan satu ringkasan terbaru dan mengirimnya saat aplikasi dibuka lagi jika usianya maksimal tujuh hari. Data hanya berisi tanda persetujuan, versi aplikasi, versi utama Windows dan kategori kesalahan. Akun, ID perangkat, teks kesalahan, jalur berkas dan jejak tumpukan tidak disertakan. Menonaktifkannya menghapus ringkasan yang tertunda. Server menyimpan jumlah harian berdasarkan UTC selama 30 hari.
+
+**Stygian Onslaught** hanya mengirim data setelah konfirmasi. Data mencakup periode, UID game, tingkat kesulitan tertinggi yang berhasil diselesaikan, waktu dan ID karakter untuk mode solo dan co-op yang tersedia. Tabel statistik menyimpan pengenal khusus tiap periode sebagai pengganti UID asli. Satu akun dihitung sekali per periode dan mode. Pengiriman ulang memperbarui hasil terkait.
+
+**Latar daring** dapat menghubungi miHoYo, HoYoverse, Bing dan penyedia gambar mereka. Layanan ini dapat melihat alamat IP sumber.
+
+::: info Referensi proyek asal
+Teks berikut adalah referensi historis. Domain dan praktik pelaporan kesalahan proyek asal tidak berlaku bagi Extended.
 :::
 
 Snap Hutao berkomitmen untuk melindungi privasi dan keamanan data pengguna. Berikut adalah informasi detail mengenai penanganan data pengguna dan hak privasi kami.

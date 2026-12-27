@@ -4,14 +4,24 @@ category: [公告]
 icon: iconfont icon-license
 order: 3
 comment: false
-description: 请详细阅读本页以获取 Snap Hutao Remastered 项目的用户数据处理和隐私权益。
+description: "延续版的数据处理 · Snap Hutao Unofficial Extended 2.1.10"
 banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/statements/privacy-notice.html
 ---
 
 # 用户数据和隐私权益
 
-::: info 胡桃延续版
-下文保留上游项目的原始说明，所述团队和服务属于上游。胡桃延续版 由 SnapHutaoExtended 独立维护，服务位于 [hutao.dakang233.com](https://hutao.dakang233.com/)。
+## 延续版的数据处理 {#extended}
+
+以下说明适用于胡桃非官方延续版 2.1.10。SnapHutaoExtended 独立运营 [胡桃云](https://hutao.dakang233.com/)。通行证注册及找回密码使用你提供的邮箱发送验证码。
+
+**崩溃摘要**默认关闭。在「设置」中开启「分享崩溃摘要」后，客户端仅在本地保留最新一份待发摘要。下次启动时，七天内的摘要会连同同意标记发送至胡桃云。正文只含应用版本、Windows 大版本和错误类别，不含账号、设备标识、错误原文、文件路径或堆栈。关闭后会清空待发摘要。服务端按 UTC 日期累计数量，保留 30 天。
+
+**幽境危战**仅在你确认「提交战绩」后上传所选期次、游戏 UID 和可用的单人及联机最高通关难度、用时与出场角色编号。服务端按期生成去重标识，统计表不保存明文 UID。每个账号在同一期每种模式下仅计一次，重新提交会更新相应记录。
+
+**在线背景**可能向米哈游、HoYoverse、必应及其图片分发服务发送图片请求。网络服务能看到请求的来源 IP。
+
+::: info 上游项目资料
+以下内容保留作历史参考。上游的域名和错误收集说明不适用于延续版。
 :::
 
 Snap Hutao Remastered 致力于保护用户的隐私和数据安全，以下是我们关于用户数据处理和隐私权益的详细说明。

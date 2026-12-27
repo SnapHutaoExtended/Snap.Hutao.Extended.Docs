@@ -111,4 +111,10 @@ You can export wish records for multiple accounts to a single file without perfo
 - **Download**: Click the "Snap Hutao Cloud" button and then click the download button on the right side of the archive corresponding to the UID to complete synchronization.
 - **Delete**: Click the "Snap Hutao Cloud" button and then click the delete button on the right side of the archive corresponding to the UID to remove data from the cloud.
 
+## Global Wish statistics {#global}
+
+The current summary includes participating cloud records only. The client tells you when no samples are available. If loading fails, retry with Refresh statistics. Your local Wish history stays intact.
+
+Sign in with a Hutao Passport that has active cloud Wish history access to view the six distributions for character, weapon, Chronicled, standard, Beyond standard and Beyond event banners.
+
 [^UIGF-Org]: UIGF (Unified Interchangeable Genshin Data Format) is provided by [UIGF-Org](https://uigf.org/).

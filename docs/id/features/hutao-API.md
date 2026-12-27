@@ -35,8 +35,7 @@ Semua perhitungan didasarkan pada **data pemain yang diunggah ke Database Hutao*
 :::
 
 ::: info Siklus Penyegaran Data
-1.  Data statistik Spiral Abyss (tingkat penggunaan, kemunculan, dll.) diperbarui secara otomatis pada pukul 4 pagi tanggal 1 dan 16 setiap bulan, sesuai zona waktu server akun.
-2.  Jika pengguna tidak mengunggah ulang data dalam 30 hari, catatan kepemilikan karakternya akan dihapus dari statistik.
+Extended memulai periode Spiral Abyss setiap tanggal 16 pukul 04.00 UTC+8. Hutao Cloud menyimpan statistik periode sebelumnya. Sampel periode baru kosong sampai pemain mengirim catatan.
 :::
 
 - Klik "Spiral Abyss" dari **menu di sebelah kiri** dan pilih tab "Statistik Saat Ini".
@@ -53,9 +52,7 @@ Semua perhitungan didasarkan pada **data pemain yang diunggah ke Database Hutao*
 
 ### Menggunakan Klien Snap Hutao
 
-::: important Hadiah Keistimewaan Snap Hutao Cloud
-Setelah berhasil mengirimkan data untuk pertama kalinya setiap periode, Anda akan menerima hadiah "Layanan Cadangan Riwayat Gacha" selama 3 hari (bahkan jika Anda belum menyelesaikan Lantai 12).
-:::
+Periksa akun game dan periode sebelum mengunggah. Izin cloud dapat dilihat di Hutao Passport.
 
 1. Klik "Spiral Abyss" dari **menu di sebelah kiri**.
 2. Klik "Segarkan Data" di pojok kanan atas untuk memastikan data Spiral Abyss Anda yang terbaru telah diambil.
@@ -65,7 +62,7 @@ Setelah berhasil mengirimkan data untuk pertama kalinya setiap periode, Anda aka
 
 ## Berbagi Data
 
-Snap Hutao bersama-sama memelihara Database Hutao dengan pengembang lain. Pengguna dapat melihat statistik Spiral Abyss dan mengunggah data di beberapa aplikasi. Saat ini, aplikasi yang berkolaborasi meliputi:
+Integrasi berikut milik proyek asal. Extended hanya menghitung catatan yang dikirim ke layanannya sendiri.
 
 <div class="vp-card-container">
 

@@ -4,14 +4,24 @@ category: [お知らせ]
 icon: iconfont icon-license
 order: 3
 comment: false
-description: Snap Hutao プロジェクトのユーザーデータ取り扱いとプライバシー権について詳しくお読みください。
+description: "延続版のデータ処理 · Snap Hutao Unofficial Extended 2.1.10"
 banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/statements/privacy-notice.html
 ---
 
 # ユーザーデータとプライバシー権
 
-::: info Snap Hutao Extended
-以下は上流プロジェクトのチームとサービスに関する原文です。Snap Hutao Extended は SnapHutaoExtended が独自に管理し、[hutao.dakang233.com](https://hutao.dakang233.com/) でサービスを提供しています。
+## 延続版のデータ処理 {#extended}
+
+Snap Hutao Unofficial Extended 2.1.10 の説明です。[胡桃クラウド](https://hutao.dakang233.com/) は SnapHutaoExtended が独立して運営します。登録時とパスワード再設定時に入力したメールアドレスへ確認コードを送ります。
+
+**クラッシュ概要**は初期設定でオフです。設定で「Share crash summaries」をオンにすると最新の未送信分を 1 件だけ保存し、次回起動時に 7 日以内の概要を送ります。送るのは同意フラグ、アプリのバージョン、Windows のメジャーバージョン、エラー分類です。アカウント、端末 ID、エラー本文、パス、スタックは含みません。オフにすると未送信分を削除します。サーバーは UTC 日別集計を 30 日間保持します。
+
+**幽境の激戦**では確認後に限り、対象期間、ゲーム UID、ソロとマルチの最高クリア難易度、時間、参加キャラクター ID を送ります。統計テーブルには UID の代わりに期間別の識別子を保存します。各期間・モードで 1 アカウント 1 件とし、再送信時に更新します。
+
+**オンライン背景**の取得では、miHoYo、HoYoverse、Bing や画像配信事業者に送信元 IP アドレスが見えます。
+
+::: info 上流プロジェクトの参考資料
+以下は過去の資料です。上流のドメインとエラー収集の説明は延続版には適用されません。
 :::
 
 Snap Hutao はユーザーのプライバシーとデータの安全を保護することに努めています。以下に、ユーザーデータの処理とプライバシー権に関する詳細を説明します。

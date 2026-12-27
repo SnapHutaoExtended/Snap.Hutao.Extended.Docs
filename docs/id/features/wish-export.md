@@ -108,4 +108,10 @@ Anda dapat mengekspor catatan gacha dari beberapa akun ke satu file tanpa perlu 
 - **Unduh**: Klik tombol "Snap Hutao Cloud", lalu klik tombol unduh di sebelah kanan arsip yang sesuai dengan UID untuk menyelesaikan sinkronisasi.
 - **Hapus**: Klik tombol "Snap Hutao Cloud", lalu klik tombol hapus di sebelah kanan arsip yang sesuai dengan UID untuk menghapus data dari cloud.
 
+## Statistik Permohonan global {#global}
+
+Ringkasan periode ini hanya mencakup catatan cloud yang ikut dihitung. Jika tidak ada sampel, aplikasi menampilkan pemberitahuan. Coba lagi jika pemuatan gagal. Riwayat lokal tetap tersimpan.
+
+Untuk melihat enam distribusi banner karakter, senjata, Chronicled, standar, Beyond standar dan Beyond event, masuk dengan Hutao Passport yang memiliki akses cloud riwayat Permohonan aktif.
+
 [^UIGF-Org]: UIGF (Unified Interchangeable Genshin Data Format) dikelola oleh [UIGF-Org](https://uigf.org/).

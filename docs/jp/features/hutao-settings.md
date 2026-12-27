@@ -17,6 +17,12 @@ description: Snap Hutaoの設定ページには、プログラムのあらゆる
 この翻訳はGoogle Geminiモデルによって作成されたものであり、PRによる修正を歓迎します。
 :::
 
+## プライバシー設定と背景 {#extended-settings}
+
+設定で「Share crash summaries」をオフにできます。外観設定の背景画像では Bing の日替わり画像、胡桃の日替わり画像、公式ランチャーの壁紙を選べます。
+
+[延続版のデータ処理](/jp/statements/privacy-notice#extended)
+
 ## Snap Hutaoについて
 
 この部分には、以下の情報が含まれています。

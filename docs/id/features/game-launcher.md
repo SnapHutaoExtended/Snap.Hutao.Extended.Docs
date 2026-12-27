@@ -100,33 +100,9 @@ Dalam fitur "Parameter Peluncuran", pengguna dapat mengatur opsi lanjutan beriku
 Tab "Unduh Sumber Daya" menyediakan tautan real-time ke paket instalasi game dan paket inkremental untuk server daratan Tiongkok.
 - Pengguna perlu menempatkan file yang diunduh di direktori yang sama dengan program game dan menyelesaikan pembaruan menggunakan peluncur resmi.
 
-## Fitur Injeksi
+## Batasan peluncuran game {#extended-launch}
 
-::: caution
-Penggunaan fitur injeksi yang tidak benar dapat menyebabkan kerusakan pada perangkat atau data game Anda. Dengan mengaktifkan ini, Anda setuju untuk menanggung risiko yang relevan sendiri.
-:::
-
-### Buka Kunci Batas Frame Rate
-
-Menggunakan proyek [UnlockerIsland](https://github.com/DGP-Studio/UnlockerIsland), batas frame rate Genshin Impact dapat dibuka.
-- **Cara Menggunakan:**
-  1. Jalankan Snap Hutao dengan hak administrator.
-  2. Di modul "Injeksi", atur frame rate target.
-  3. Klik tombol "Luncurkan Game".
-
-#### Faktor penyebab **kegagalan buka kunci batas frame rate**
-1. Snap Hutao tidak tetap berjalan di latar belakang.
-2. Opsi **Sinkronisasi Vertikal** tidak dinonaktifkan di dalam game.
-3. Ada pengaturan "Frame Rate Maksimum" di driver kartu grafis.
-4. Ada opsi "Mode Hemat Daya" yang tidak dinonaktifkan di driver kartu grafis.
-5. Kinerja kartu grafis tidak mencukupi.
-6. Pustaka MSVCRT tidak terinstal.
-
-### Penyesuaian Bidang Pandang
-Menyesuaikan bidang pandang kamera dan visibilitas kabut untuk pengalaman visual yang lebih baik.
-
-### Pengaturan Bilah Kemajuan Tim
-Menyesuaikan status tampilan bilah kemajuan saat membentuk tim. Hanya berlaku saat beralih tim dalam **kondisi normal**.
+Versi 2.1.10.0 menonaktifkan injeksi game terlepas dari pengaturan lama. Peluncuran biasa dan persetujuan terpisah untuk Embedded Yae tetap tersedia.
 
 ## Penautan Antar-Proses
 
@@ -156,9 +132,6 @@ Memerlukan instalasi dan konfigurasi [Discord](https://discord.com/). Saat diakt
   1. Pastikan akun login dengan benar lalu masuk ke dalam game.
   2. Tutup game dan pastikan prosesnya benar-benar berhenti.
   3. Deteksi ulang akun untuk memastikan status login tercatat dengan benar.
-
-### Kode Kesalahan `31-4302` Muncul Saat Memulai Game
-Jika Anda mengalami kode kesalahan `31-4302`, Anda dapat menyelesaikan masalah ini dengan mengaktifkan opsi "Luncurkan Game -> Injeksi -> Biarkan Saya Masuk".
 
 ### Bagaimana Cara Memulihkan Game Setelah Peralihan Server Gagal?
 

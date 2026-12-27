@@ -4,14 +4,24 @@ category: [Announcement]
 icon: iconfont icon-license
 order: 3
 comment: false
-description: Please read this page carefully to understand the user data handling and privacy rights for the Snap Hutao project.
+description: "How Extended handles data · Snap Hutao Unofficial Extended 2.1.10"
 banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statements/privacy-notice.html
 ---
 
 # User Data and Privacy Notice
 
-::: info Snap Hutao Extended
-The text below describes the upstream project and its services. SnapHutaoExtended independently maintains Snap Hutao Extended and runs its services at [hutao.dakang233.com](https://hutao.dakang233.com/).
+## How Extended handles data {#extended}
+
+These details apply to Snap Hutao Unofficial Extended 2.1.10. SnapHutaoExtended runs [Hutao Cloud](https://hutao.dakang233.com/) independently. Hutao Passport sends verification codes to the email address you provide for registration or password recovery.
+
+**Crash summaries** are off by default. If you enable Share crash summaries in Settings, the client keeps only the latest pending summary. At the next launch, it sends the summary to Hutao Cloud if it is at most seven days old. The payload includes your consent flag, app version, Windows major version and an error category. It excludes account details, device IDs, error text, paths and stack traces. Switching it off clears the pending summary. The server keeps daily counts by UTC date for 30 days.
+
+**Stygian Onslaught** sends the period, game UID, and available solo and co-op results only after confirmation. Results include the highest cleared difficulty, time and participating character IDs. The statistics table stores a period-specific key in place of the raw UID. Each account counts once per period and mode. A new submission updates the corresponding result.
+
+**Online backgrounds** may contact miHoYo, HoYoverse, Bing and their image delivery services. These providers can see the source IP address of each request.
+
+::: info Upstream reference
+The historical text below describes the upstream project. Its domains and error reporting practices do not apply to Extended.
 :::
 
 Snap Hutao is committed to protecting user privacy and data security. The following provides detailed information about our user data handling and privacy rights.
