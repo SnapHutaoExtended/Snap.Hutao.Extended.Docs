@@ -10,7 +10,26 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # 更新ログ
 
-## 2.1.8.0 Release <Badge text="最新版" type="tip" />
+## 2.1.9.0 Release <Badge text="最新版" type="tip" />
+
+今回の更新では、**プロジェクトとプラグイン開発ツールの命名規則**を統一し、C# プラグインテンプレートの初回ビルドで発生する問題を修正しました。
+
+### ✨ 改善 {#v219-improvements}
+
+- **【✨改善】** クライアント、インストーラー、プラグイン開発ツールのプロジェクト名を `Snap.Hutao.Extended` で始まる形式に統一しました。開発ドキュメントのパス、ビルドコマンド、[プラグインの作成例](/jp/development/PluginSDK2-GettingStarted)も更新しました。
+- **【✨改善】** プラグイン SDK のパッケージ名を `Snap.Hutao.Extended.Plugin.SDK` に変更しました。ホストの WinRT サービスとコントラクトの識別子は従来どおりです。
+
+### 🔨 修正 {#v219-fixes}
+
+- **【🔨修正】** C# テンプレートから作成したプラグインを初めて単独でビルドした際に、`Plugin_XamlTypeInfo` が見つからず失敗することがある問題を修正しました。
+
+### 利用時の注意 {#v219-notes}
+
+2.1.8.0 からはアプリ内で更新を確認してください。アンインストールや `Userdata.db` の手動移行は不要です。以前のバージョンで使用していた「育成計画」へのリンクも引き続き利用できます。
+
+[変更履歴の全文](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/tag/v2.1.9.0)
+
+## 2.1.8.0 Release
 
 今回の更新では **Yae によるアチーブメントとバッグの同期**を改善し、装備中のキャラクターの情報が失われる問題を修正しました。アプリとインストーラーの表示名は Snap Hutao Extended になりました。
 

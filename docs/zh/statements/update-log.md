@@ -10,7 +10,26 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # 更新日志
 
-## 2.1.8.0 Release <Badge text="最新版" type="tip" />
+## 2.1.9.0 Release <Badge text="最新版" type="tip" />
+
+本次更新统一了**插件开发工具和项目的命名**，并修复了 C# 插件模板首次编译失败的问题。
+
+### ✨ 功能优化 {#v219-improvements}
+
+- **【✨优化】** 客户端、安装器和插件工具的项目名统一使用 `Snap.Hutao.Extended` 前缀。开发文档已同步更新项目路径、构建命令和[插件入门示例](/zh/development/PluginSDK2-GettingStarted)。
+- **【✨优化】** 插件 SDK 的包名改为 `Snap.Hutao.Extended.Plugin.SDK`。宿主继续使用原有的 WinRT 服务与契约标识。
+
+### 🔨 问题修复 {#v219-fixes}
+
+- **【🔨修复】** 修复使用 C# 模板创建插件后，首次单独编译项目时可能找不到 `Plugin_XamlTypeInfo` 的问题。
+
+### 使用提示 {#v219-notes}
+
+从 2.1.8.0 升级时，直接检查更新即可，无需卸载或手动迁移 `Userdata.db`。旧版中指向「养成计划」的链接仍可使用。
+
+[完整更新记录](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/tag/v2.1.9.0)
+
+## 2.1.8.0 Release
 
 本次更新改进了 **Yae 成就与背包物品同步**，修复了部分装备归属丢失的问题。客户端与安装器现已启用「胡桃延续版」这一名称。
 

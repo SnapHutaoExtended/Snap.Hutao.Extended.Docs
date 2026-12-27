@@ -295,7 +295,7 @@ export const catalogTrees = {
           "path": "zh/statements"
         },
         "latest": {
-          "title": "2.1.8.0 Release",
+          "title": "2.1.9.0 Release",
           "path": "zh/statements/latest"
         },
         "privacy-notice": {
@@ -621,7 +621,7 @@ export const catalogTrees = {
           "path": "en/statements"
         },
         "latest": {
-          "title": "2.1.8.0 Release",
+          "title": "2.1.9.0 Release",
           "path": "en/statements/latest"
         },
         "privacy-notice": {
@@ -955,7 +955,7 @@ export const catalogTrees = {
           "path": "ru/statements"
         },
         "latest": {
-          "title": "2.1.8.0 Release",
+          "title": "2.1.9.0 Release",
           "path": "ru/statements/latest"
         },
         "privacy-notice": {
@@ -1285,7 +1285,7 @@ export const catalogTrees = {
           "path": "id/statements"
         },
         "latest": {
-          "title": "2.1.8.0 Release",
+          "title": "2.1.9.0 Release",
           "path": "id/statements/latest"
         },
         "privacy-notice": {
@@ -1611,7 +1611,7 @@ export const catalogTrees = {
           "path": "jp/statements"
         },
         "latest": {
-          "title": "2.1.8.0 Release",
+          "title": "2.1.9.0 Release",
           "path": "jp/statements/latest"
         },
         "privacy-notice": {
@@ -1933,7 +1933,7 @@ export const catalogTrees = {
           "path": "tw/statements"
         },
         "latest": {
-          "title": "2.1.8.0 Release",
+          "title": "2.1.9.0 Release",
           "path": "tw/statements/latest"
         },
         "privacy-notice": {

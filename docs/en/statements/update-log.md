@@ -11,7 +11,26 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Update Logs
 
-## 2.1.8.0 Release <Badge text="Latest" type="tip" />
+## 2.1.9.0 Release <Badge text="Latest" type="tip" />
+
+This release standardizes **project and plugin tool names** and fixes a build failure in the C# plugin template.
+
+### ✨ Improvements {#v219-improvements}
+
+- **【✨Improved】** The client, installer and plugin tools now use the `Snap.Hutao.Extended` project prefix. The developer guides include updated paths, build commands and a revised [plugin tutorial](/en/development/PluginSDK2-GettingStarted).
+- **【✨Improved】** The plugin SDK package is now `Snap.Hutao.Extended.Plugin.SDK`. The host retains the existing WinRT service and contract identifiers.
+
+### 🔨 Bug Fixes {#v219-fixes}
+
+- **【🔨Fix】** Fixed a missing `Plugin_XamlTypeInfo` error that could occur when building a new C# plugin on its own for the first time.
+
+### Usage Notes {#v219-notes}
+
+To upgrade from 2.1.8.0, check for updates in the app. You can keep the current installation and `Userdata.db` in place. Links to Development Plan from earlier versions still work.
+
+[Full Changelog](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/tag/v2.1.9.0)
+
+## 2.1.8.0 Release
 
 This release improves **achievement and backpack sync with Yae** and fixes lost equipment assignments. The app and installer now use the name Snap Hutao Extended.
 

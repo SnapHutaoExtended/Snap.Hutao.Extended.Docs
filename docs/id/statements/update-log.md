@@ -11,7 +11,26 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Log Pembaruan
 
-## 2.1.8.0 Release <Badge text="Terbaru" type="tip" />
+## 2.1.9.0 Release <Badge text="Terbaru" type="tip" />
+
+Rilis ini menyeragamkan **nama proyek dan alat pengembangan plugin** serta memperbaiki kegagalan kompilasi pertama pada templat plugin C#.
+
+### ✨ Peningkatan {#v219-improvements}
+
+- **【✨Peningkatan】** Nama proyek klien, penginstal, dan alat plugin kini menggunakan awalan `Snap.Hutao.Extended`. Dokumentasi pengembang telah diperbarui dengan jalur proyek, perintah kompilasi, dan [contoh pembuatan plugin](/id/development/PluginSDK2-GettingStarted) yang baru.
+- **【✨Peningkatan】** Nama paket SDK plugin kini `Snap.Hutao.Extended.Plugin.SDK`. Aplikasi tetap menggunakan pengenal layanan dan kontrak WinRT yang sama.
+
+### 🔨 Perbaikan Masalah {#v219-fixes}
+
+- **【🔨Perbaikan】** Memperbaiki masalah yang menyebabkan kompiler terkadang tidak menemukan `Plugin_XamlTypeInfo` saat proyek plugin dari templat C# pertama kali dikompilasi secara terpisah.
+
+### Catatan Penggunaan {#v219-notes}
+
+Untuk memperbarui dari versi 2.1.8.0, periksa pembaruan di aplikasi. Anda tidak perlu menghapus aplikasi atau memindahkan `Userdata.db` secara manual. Tautan lama ke halaman Rencana Pengembangan tetap berfungsi.
+
+[Catatan Perubahan Lengkap](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/tag/v2.1.9.0)
+
+## 2.1.8.0 Release
 
 Pembaruan ini meningkatkan **sinkronisasi pencapaian dan isi tas melalui Yae** serta memperbaiki hilangnya informasi pengguna perlengkapan. Aplikasi dan penginstal kini bernama Snap Hutao Extended.
 

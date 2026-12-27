@@ -1,5 +1,5 @@
 ---
-description: "This release improves achievement and backpack sync with Yae and fixes lost equipment assignments. The app and installer now use the name Snap Hutao Extended."
+description: "This release standardizes project and plugin tool names and fixes a build failure in the C# plugin template."
 comment: false
 externalLinkIcon: false
 index: false
@@ -16,29 +16,22 @@ backToTop: false
 pageInfo: false
 ---
 
-# 2.1.8.0 Release
+# 2.1.9.0 Release
 
-This release improves **achievement and backpack sync with Yae** and fixes lost equipment assignments. The app and installer now use the name Snap Hutao Extended.
-
-## 🎉 New Features
-
-- **【🎉New】** Setup is available in English, Simplified Chinese and Traditional Chinese and follows your preferred Windows UI language.
-- **【🎉New】** Backpack sync tells you when it retrieved items without information about who equipped them.
+This release standardizes **project and plugin tool names** and fixes a build failure in the C# plugin template.
 
 ## ✨ Improvements
 
-- **【✨Improved】** Look for Snap Hutao Extended in Start, window titles and Setup. Settings shows the full name, Snap Hutao Unofficial Extended (HutaoUE).
-- **【✨Improved】** Updated Yae.Lib to 5.6.1 for better compatibility when syncing achievements and inventory across game versions.
+- **【✨Improved】** The client, installer and plugin tools now use the `Snap.Hutao.Extended` project prefix. The developer guides include updated paths, build commands and a revised [plugin tutorial](/en/development/PluginSDK2-GettingStarted).
+- **【✨Improved】** The plugin SDK package is now `Snap.Hutao.Extended.Plugin.SDK`. The host retains the existing WinRT service and contract identifiers.
 
 ## 🔨 Bug Fixes
 
-- **【🔨Fix】** Fixed a problem that could prevent achievement or backpack sync when some character data was missing.
-- **【🔨Fix】** Backpack sync now retains the previous owner of a uniquely matched piece of equipment in the current profile. Unmatched items show an unknown owner.
-- **【🔨Fix】** Setup no longer offers an older version as an update.
+- **【🔨Fix】** Fixed a missing `Plugin_XamlTypeInfo` error that could occur when building a new C# plugin on its own for the first time.
 
 ## Usage Notes
 
-To upgrade from 2.1.7.0, check for updates in the app. Close other editions first. If you find multiple copies of `Userdata.db`, choose by path, size and modification time. Keep the other copies intact.
+To upgrade from 2.1.8.0, check for updates in the app. You can keep the current installation and `Userdata.db` in place. Links to Development Plan from earlier versions still work.
 
 [Full Changelog](/en/statements/update-log)
 

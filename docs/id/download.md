@@ -1,5 +1,5 @@
 ---
-description: "Snap Hutao Extended · Windows x64 · Deployment 1.0.6 · SnapHutaoExtended"
+description: "Snap Hutao Extended · Windows x64 · Deployment 1.0.7 · SnapHutaoExtended"
 title: Unduh
 ---
 
