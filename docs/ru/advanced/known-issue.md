@@ -3,8 +3,7 @@ headerDepth: 2
 icon: iconfont icon-tool
 category: [FAQ]
 order: 4
-description: Мы используем различные метки для обозначения проблем, отправленных пользователями, на странице проблем GitHub, и вы можете проверить статус проблем по этим меткам.
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/advanced/known-issue.html&has_description=False
+description: "Поиск известных проблем Snap Hutao Extended и отслеживание их статуса по компонентам."
 ---
 
 ::: important
@@ -13,11 +12,10 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/advanced
 
 # Известные проблемы
 
-Вы можете просмотреть все проблемы на [странице проблем GitHub](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue)
+Введите код или текст ошибки в поиске по [задачам клиента](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues?q=is%3Aissue). В закрытых обсуждениях может быть решение.
 
-| Категория                                                                                                                                                            | Метка                     |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------- |
-| [Все открытые проблемы типа Bug](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue%20state%3Aopen%20type%3ABug)                                           | Содержит метку `Bug`      |
-| [Все открытые запросы на добавление функций](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue%20state%3Aopen%20type%3AFeature)                           | Содержит метку `Feature`  |
-| [Исправленные или реализованные функции](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue%20label%3A%E5%B7%B2%E5%AE%8C%E6%88%90%20)                      | Содержит метку `已完成`   |
-| [Проблемы, которые будут исправлены в следующей версии](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue%20label%3A%E7%AD%89%E5%BE%85%E5%8F%91%E5%B8%83) | Содержит метку `等待发布` |
+[Открытые](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues?q=is%3Aissue%20is%3Aopen) · [Закрытые](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues?q=is%3Aissue%20is%3Aclosed) · [Как сообщить о проблеме](/ru/statements/bug-report)
+
+## Задачи по компонентам
+
+[Установщик](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment/issues) · [Паспорт и облачные сервисы](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Server/issues) · [Публичный API](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.API/issues) · [Документация](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/issues)

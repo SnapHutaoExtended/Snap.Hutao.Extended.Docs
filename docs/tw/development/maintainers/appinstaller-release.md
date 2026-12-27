@@ -6,7 +6,7 @@ order: 2
 
 # 發佈管道與應用程式更新
 
-胡桃延續版透過 R2 提供正式安裝套件，GitHub Releases 另提供備用下載。
+胡桃延續版透過 R2 提供正式安裝套件，[GitHub Releases](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest) 另提供備用下載。
 
 ## 安裝產物
 
@@ -26,10 +26,11 @@ Windows 會依套件識別名稱、發行者、簽章及版本判斷能否升級
 ## 原始碼
 
 - [`publish.cake`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/publish.cake)
+- [Snap.Hutao.Extended.Deployment](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment)
 
 ## 原始設計及驗證記錄
 
-- [`appinstaller-release.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/appinstaller-release.md)
+- [`appinstaller-release.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/appinstaller-release.md)
 
 ## 另請參閱
 

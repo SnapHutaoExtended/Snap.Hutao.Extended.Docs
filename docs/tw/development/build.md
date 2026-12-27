@@ -41,4 +41,4 @@ python scripts/Export-ExtendedIcons.py
 
 鏡像應直接回應公開資源的 `GET` 和 `HEAD` 要求，請勿重新導向。Release 組建不包含此功能，繼續從 R2 和 GitHub 取得資源。
 
-[用戶端原始碼](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [技術棧與特別感謝](/tw/development/credits) · [安裝與更新](/tw/quick-start)
+[原始碼與儲存庫](/tw/development/repositories) · [安裝程式](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment) · [技術棧與特別感謝](/tw/development/credits) · [安裝與更新](/tw/quick-start)

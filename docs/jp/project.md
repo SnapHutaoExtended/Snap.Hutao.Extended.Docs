@@ -31,9 +31,9 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 
 ## プロジェクトリソース
 
-- [GitHub コードリポジトリ](https://github.com/DGP-Studio/Snap.Hutao)
-- [Crowdin ローカライズ翻訳](https://translate.snaphutaorp.org/)
-- [Snap Hutao ユーザーコミュニティ](community.md)
+- [ソースコードとリポジトリ](/jp/development/repositories)
+- [翻訳に参加する](/jp/i18n)
+- [貢献ガイド](/jp/development/contribute)
 
 ## 完全な機能一覧
 

@@ -41,4 +41,4 @@ Gunakan server cermin tepercaya di komputer sendiri atau LAN untuk menyediakan p
 
 Server harus langsung melayani permintaan `GET` dan `HEAD` untuk aset publik tanpa pengalihan. Versi Release tetap menggunakan R2 dan GitHub tanpa fitur cermin lokal.
 
-[Kode sumber klien](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Teknologi dan ucapan terima kasih](/id/development/credits) · [Instalasi dan pembaruan](/id/quick-start)
+[Repositori kode sumber](/id/development/repositories) · [Pemasang](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment) · [Teknologi dan ucapan terima kasih](/id/development/credits) · [Instalasi dan pembaruan](/id/quick-start)

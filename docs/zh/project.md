@@ -11,7 +11,7 @@ description: 胡桃非官方延续版（HutaoUE）由 SnapHutaoExtended 独立�
 
 **胡桃非官方延续版（HutaoUE）** 由 SnapHutaoExtended 基于胡桃工具箱和胡桃重制版独立维护，与 DGP Studio 和重制版团队没有隶属关系。开始菜单、窗口和安装器中显示的名称为「胡桃延续版」。
 
-[保留账号和数据库](/zh/advanced/msix-migration)
+[保留账号和数据库](/zh/advanced/msix-migration) · [源码与仓库](/zh/development/repositories) · [贡献指南](/zh/development/contribute)
 
 ## 胡桃能解决的原神桌面端缺陷
 

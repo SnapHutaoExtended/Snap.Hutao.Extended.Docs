@@ -46,7 +46,7 @@ Unpackaged launches can use the absolute `SNAP_HUTAO_PROFILE_ROOT` environment v
 
 ## Original design and validation records
 
-- [`aot-readiness.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/aot-readiness.md)
+- [`aot-readiness.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/aot-readiness.md)
 
 ## See also
 

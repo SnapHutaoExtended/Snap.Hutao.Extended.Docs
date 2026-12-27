@@ -76,4 +76,4 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/advanced
 
 # 無法建立通知區域圖示
 
-請勿執行舊版 Snap Hutao 的網路 PowerShell 安裝腳本。請檢查 Windows 通知區域圖示設定、重新啟動程式或檔案總管；仍有問題請至 [GitHub Issues](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/issues) 回報。
+請勿執行舊版 Snap Hutao 的網路 PowerShell 安裝腳本。請檢查 Windows 通知區域圖示設定、重新啟動程式或檔案總管；仍有問題請至 [GitHub Issues](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues) 回報。

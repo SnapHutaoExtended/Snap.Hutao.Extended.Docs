@@ -15,7 +15,7 @@ XAML 根型別與程式碼基底皆為 Window。`IXamlWindowHasInitSize` 提供�
 
 ## 原始設計及驗證記錄
 
-- [`window-hosting.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/window-hosting.md)
+- [`window-hosting.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/window-hosting.md)
 
 ## 另請參閱
 

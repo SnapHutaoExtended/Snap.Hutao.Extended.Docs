@@ -60,4 +60,4 @@ The above methods may fail due to system configurations or other issues. Snap Hu
 
 # Notification area icon cannot be created
 
-Do not execute the legacy Snap Hutao PowerShell installation script from the internet to repair this issue. Check Windows notification-area icon settings and try restarting the app or Explorer. If the issue persists, report it in [GitHub Issues](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/issues).
+Do not execute the legacy Snap Hutao PowerShell installation script from the internet to repair this issue. Check Windows notification-area icon settings and try restarting the app or Explorer. If the issue persists, report it in [GitHub Issues](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues).

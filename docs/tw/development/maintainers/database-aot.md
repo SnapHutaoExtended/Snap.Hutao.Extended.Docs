@@ -34,7 +34,7 @@ dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema
 
 ## 原始設計及驗證記錄
 
-- [`database-aot.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/database-aot.md)
+- [`database-aot.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/database-aot.md)
 
 ## 另請參閱
 

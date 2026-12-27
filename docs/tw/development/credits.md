@@ -6,7 +6,7 @@ comment: false
 
 # 技術棧與特別感謝
 
-胡桃非官方延續版由 [SnapHutaoExtended](https://github.com/SnapHutaoExtended) 獨立維護，源自 [Snap Hutao Remastered](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered) 和 [Snap Hutao](https://github.com/DGP-Studio/Snap.Hutao)，沿用胡桃主題。用戶端保留上游貢獻者署名和 [MIT 授權](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/LICENSE)。
+胡桃非官方延續版由 [SnapHutaoExtended](https://github.com/SnapHutaoExtended) 獨立維護，源自 [Snap Hutao Remastered](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/4492c1e4ef71a4345fb964d612605af73c1f4c93) 和 [Snap Hutao](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/53921c860f4f8635935c36e4cd939feeb5d85c84)，沿用胡桃主題。用戶端保留上游貢獻者署名和 [MIT 授權](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/LICENSE)。
 
 ## ⚙️ 技術棧
 

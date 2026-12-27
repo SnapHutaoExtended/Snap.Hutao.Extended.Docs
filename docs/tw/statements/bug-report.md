@@ -22,4 +22,6 @@ description: 胡桃延續版 · 提交問題前
 
 請在螢幕截圖與日誌中遮住電子郵件、UID、裝置識別碼、本機使用者名稱及位置資訊。僅附上已移除個人資訊且與問題相關的日誌片段。請勿上傳密碼、驗證碼、Cookie、權杖、資料庫或備份。
 
+其他元件請在[原始碼與儲存庫](/tw/development/repositories)中選擇對應的儲存庫，再開啟該儲存庫的 Issues。
+
 [建立問題](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues/new) · [快速開始](/tw/quick-start)

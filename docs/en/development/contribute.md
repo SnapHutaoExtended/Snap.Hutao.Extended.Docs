@@ -3,17 +3,14 @@ category: [Open Source, Development]
 tag: ["Development", "GitHub"]
 icon: iconfont icon-code
 order: 3
-description: Snap Hutao Extended is developed using C# and the .NET framework for both the desktop client and server. We greatly appreciate feedback from the open-source community, and if you're willing to contribute your code, please refer to the instructions in this document.
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/development/contribute.html
+description: "Contribute code and documentation to Snap Hutao Extended."
 ---
 
 # Contribute Your Code
 
-Snap Hutao Extended is developed using `C#` and the `.NET Framework` for both the desktop client and server. We greatly appreciate feedback from the open-source community. If you are willing to contribute your code, please read the following guidelines.
+Find the project in [Source repositories](/en/development/repositories) and check its issues. Create a branch from `main`, test your changes and open a pull request against the same repository.
 
 [Client source](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Build and verify the client](/en/development/build) · [Technology and acknowledgments](/en/development/credits)
-
-You can find all [unsolved opened issues](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues) on GitHub.
 
 ## <HopeIcon icon="iconfont icon-visual-studio" size="1.5rem" color="rgb(193,142,241)" /> Setup Snap Hutao Extended Project
 For more contribution details, please refer to [CONTRIBUTING.md](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/CONTRIBUTING.md) on GitHub.
@@ -23,7 +20,7 @@ This guide is not mandatory; you can adjust it according to your personal habits
       - `.NET desktop development`
       - `Desktop development with C++`
       - `Windows application development`
-2.  Use Git to clone the project repository: `git clone git@github.com:SnapHutaoExtended/Snap.Hutao.Extended.git`.
+2.  Use Git to clone the project repository: `git clone https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.git`.
 3. You can start a development branch from `main`.
 4.  Open the project solution (Solution) with Visual Studio using the corresponding `src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx` file, and you can start developing.
 

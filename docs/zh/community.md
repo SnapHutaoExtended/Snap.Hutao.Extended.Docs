@@ -4,13 +4,15 @@ category: 公告
 comment: false
 icon: iconfont icon-community
 order: 8
-description: 在这里你可以加入 Snap Hutao 的相关社区，与其它玩家交流方方面面的话题。
+description: "胡桃延续版的反馈渠道与上游社区。"
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!1797064093.png
 ---
 
 # 加入用户社区
 
-作为开源软件，社区动力是胡桃工具箱生态的重要组成部分，你可以在通过下面的方式加入到胡桃的用户社区中。
+以下社区由原版或重制版团队及社区成员运营。胡桃延续版的问题请按[反馈说明](/zh/statements/bug-report)提交。
+
+[源码与仓库](/zh/development/repositories) · [贡献指南](/zh/development/contribute)
 
 <div class="vp-card-container">
   <VPCard

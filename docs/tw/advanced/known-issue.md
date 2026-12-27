@@ -3,17 +3,15 @@ headerDepth: 2
 icon: iconfont icon-tool
 category: [FAQ]
 order: 4
-description: 我們在 GitHub 議題頁面使用了多種標籤來標記用戶提交的問題，你可以通過這些標籤來確認問題的狀態。
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/advanced/known-issue.html&has_description=False
+description: "搜尋胡桃延續版的已知問題，依元件查看處理進度。"
 ---
 
 # 已知問題
 
-你可以在 [GitHub Issue 頁面](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue)查看全部的議題
+請在[用戶端議題](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues?q=is%3Aissue)搜尋錯誤碼或提示文字。已關閉的議題中也可能有解決方法。
 
-| 類別                                                                                                                                  | 特徵                |
-| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
-| [全部未關閉的 BUG 議題](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue%20state%3Aopen%20type%3ABug)                     | 包含標籤 `Bug`      |
-| [全部未關閉的功能提案](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue%20state%3Aopen%20type%3AFeature)                  | 包含標籤 `Feature`  |
-| [已修復或已實現的功能](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue%20label%3A%E5%B7%B2%E5%AE%8C%E6%88%90%20)         | 包含標籤 `已完成`   |
-| [將在下一版本修復的問題](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue%20label%3A%E7%AD%89%E5%BE%85%E5%8F%91%E5%B8%83) | 包含標籤 `等待發布` |
+[處理中](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues?q=is%3Aissue%20is%3Aopen) · [已關閉](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues?q=is%3Aissue%20is%3Aclosed) · [問題回報說明](/tw/statements/bug-report)
+
+## 其他元件的議題
+
+[安裝程式](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment/issues) · [通行證與雲端服務](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Server/issues) · [公開 API](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.API/issues) · [文件](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/issues)

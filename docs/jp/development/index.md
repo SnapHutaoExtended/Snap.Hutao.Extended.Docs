@@ -6,12 +6,12 @@ icon: iconfont icon-git
 dir:
   text: オープンソース開発
   order: 3
-description: このページには、Snap Hutaoプロジェクトの開発に関連する公開ドキュメントの目次が含まれています。
+description: "Snap Hutao Extended の開発ガイドとソースコード。"
 ---
 
 # オープンソース開発
 
-[クライアントのソースコード](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [クライアントのビルドと検証](/jp/development/build) · [技術スタックと謝辞](/jp/development/credits)
+[ソースコードとリポジトリ](/jp/development/repositories) · [クライアントのビルドと検証](/jp/development/build) · [技術スタックと謝辞](/jp/development/credits)
 
 ::: important
 この翻訳は Google Gemini モデルによって作成されたものであり、PRによる修正を歓迎します。

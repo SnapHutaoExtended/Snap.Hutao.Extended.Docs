@@ -15,7 +15,7 @@ order: 8
 
 ## Исходный проект и записи проверки
 
-- [`window-hosting.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/window-hosting.md)
+- [`window-hosting.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/window-hosting.md)
 
 ## См. также
 

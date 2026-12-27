@@ -41,4 +41,4 @@ python scripts/Export-ExtendedIcons.py
 
 Зеркало должно напрямую отвечать на запросы `GET` и `HEAD` к общедоступным ресурсам без перенаправлений. В сборках Release этой функции нет, ресурсы загружаются с R2 и GitHub.
 
-[Исходный код клиента](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Технологии и благодарности](/ru/development/credits) · [Установка и обновление](/ru/quick-start)
+[Репозитории исходного кода](/ru/development/repositories) · [Установщик](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment) · [Технологии и благодарности](/ru/development/credits) · [Установка и обновление](/ru/quick-start)

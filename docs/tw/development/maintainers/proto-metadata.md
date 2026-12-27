@@ -30,7 +30,7 @@ dotnet test src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx --filter "FullyQual
 
 ## 原始設計及驗證記錄
 
-- [`proto-metadata.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/proto-metadata.md)
+- [`proto-metadata.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/proto-metadata.md)
 
 ## 另請參閱
 

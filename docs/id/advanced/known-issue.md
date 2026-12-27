@@ -4,17 +4,15 @@ icon: iconfont icon-tool
 category:
   - FAQ
 order: 3
-description: Kami menggunakan berbagai label di halaman Isu GitHub untuk melacak status laporan dari pengguna. Anda bisa melihat status setiap isu melalui label ini.
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/advanced/known-issue.html&has_description=False
+description: "Cari masalah Snap Hutao Extended dan pantau perkembangannya menurut komponen."
 ---
 
 # Daftar Masalah yang Diketahui (Known Issues)
 
-Anda dapat melihat semua laporan isu di [Halaman Isu GitHub](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue).
+Cari kode atau pesan kesalahan di [daftar isu klien](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues?q=is%3Aissue). Laporan yang sudah ditutup mungkin memuat solusi.
 
-| Kategori | Status / Label |
-| --- | --- |
-| [Semua Laporan BUG yang Masih Terbuka](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue+label%3ABUG+is%3Aopen) | Diberi label `BUG` |
-| [Semua Permintaan Fitur yang Masih Terbuka](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aopen+is%3Aissue+label%3A%E5%8A%9F%E8%83%BD) | Diberi label `功能` (Fitur) |
-| [Isu yang Sudah Diperbaiki dan Selesai](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue+label%3A%E5%B7%B2%E5%AE%8C%E6%88%90) | Diberi label `已完成` (Selesai) |
-| [Isu yang Akan Diperbaiki di Versi Berikutnya](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue+label%3A%E7%AD%89%E5%BE%85%E5%8F%91%E5%B8%83) | Diberi label `等待发布` (Siap Rilis) |
+[Terbuka](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues?q=is%3Aissue%20is%3Aopen) · [Ditutup](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues?q=is%3Aissue%20is%3Aclosed) · [Panduan pelaporan masalah](/id/statements/bug-report)
+
+## Isu per komponen
+
+[Pemasang](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment/issues) · [Passport dan layanan cloud](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Server/issues) · [API publik](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.API/issues) · [Dokumentasi](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/issues)

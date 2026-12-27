@@ -22,4 +22,6 @@ Cari pesan kesalahan di laporan yang sudah ada sebelum membuka laporan baru.
 
 Samarkan alamat email, UID, ID perangkat, nama pengguna Windows, dan lokasi pada tangkapan layar dan log. Lampirkan hanya bagian log yang relevan setelah menghapus data pribadi. Jangan unggah kata sandi, kode verifikasi, cookie, token, basis data, atau cadangan.
 
+Untuk komponen lain, pilih proyek di [Repositori kode sumber](/id/development/repositories) dan buka tab Issues.
+
 [Buat laporan](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues/new) · [Panduan singkat](/id/quick-start)

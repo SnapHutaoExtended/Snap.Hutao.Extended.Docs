@@ -22,4 +22,6 @@ Search existing issues for the error message before opening a new report.
 
 Remove your email address, UID, device ID, Windows username and location from screenshots and logs. Attach only relevant, redacted log excerpts. Never upload passwords, verification codes, cookies, tokens, databases or backups.
 
+For other components, use [Source repositories](/en/development/repositories) to find the project and open its Issues tab.
+
 [Open an issue](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues/new) · [Quick start](/en/quick-start)

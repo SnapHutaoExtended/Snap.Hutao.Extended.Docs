@@ -25,7 +25,7 @@ Deduplikasi membandingkan path, panjang, SHA-256, lalu memvalidasi ulang berkas 
 
 ## Desain awal dan catatan validasi
 
-- [`image-loading.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/image-loading.md)
+- [`image-loading.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/image-loading.md)
 
 ## Lihat juga
 

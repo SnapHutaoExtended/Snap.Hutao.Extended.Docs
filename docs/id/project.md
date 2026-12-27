@@ -31,9 +31,9 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!
 
 ## Sumber Daya Proyek
 
-- [Repositori GitHub](https://github.com/DGP-Studio/Snap.Hutao)
-- [Lokalisasi Crowdin](https://translate.snaphutaorp.org/)
-- [Komunitas Pengguna Snap Hutao](community.md)
+- [Repositori kode sumber](/id/development/repositories)
+- [Bantu menerjemahkan](/id/i18n)
+- [Panduan kontribusi](/id/development/contribute)
 
 ## Daftar Fitur Lengkap
 

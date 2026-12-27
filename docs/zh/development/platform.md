@@ -3,22 +3,16 @@ category: [开源, 开发]
 tag: [开源, 胡桃数据库, 深渊数据库, Enka, UIGF, 数据开放]
 icon: iconfont icon-vscode
 order: 2
-description: 胡桃工具箱中包含了来自社区的创意，作为我们的回馈，我们也将一些服务公开于社区。如果它们对你的开发有帮助，请放心使用，我们会尽力维护这些分支项目。
+description: "胡桃延续版的服务与接口"
 ---
 
-# 胡桃开放平台
+# 胡桃延续版的服务与接口
 
-自 2022 年 4 月 18 日在 GitHub 上创立以来，Snap Hutao 项目受到了开源社区和用户的广泛支持。随着项目的发展，我们构建了一系列支持服务，作为 Snap Hutao 的中间组件。
+[公共 API](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.API) 提供客户端补丁信息、资源跳转和 Enka 代理。[通行证与云服务](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Server) 处理通行证、云端备份和统计数据。
 
-现阶段，开发组将其中一些实用服务以开放接口形式公开给开源社区，供与我们志同道合的开发者使用。我们为这些接口编写了详细的使用文档，提供维护支持，并解答常见问题。无论你是经验丰富的开发者还是初学者，我们希望这些接口能够为你的应用开发提供帮助。
+在本地搭建服务时，请参考[部署示例](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment/blob/main/deploy/README.md)。每个服务使用独立配置，请勿提交凭据。
 
-## 胡桃 API & 胡桃云开发者许可证
-
-胡桃 API 是公开胡桃深渊数据库的接口服务，旨在为开源软件开发者提供数据访问支持。
-
-通过申请胡桃 API 的开发者，除了获得数据库访问权限外，还将额外获得 Snap Hutao 工具箱内胡桃云功能的完整权限作为福利。
-
-开发者可以通过[~~胡桃 API 开放平台~~](https://homa.snapgenshin.com/)提交申请，获取开发者许可证。
+[源码与仓库](/zh/development/repositories) · [上游平台说明](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/blob/df20605668a2c3f9e89074eba45ef3bff2029775/docs/zh/development/platform.md)
 
 ## UIGF 可交换数据记录
 

@@ -3,8 +3,7 @@ category: [オープンソース, 開発]
 tag: ["開発", "GitHub"]
 icon: iconfont icon-code
 order: 3
-description: Snap Hutaoは、C#と.NETフレームワークを使用してデスクトップクライアントとサーバーサイドを開発しています。オープンソースコミュニティからのフィードバックを広く受け付けています。コードの貢献にご興味がある場合は、本ページのガイドドキュメントをお読みください。
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/development/contribute.html
+description: "Snap Hutao Extended のコードとドキュメントに変更を提案する方法を説明します。"
 ---
 
 # コードの貢献
@@ -13,11 +12,9 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/developm
 この翻訳は Google Gemini モデルによって作成されたものであり、PRによる修正を歓迎します。
 :::
 
-Snap Hutaoは、`C#`と`.NET Framework`を使用してデスクトップクライアントとサーバーサイドを開発しています。オープンソースコミュニティからのフィードバックを広く受け付けています。コードの貢献にご興味がある場合は、本ページのガイドドキュメントをお読みください。
+「[ソースコードとリポジトリ](/jp/development/repositories)」から対象プロジェクトを選び、既存の Issue を確認します。`main` からブランチを作成し、変更をテストしてから同じリポジトリにプルリクエストを送ってください。
 
 [クライアントのソースコード](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [クライアントのビルドと検証](/jp/development/build) · [技術スタックと謝辞](/jp/development/credits)
-
-現在のすべての[未解決の問題](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues)はGitHubで確認できます。
 
 ## <HopeIcon icon="iconfont icon-visual-studio" size="1.5rem" color="rgb(193,142,241)" /> Snap.Hutao プロジェクトの設定
 より詳細な貢献情報については、GitHubの[CONTRIBUTING.md](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/CONTRIBUTING.md)を参照してください。
@@ -27,7 +24,7 @@ Snap Hutaoは、`C#`と`.NET Framework`を使用してデスクトップクラ�
      - `.NET desktop development` (.NET デスクトップ開発)
      - `Desktop development with C++` (C++ を使用したデスクトップ開発)
      - `Windows application development` (Windows アプリケーション開発)
-2. Gitを使用してプロジェクトリポジトリをクローンします：`git clone git@github.com:SnapHutaoExtended/Snap.Hutao.Extended.git`。
+2. Gitを使用してプロジェクトリポジトリをクローンします：`git clone https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.git`。
 3. 新しい開発ブランチは `main` から作成できます。
 4. Visual Studio を使用して、対応する `src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx` ファイルでプロジェクトソリューションを開くと、開発を開始できます。
 

@@ -6,7 +6,7 @@ order: 2
 
 # 发布渠道与应用更新
 
-胡桃延续版的正式安装包由 R2 分发，GitHub Releases 提供备用下载。
+胡桃延续版的正式安装包由 R2 分发，[GitHub Releases](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest) 提供备用下载。
 
 ## 安装产物
 
@@ -26,10 +26,11 @@ Windows 通过包身份、发布者、签名和版本判断是否可以升级。
 ## 源代码
 
 - [`publish.cake`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/publish.cake)
+- [Snap.Hutao.Extended.Deployment](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment)
 
 ## 原始设计及验证记录
 
-- [`appinstaller-release.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/appinstaller-release.md)
+- [`appinstaller-release.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/appinstaller-release.md)
 
 ## 另请参阅
 

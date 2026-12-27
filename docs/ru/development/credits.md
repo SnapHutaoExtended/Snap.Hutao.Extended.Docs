@@ -6,7 +6,7 @@ comment: false
 
 # Технологии и благодарности
 
-[SnapHutaoExtended](https://github.com/SnapHutaoExtended) независимо поддерживает Snap Hutao Unofficial Extended на основе [Snap Hutao Remastered](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered) и [Snap Hutao](https://github.com/DGP-Studio/Snap.Hutao). Клиент сохраняет оформление с Ху Тао, сведения об авторах исходных проектов и [лицензию MIT](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/LICENSE).
+[SnapHutaoExtended](https://github.com/SnapHutaoExtended) независимо поддерживает Snap Hutao Unofficial Extended на основе [Snap Hutao Remastered](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/4492c1e4ef71a4345fb964d612605af73c1f4c93) и [Snap Hutao](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/53921c860f4f8635935c36e4cd939feeb5d85c84). Клиент сохраняет оформление с Ху Тао, сведения об авторах исходных проектов и [лицензию MIT](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/LICENSE).
 
 ## ⚙️ Технологии
 

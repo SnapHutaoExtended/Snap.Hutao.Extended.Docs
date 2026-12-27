@@ -25,7 +25,7 @@ CachedImage 使用原始 URL 的 SHA-1 作為可寫快取索引鍵；安裝資�
 
 ## 原始設計及驗證記錄
 
-- [`image-loading.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/image-loading.md)
+- [`image-loading.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/image-loading.md)
 
 ## 另請參閱
 

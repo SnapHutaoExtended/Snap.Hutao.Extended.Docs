@@ -15,7 +15,7 @@ order: 7
 
 ## Исходный проект и записи проверки
 
-- [`unpackaged-startup.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/unpackaged-startup.md)
+- [`unpackaged-startup.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/unpackaged-startup.md)
 
 ## См. также
 

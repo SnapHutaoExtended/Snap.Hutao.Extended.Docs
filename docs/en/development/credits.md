@@ -6,7 +6,7 @@ comment: false
 
 # Technology and acknowledgments
 
-[SnapHutaoExtended](https://github.com/SnapHutaoExtended) independently maintains Snap Hutao Unofficial Extended, based on [Snap Hutao Remastered](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered) and [Snap Hutao](https://github.com/DGP-Studio/Snap.Hutao). The client retains the Hu Tao theme, upstream contributor credits and the [MIT license](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/LICENSE).
+[SnapHutaoExtended](https://github.com/SnapHutaoExtended) independently maintains Snap Hutao Unofficial Extended, based on [Snap Hutao Remastered](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/4492c1e4ef71a4345fb964d612605af73c1f4c93) and [Snap Hutao](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/53921c860f4f8635935c36e4cd939feeb5d85c84). The client retains the Hu Tao theme, upstream contributor credits and the [MIT license](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/LICENSE).
 
 ## ⚙️ Tech stack
 

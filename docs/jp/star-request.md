@@ -1,9 +1,5 @@
-**もし、Snap Hutao が良いプロジェクトである、またはあなたにとって役立つと思われる場合は、以下の方法で私たちをサポートできます。**
+Snap Hutao Extended がお役に立ちましたら、利用しているプロジェクトに GitHub でスターを付けて応援できます。
 
-- GitHub 上のプロジェクトにスターを付ける ⭐
-  - [Snap.Hutao](https://github.com/DGP-Studio/Snap.Hutao) ![hutao.stars](https://img.shields.io/github/stars/DGP-Studio/Snap.Hutao?style=plastic&color=red)
-  - [Snap.Hutao.Docs](https://github.com/DGP-Studio/Snap.Hutao.Docs) ![hutao.docs.stars](https://img.shields.io/github/stars/DGP-Studio/Snap.Hutao.Docs?style=plastic&color=red)
-- より多くの場所で私たちの宣伝にご協力ください。
+[クライアント](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [インストーラー](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment) · [パスポートとクラウドサービス](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Server) · [公開 API](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.API) · [ドキュメント](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs)
 
-![commit_activity](https://img.shields.io/github/commit-activity/y/DGP-Studio/Snap.Hutao?style=for-the-badge)
-![hutao-last-commit](https://img.shields.io/github/last-commit/DGP-Studio/Snap.Hutao?label=Hutao%20Last%20Commit&style=for-the-badge)
+[ソースコードとリポジトリ](/jp/development/repositories) · [貢献ガイド](/jp/development/contribute)

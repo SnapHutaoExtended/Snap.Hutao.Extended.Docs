@@ -46,7 +46,7 @@ dotnet publish $project -c Debug -p:Platform=x64 -r win-x64 -p:PublishAot=true -
 
 ## Исходный проект и записи проверки
 
-- [`aot-readiness.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/aot-readiness.md)
+- [`aot-readiness.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/aot-readiness.md)
 
 ## См. также
 

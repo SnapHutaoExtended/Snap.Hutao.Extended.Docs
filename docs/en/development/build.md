@@ -41,4 +41,4 @@ A trusted mirror on the same machine or LAN can serve verified packages, metadat
 
 Serve public assets directly for `GET` and `HEAD` requests without redirects. Release builds omit the mirror feature and continue to use R2 and GitHub.
 
-[Client source](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Technology and acknowledgments](/en/development/credits) · [Installation and updates](/en/quick-start)
+[Source repositories](/en/development/repositories) · [Installer](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment) · [Technology and acknowledgments](/en/development/credits) · [Installation and updates](/en/quick-start)

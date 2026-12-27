@@ -1,10 +1,16 @@
 # Snap.Hutao.Extended.Docs
 
-The [documentation site](https://docs.hutao.dakang233.com/) covers Snap Hutao Unofficial Extended (HutaoUE), shown as Snap Hutao Extended in English and 胡桃延续版 in Simplified Chinese. It builds on [Snap Hutao Remastered Docs](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs). The upstream terms and privacy notices are preserved with attribution. The client uses language-neutral links for [terms](https://docs.hutao.dakang233.com/statements/tos.html), [privacy](https://docs.hutao.dakang233.com/statements/privacy-notice.html) and [feedback](https://docs.hutao.dakang233.com/statements/bug-report.html).
+This is the public source for the [Snap Hutao Extended documentation](https://docs.hutao.dakang233.com/en/). The project’s full name is Snap Hutao Unofficial Extended (HutaoUE), or 胡桃非官方延续版 in Chinese.
+
+[Source repositories](https://docs.hutao.dakang233.com/en/development/repositories) · [中文源码索引](https://docs.hutao.dakang233.com/zh/development/repositories) · [Windows client](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Report a documentation issue](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/issues) · [Published site files](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Pages)
+
+Edit the relevant Markdown in `docs/<locale>/` and open a pull request against `main` here. Shared navigation and components live in `docs/.vitepress/`. The client opens the language-neutral [terms](https://docs.hutao.dakang233.com/statements/tos.html), [privacy notice](https://docs.hutao.dakang233.com/statements/privacy-notice.html) and [feedback guide](https://docs.hutao.dakang233.com/statements/bug-report.html).
+
+The site builds on [Snap Hutao Remastered Docs](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/tree/df20605668a2c3f9e89074eba45ef3bff2029775). Upstream terms, privacy notices and attribution are preserved. See the [license](LICENSE).
 
 ## Windows downloads
 
-The download page reads the installation feed from R2. The [GitHub Releases link](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest) also works while the feed is unavailable. When publishing a mirrored build, update the release tag, signed installer filename and SHA-256 in `docs/.vitepress/theme/components/DownloadPage.vue` after comparing the two published files. The direct mirror button appears only for the matching file. Run `corepack pnpm lint` and `corepack pnpm docs:build` before publishing the output to the Pages repository.
+The download page reads the [installation feed](https://static-hutao.dakang233.com/patch/installer.json) from R2. The [GitHub Releases link](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest) also works while the feed is unavailable. When publishing a mirrored build, update the release tag, signed installer filename and SHA-256 in `docs/.vitepress/theme/components/DownloadPage.vue` after comparing the two published files. The direct mirror button appears only for the matching file.
 
 ## Release notes
 
@@ -12,51 +18,27 @@ Use the 2.0.2 entry in each language's update log as the style reference. Begin 
 
 Keep `statements/latest.md` and the newest entry in `statements/update-log.md` in sync across all six languages. Only the newest version has the latest badge. Keep existing heading IDs when reformatting the history. The GitHub announcement uses the same change list, followed by installation and signature details.
 
-## How to Run Locally
+## Preview and build
 
-### Initial Setup
+The commands below were tested with Node.js 22.16 and the pnpm version pinned in [package.json](package.json). Use Corepack or install that version of pnpm directly.
 
-Before you begin, ensure you have the following installed:
+```sh
+git clone https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs.git
+cd Snap.Hutao.Extended.Docs
+corepack pnpm install --frozen-lockfile
+corepack pnpm docs:dev
+```
 
-*   **Node.js**: [Download the latest LTS version](https://nodejs.org/en/download/)
-*   **Git**: [Download Git](https://git-scm.com/downloads/) or use a client like [GitHub Desktop](https://desktop.github.com/).
+Open the address printed by VitePress. After editing, stop the preview and check the production build.
 
-Once the prerequisites are met, follow these steps:
-
-1.  **Clone the Repository:**
-    Open your terminal or command prompt and run the following command to clone this project to your local machine:
-    ```bash
-    git clone https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs.git
-    ```
-    You can also click the "Code" button on the GitHub page and select any option you prefer to clone the repository.
-
-2.  **Navigate to the Project Directory:**
-    ```bash
-    cd Snap.Hutao.Extended.Docs
-    ```
-
-3.  **Install Dependencies:**
-    We use `pnpm` for package management. Run the following command to install all necessary dependencies:
-    ```bash
-    pnpm install
-    ```
-If you are using Visual Studio, you can do all these steps by click the "Code" button on the GitHub page and select "Open with Visual Studio". After opening the project, you can do any bash commands in the integrated terminal.
-
-### Running the Local Server
-
-After the setup is complete, you can start the local development server:
-
-1.  **Start the Server:**
-    In the project's root directory, run:
-    ```bash
-    pnpm run docs:dev
-    ```
-2.  **View the Documentation:**
-    The server will start, and you can access the local documentation by opening your browser and navigating to `http://localhost:5173/`. The site will automatically update as you make changes to the source files.
+```sh
+corepack pnpm lint
+corepack pnpm docs:build
+```
 
 ## Publishing
 
-Run `pnpm run docs:build`. Publish only the generated `docs/dist/` tree including `CNAME` and `.nojekyll` to the root of the `main` branch of [the public Pages repository](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Pages). The build emits language-neutral HTML entry points for desktop links. The download widget reads the [installer manifest](https://static-hutao.dakang233.com/patch/installer.json) directly from R2. The private source tree and its Git history stay outside the Pages repository.
+Publish only the generated `docs/dist/` tree, including `CNAME` and `.nojekyll`, to the root of the [Pages repository’s main branch](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Pages/tree/main). Keep source edits and their history here. The [build workflow](.github/workflows/deploy-docs.yml) produces a downloadable artifact. Publishing that build to Pages is a separate step.
 
 ## Localization and catalog generation
 

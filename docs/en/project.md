@@ -16,7 +16,7 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!
 
 ## Genshin Impact Desktop Issues Solved by Snap Hutao Extended
 
-|           Feature            | Mobile                                | Desktop                             | Snap Hutao Remastered Solution                                                              |
+|           Feature            | Mobile                                | Desktop                             | Snap Hutao Extended solution                                                              |
 | :--------------------------: | ------------------------------------- | ----------------------------------- | ------------------------------------------------------------------------------------------ |
 |    **Unlock Frame Rate**     | iOS/iPadOS officially supports 120FPS | Limited to 60FPS                    | [Advanced Launcher - Injection Module](features/game-launcher.md#game-frame-rate-settings) |
 |   **Game Account Switch**    | Logged-in accounts are saved          | Accounts are not saved after logout | [Advanced Launcher - Account Switching](features/game-launcher.md#account-saving)          |
@@ -31,9 +31,9 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!
 
 ## Project Resources
 
-- [GitHub Repository](https://github.com/DGP-Studio/Snap.Hutao)
-- [Crowdin Localization](https://translate.snaphutaorp.org/)
-- [Snap Hutao Remastered User Community](community.md)
+- [Source repositories](/en/development/repositories)
+- [Help translate](/en/i18n)
+- [Contribution guide](/en/development/contribute)
 
 ## Full Feature List
 
@@ -66,7 +66,7 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!
 - [Spiral Abyss/Imaginarium Theater](features/hutao-API.md)
   - Details of each phase's monsters and Abyssal Moon Blessing
   - Sync detailed battle data of the current Spiral Abyss
-  - Snap Hutao Remastered Abyss Database
+  - Snap Hutao Extended Abyss Database
     - Character Usage Rate
     - Character Appearance Rate
     - Team Appearance Statistics
@@ -78,6 +78,6 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!
   - [Character Data](features/character-wiki.md)
   - [Weapon Data](features/weapon-wiki.md)
   - [Monster Data](features/monster-wiki.md)
-- [Snap Hutao Remastered Account System](features/hutao-settings.md#snap-hutao-account)
+- [Snap Hutao Extended Passport](features/hutao-passport.md)
   - Wish data backup
   - Wish statistics prediction

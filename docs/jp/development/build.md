@@ -41,4 +41,4 @@ python scripts/Export-ExtendedIcons.py
 
 公開リソースへの `GET` と `HEAD` にリダイレクトせず応答するようにします。Release 版にはミラー機能が含まれず、引き続き R2 と GitHub を使用します。
 
-[クライアントのソースコード](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [技術スタックと謝辞](/jp/development/credits) · [インストールと更新](/jp/quick-start)
+[ソースコードとリポジトリ](/jp/development/repositories) · [インストーラー](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment) · [技術スタックと謝辞](/jp/development/credits) · [インストールと更新](/jp/quick-start)

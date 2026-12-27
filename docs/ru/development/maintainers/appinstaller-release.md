@@ -6,7 +6,7 @@ order: 2
 
 # Каналы выпуска и обновление приложения
 
-Стабильные пакеты Snap Hutao Extended размещаются в R2. Резервные ссылки доступны на GitHub Releases.
+Стабильные пакеты Snap Hutao Extended размещаются в R2. Резервные ссылки доступны на [GitHub Releases](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest).
 
 ## Артефакты установки
 
@@ -26,10 +26,11 @@ order: 2
 ## Исходный код
 
 - [`publish.cake`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/publish.cake)
+- [Snap.Hutao.Extended.Deployment](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment)
 
 ## Исходный проект и записи проверки
 
-- [`appinstaller-release.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/appinstaller-release.md)
+- [`appinstaller-release.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/appinstaller-release.md)
 
 ## См. также
 

@@ -15,7 +15,7 @@ XAML 根类型与代码基类统一为 Window。`IXamlWindowHasInitSize` 提供�
 
 ## 原始设计及验证记录
 
-- [`window-hosting.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/window-hosting.md)
+- [`window-hosting.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/window-hosting.md)
 
 ## 另请参阅
 

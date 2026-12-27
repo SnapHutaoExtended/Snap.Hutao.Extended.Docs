@@ -22,4 +22,6 @@ description: Snap Hutao Extended · 報告する前に
 
 スクリーンショットやログではメールアドレス、UID、端末 ID、Windows ユーザー名、位置情報を隠してください。ログは個人情報を除いた関連部分のみを添付してください。パスワード、認証コード、Cookie、トークン、データベース、バックアップはアップロードしないでください。
 
+その他のコンポーネントについては「[ソースコードとリポジトリ](/jp/development/repositories)」から対象プロジェクトを選び、Issues タブを開いてください。
+
 [課題を作成](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues/new) · [クイックスタート](/jp/quick-start)

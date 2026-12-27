@@ -3,8 +3,7 @@ headerDepth: 2
 icon: iconfont icon-tool
 category: [FAQ]
 order: 4
-description: GitHubのIssueページでは、ユーザーから報告された問題を特定するために様々なラベルを使用しています。これらのラベルで問題の状態を確認できます。
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/advanced/known-issue.html&has_description=False
+description: "Snap Hutao Extended の既知の問題を検索し、各コンポーネントの対応状況を確認できます。"
 ---
 
 ::: important
@@ -13,11 +12,10 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/advanced
 
 # 既知の問題
 
-[GitHub Issue ページ](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue)で、すべてのIssueを確認できます。
+[クライアントの Issue 一覧](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues?q=is%3Aissue)でエラーコードやメッセージを検索してください。クローズ済みの報告に回避策が記載されていることもあります。
 
-| カテゴリー                                                                                                                                          | 特徴                  |
-| --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------- |
-| [未解決のバグに関するすべてのIssue](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue%20state%3Aopen%20type%3ABug)                       | `Bug` ラベル付き      |
-| [未解決の機能提案に関するすべてのIssue](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue%20state%3Aopen%20type%3AFeature)               | `Feature` ラベル付き  |
-| [修正済みまたは実装済みの機能](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue%20label%3A%E5%B7%B2%E5%AE%8C%E6%88%90%20)               | `已完成` ラベル付き   |
-| [次のバージョンで修正される予定の問題](https://github.com/DGP-Studio/Snap.Hutao/issues?q=is%3Aissue%20label%3A%E7%AD%89%E5%BE%85%E5%8F%91%E5%B8%83) | `等待发布` ラベル付き |
+[対応中](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues?q=is%3Aissue%20is%3Aopen) · [クローズ済み](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues?q=is%3Aissue%20is%3Aclosed) · [問題の報告方法](/jp/statements/bug-report)
+
+## コンポーネント別の Issue
+
+[インストーラー](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment/issues) · [パスポートとクラウドサービス](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Server/issues) · [公開 API](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.API/issues) · [ドキュメント](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/issues)

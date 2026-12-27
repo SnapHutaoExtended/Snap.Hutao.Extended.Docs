@@ -6,12 +6,12 @@ icon: iconfont icon-git
 dir:
   text: Разработка с открытым исходным кодом
   order: 3
-description: На этой странице представлен каталог общедоступных документов, связанных с разработкой проекта Snap Hutao.
+description: "Руководства для разработчиков и исходный код Snap Hutao Extended."
 ---
 
 # Разработка с открытым исходным кодом
 
-[Исходный код клиента](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Сборка и проверка клиента](/ru/development/build) · [Технологии и благодарности](/ru/development/credits)
+[Репозитории исходного кода](/ru/development/repositories) · [Сборка и проверка клиента](/ru/development/build) · [Технологии и благодарности](/ru/development/credits)
 
 <Catalog />
 

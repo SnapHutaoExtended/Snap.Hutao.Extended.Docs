@@ -127,7 +127,7 @@ export const catalogTrees = {
           }
         },
         "platform": {
-          "title": "胡桃开放平台",
+          "title": "胡桃延续版的服务与接口",
           "path": "zh/development/platform"
         },
         "PluginSDK2-API": {
@@ -169,6 +169,10 @@ export const catalogTrees = {
         "PluginSDK2-Xaml": {
           "title": "开发 XAML 页面",
           "path": "zh/development/PluginSDK2-Xaml"
+        },
+        "repositories": {
+          "title": "源码与仓库",
+          "path": "zh/development/repositories"
         },
         "symposium1": {
           "title": "第一期开发组座谈会",
@@ -457,7 +461,7 @@ export const catalogTrees = {
           }
         },
         "platform": {
-          "title": "Snap Hutao Remastered Open Platform",
+          "title": "Snap Hutao Extended services and APIs",
           "path": "en/development/platform"
         },
         "PluginSDK2-API": {
@@ -499,6 +503,10 @@ export const catalogTrees = {
         "PluginSDK2-Xaml": {
           "title": "Develop XAML pages",
           "path": "en/development/PluginSDK2-Xaml"
+        },
+        "repositories": {
+          "title": "Source repositories",
+          "path": "en/development/repositories"
         },
         "symposium1": {
           "title": "First Developer Symposium",
@@ -795,7 +803,7 @@ export const catalogTrees = {
           }
         },
         "platform": {
-          "title": "Открытая платформа Snap Hutao",
+          "title": "Сервисы и API Snap Hutao Extended",
           "path": "ru/development/platform"
         },
         "PluginSDK2-API": {
@@ -837,6 +845,10 @@ export const catalogTrees = {
         "PluginSDK2-Xaml": {
           "title": "Разработка страниц XAML",
           "path": "ru/development/PluginSDK2-Xaml"
+        },
+        "repositories": {
+          "title": "Репозитории исходного кода",
+          "path": "ru/development/repositories"
         },
         "symposium1": {
           "title": "第一期开发组座谈会",
@@ -1133,7 +1145,7 @@ export const catalogTrees = {
           }
         },
         "platform": {
-          "title": "Platform Terbuka Snap Hutao",
+          "title": "Layanan dan API Snap Hutao Extended",
           "path": "id/development/platform"
         },
         "PluginSDK2-API": {
@@ -1175,6 +1187,10 @@ export const catalogTrees = {
         "PluginSDK2-Xaml": {
           "title": "Mengembangkan halaman XAML",
           "path": "id/development/PluginSDK2-Xaml"
+        },
+        "repositories": {
+          "title": "Repositori kode sumber",
+          "path": "id/development/repositories"
         },
         "symposium1": {
           "title": "Simposium Grup Pengembang Periode Pertama",
@@ -1471,7 +1487,7 @@ export const catalogTrees = {
           }
         },
         "platform": {
-          "title": "Snap Hutao オープン プラットフォーム",
+          "title": "Snap Hutao Extended のサービスと API",
           "path": "jp/development/platform"
         },
         "PluginSDK2-API": {
@@ -1513,6 +1529,10 @@ export const catalogTrees = {
         "PluginSDK2-Xaml": {
           "title": "XAML ページを開発する",
           "path": "jp/development/PluginSDK2-Xaml"
+        },
+        "repositories": {
+          "title": "ソースコードとリポジトリ",
+          "path": "jp/development/repositories"
         },
         "symposium1": {
           "title": "第一回開発チーム座談会",
@@ -1805,7 +1825,7 @@ export const catalogTrees = {
           }
         },
         "platform": {
-          "title": "胡桃開放平臺",
+          "title": "胡桃延續版的服務與介面",
           "path": "tw/development/platform"
         },
         "PluginSDK2-API": {
@@ -1847,6 +1867,10 @@ export const catalogTrees = {
         "PluginSDK2-Xaml": {
           "title": "開發 XAML 頁面",
           "path": "tw/development/PluginSDK2-Xaml"
+        },
+        "repositories": {
+          "title": "原始碼與儲存庫",
+          "path": "tw/development/repositories"
         },
         "symposium1": {
           "title": "第一期開發組座談會",

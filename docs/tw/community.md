@@ -4,13 +4,15 @@ category: 公告
 comment: false
 icon: iconfont icon-community
 order: 8
-description: 在這裡你可以加入 Snap Hutao 的相關社區，與其它玩家交流方方面面的話題。
+description: "胡桃延續版的問題回報管道與上游社群。"
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!1797064093.png
 ---
 
 # 加入用戶社區
 
-作為開源軟件，社區動力是胡桃工具箱生態的重要組成部分，你可以在通過下面的方式加入到胡桃的用戶社區中。
+以下社群由原版或重製版團隊及社群成員經營。胡桃延續版的問題請依照[問題回報說明](/tw/statements/bug-report)提交。
+
+[原始碼與儲存庫](/tw/development/repositories) · [貢獻指南](/tw/development/contribute)
 
 <div class="vp-card-container">
   <VPCard

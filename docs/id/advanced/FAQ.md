@@ -57,4 +57,4 @@ Metode di atas mungkin gagal tergantung konfigurasi sistem. Snap Hutao tidak sec
 
 # Ikon area notifikasi tidak dapat dibuat
 
-Jangan menjalankan skrip instalasi PowerShell Snap Hutao lama dari internet. Periksa pengaturan area notifikasi Windows, coba buka ulang aplikasi atau Explorer, lalu laporkan ke [GitHub Issues](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/issues) jika masih terjadi.
+Jangan menjalankan skrip instalasi PowerShell Snap Hutao lama dari internet. Periksa pengaturan area notifikasi Windows, coba buka ulang aplikasi atau Explorer, lalu laporkan ke [GitHub Issues](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues) jika masih terjadi.

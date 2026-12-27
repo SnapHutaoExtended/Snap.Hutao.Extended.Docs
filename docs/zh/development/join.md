@@ -8,83 +8,15 @@ tag:
   - 社区
 icon: iconfont icon-group
 order: 1
-description: 如果你有本页所述技术之一且有兴趣加入 Snap Hutao 开发团队以完善项目，并接触到更多的原神开源项目，欢迎加入我们！
+description: "参与胡桃延续版的开发、翻译和文档维护。"
 ---
 
 # 加入我们
 
-如果你掌握本页所述技术之一，并对加入 Snap Hutao 开发团队以完善项目和接触更多原神开源项目感兴趣，我们热忱欢迎你的加入！
+欢迎改进胡桃延续版。你可以先从复现一个问题、修正一段翻译或补充一份操作说明开始。
 
-**我们对能力没有设定明确的门槛。探索新领域的精神、对技术的热爱，以及负责任的态度，才是开源社区最需要的品质。**
+[源码与仓库](/zh/development/repositories) · [贡献指南](/zh/development/contribute) · [反馈说明](/zh/statements/bug-report) · [参与翻译](/zh/i18n)
 
-> 如果时间有限，或者只是想解决某个具体问题，可以直接阅读[开发手册](contribute.md)并发起 Pull Request，我们会认真对待每一个建设性的代码提交。
+更新文档时，请修改[Snap.Hutao.Extended.Docs](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs)中的 Markdown 文件。[Snap.Hutao.Extended.Pages](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Pages) 仅存放构建产物。
 
-## <HopeIcon icon="iconfont icon-creative" size="2rem" color="rgb(252, 163, 38)" /> 软件开发
-
-**Millennium-Science-Technology-R-D-Inst 成员福利：**
-
-- [x] 为 Snap Hutao 和关联项目设计并实现功能
-- [x] 与其他知名原神社区项目的开发者建立联系
-- [x] 获取免费的 GitHub Copilot Pro 订阅
-- [x] 获取免费的 1Password Team 账号
-
-[GitHub Millennium-Science-Technology-R-D-Inst People](https://github.com/orgs/Millennium-Science-Technology-R-D-Inst/people)
-
-**DGP-Studio 成员福利：**
-
-- [x] 为 Snap Hutao 和关联项目设计并实现功能
-- [x] 与其他知名原神社区项目的开发者建立联系
-- [x] 获取免费的 GitHub Copilot Pro 订阅
-- [x] 获取免费的 1Password Team 账号
-
-你可以在 [GitHub DGP-Studio People](https://github.com/orgs/DGP-Studio/people) 页面查看当前公开的组织成员列表。
-
----
-
-<VPBanner
-title="C# .NET 开发"
-content="<b>负责内容：</b><br>Snap Hutao 客户端和服务端开发"
-logo="/images/202312/C_sharp.svg"
-:actions='[
-{
-text: "加入 MSTRDI 开发者交流群",
-link:"https://qm.qq.com/q/ffc6Wx7VgA",
-},
-{
-text: "加入 RP 开发者交流群",
-link:"https://qm.qq.com/q/37YVJHDCQg",
-},
-{
-text: "Snap Hutao 2026 开发规划",
-link: "",
-type: "default",
-},
-]'
-/>
-
-你可以从 Snap Hutao 2026 开发规划中选择感兴趣的项目并负责实现。可以在相关议题下发表回复，或者通过开发者交流群寻求协作解决开发中遇到的问题。
-
----
-
-如果你有独特的创意并能开发出原型产品，我们同样欢迎基于非 C# .NET 技术的开发。可以通过开发者交流群与我们联系。例如，当前 Snap Hutao 的[通用后端服务](https://github.com/DGP-Studio/Generic-API) 是基于 Python FastAPI 开发的。
-
----
-
-## <HopeIcon icon="iconfont icon-community" size="2rem" color="rgb(66, 148, 255)" /> 社区维护
-
-<VPBanner
-title="文档维护"
-content="<b>负责内容：</b><br>定期检查并更新过时的文档"
-logo="/images/202312/documents.svg"
-:actions='[
-{
-text: "加入 MSTRDI 开发者交流群",
-link:"https://qm.qq.com/q/ffc6Wx7VgA",
-},
-{
-text: "Snap Hutao 文档",
-link: "https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered.Docs",
-type: "default",
-},
-]'
-/>
+[上游原文](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/blob/df20605668a2c3f9e89074eba45ef3bff2029775/docs/zh/development/join.md)

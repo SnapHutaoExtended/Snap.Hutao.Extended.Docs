@@ -41,4 +41,4 @@ python scripts/Export-ExtendedIcons.py
 
 镜像应直接响应公开资源的 `GET` 和 `HEAD` 请求，不要重定向。Release 构建不包含镜像功能，继续从 R2 和 GitHub 获取资源。
 
-[客户端源码](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [技术栈与特别感谢](/zh/development/credits) · [安装与更新](/zh/quick-start)
+[源码与仓库](/zh/development/repositories) · [安装器](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment) · [技术栈与特别感谢](/zh/development/credits) · [安装与更新](/zh/quick-start)

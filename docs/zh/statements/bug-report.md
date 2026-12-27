@@ -22,4 +22,6 @@ description: 胡桃延续版 · 提交问题前
 
 请在截图和日志中遮住邮箱、UID、设备标识、本机用户名和位置信息。只附上与问题相关、已脱敏的日志片段。请勿上传密码、验证码、Cookie、令牌、数据库或备份。
 
+其他组件请在[源码与仓库](/zh/development/repositories)中选择对应仓库，再打开该仓库的 Issues。
+
 [新建问题](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues/new) · [快速开始](/zh/quick-start)

@@ -15,7 +15,7 @@ order: 7
 
 ## 元の設計と検証記録
 
-- [`unpackaged-startup.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/unpackaged-startup.md)
+- [`unpackaged-startup.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/unpackaged-startup.md)
 
 ## 関連項目
 

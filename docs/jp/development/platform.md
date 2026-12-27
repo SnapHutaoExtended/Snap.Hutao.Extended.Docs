@@ -4,27 +4,20 @@ tag:
   [オープンソース, 胡桃データベース, 深淵データベース, Enka, UIGF, データ公開]
 icon: iconfont icon-vscode
 order: 2
-description: Snap Hutaoにはコミュニティからのアイデアが組み込まれており、そのお返しとして、いくつかのサービスをコミュニティに公開しています。もしこれらのサービスがあなたの開発に役立つようでしたら、ご自由にお使いください。私たちはこれらの派生プロジェクトをできる限りメンテナンスしていきます。
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/development/platform.html
+description: "Snap Hutao Extended のサービスと API"
 ---
 
 ::: important
 この翻訳はGoogle Geminiモデルによって作成されたものであり、PRによる修正を歓迎します。
 :::
 
-# Snap Hutao オープン プラットフォーム
+# Snap Hutao Extended のサービスと API
 
-2022年4月18日にGitHubで設立されて以来、Snap Hutaoプロジェクトはオープンソースコミュニティとユーザーから幅広い支持を受けています。プロジェクトの発展に伴い、私たちはSnap Hutaoの中間コンポーネントとして、一連のサポートサービスを構築してきました。
+[公開 API](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.API) では、パッチ情報の提供、リソースのリダイレクト、Enka プロキシを扱います。[パスポートとクラウドサービス](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Server)ではアカウント、クラウドバックアップ、統計を管理します。
 
-現在、開発チームはこれらの実用的なサービスの一部をオープンインターフェース形式でオープンソースコミュニティに公開し、志を同じくする開発者が利用できるようにしています。これらのインターフェースについては詳細な使用ドキュメントを作成し、メンテナンスサポートを提供し、よくある質問に回答しています。あなたが経験豊富な開発者であろうと初心者であろうと、これらのインターフェースがあなたのアプリケーション開発に役立つことを願っています。
+ローカルでのセットアップは「[デプロイ例](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment/blob/main/deploy/README.md)」をご覧ください。サービスごとに設定を分け、認証情報は Git にコミットしないでください。
 
-## Snap Hutao API & Snap Hutao Cloud 開発者ライセンス
-
-Snap Hutao APIは、Snap Hutao深淵データベースを公開するインターフェースサービスであり、オープンソースソフトウェア開発者にデータアクセスサポートを提供することを目的としています。
-
-Snap Hutao APIの開発者として申請することで、データベースへのアクセス権限に加えて、Snap Hutaoツールボックス内のSnap Hutao Cloud機能の完全な権限が特典として付与されます。
-
-開発者は、[Snap Hutao APIオープン プラットフォーム](https://homa.snapgenshin.com/)から申請を提出し、開発者ライセンスを取得することができます。
+[ソースコードとリポジトリ](/jp/development/repositories) · [上流プロジェクトのプラットフォーム解説](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/blob/df20605668a2c3f9e89074eba45ef3bff2029775/docs/jp/development/platform.md)
 
 ## UIGF 交換可能データ記録
 

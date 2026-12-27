@@ -25,7 +25,7 @@ CachedImage 使用原始 URL 的 SHA-1 作为可写缓存键；安装资源快�
 
 ## 原始设计及验证记录
 
-- [`image-loading.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/image-loading.md)
+- [`image-loading.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/image-loading.md)
 
 ## 另请参阅
 

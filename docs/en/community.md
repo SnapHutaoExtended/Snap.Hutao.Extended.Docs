@@ -4,13 +4,15 @@ category: Announcement
 comment: false
 icon: iconfont icon-community
 order: 8
-description: Here you can join the Snap Hutao Remastered community and interact with other players on various topics.
+description: "Feedback for Snap Hutao Extended and links to upstream communities."
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01mpzxPR1g6e22IjFMh_!!1797064093.png
 ---
 
 # Join the User Community
 
-As an open-source software, community engagement is a vital part of the Snap Hutao Remastered ecosystem. You can join the Snap Hutao Remastered user community through the following ways.
+The groups below belong to the original and Remastered communities. For Snap Hutao Extended, see [Reporting a problem](/en/statements/bug-report).
+
+[Source repositories](/en/development/repositories) · [Contribution guide](/en/development/contribute)
 
 <div class="vp-card-container">
   <VPCard

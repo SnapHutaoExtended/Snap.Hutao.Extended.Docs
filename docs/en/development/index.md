@@ -10,7 +10,7 @@ dir:
 
 # Open Source Development
 
-[Client source](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Build and verify the client](/en/development/build) · [Technology and acknowledgments](/en/development/credits)
+[Source repositories](/en/development/repositories) · [Build and verify the client](/en/development/build) · [Technology and acknowledgments](/en/development/credits)
 
 <Catalog />
 

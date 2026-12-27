@@ -6,16 +6,16 @@ icon: iconfont icon-git
 dir:
   text: 开源开发
   order: 3
-description: 本页包含与 Snap Hutao 项目开发相关的公开文档目录。
+description: "胡桃延续版开发文档与源码入口。"
 ---
 
 # 开源开发
 
-[客户端源码](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [构建与验证客户端](/zh/development/build) · [技术栈与特别感谢](/zh/development/credits)
+[源码与仓库](/zh/development/repositories) · [构建与验证客户端](/zh/development/build) · [技术栈与特别感谢](/zh/development/credits)
 
 - [贡献指南](contribute)
 - [加入我们](join)
-- [平台要求](platform)
+- [胡桃延续版的服务与接口](platform)
 
 ## 插件开发（SDK 2.0）
 

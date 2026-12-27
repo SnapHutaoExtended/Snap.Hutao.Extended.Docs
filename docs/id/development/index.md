@@ -10,7 +10,7 @@ dir:
 
 # Pengembangan Open Source
 
-[Kode sumber klien](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Membangun dan memverifikasi klien](/id/development/build) · [Teknologi dan ucapan terima kasih](/id/development/credits)
+[Repositori kode sumber](/id/development/repositories) · [Membangun dan memverifikasi klien](/id/development/build) · [Teknologi dan ucapan terima kasih](/id/development/credits)
 
 <Catalog />
 

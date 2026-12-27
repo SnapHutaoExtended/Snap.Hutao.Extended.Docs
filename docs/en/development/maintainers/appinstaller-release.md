@@ -6,7 +6,7 @@ order: 2
 
 # Release channels and application updates
 
-Snap Hutao Extended distributes stable packages through R2, with backup downloads on GitHub Releases.
+Snap Hutao Extended distributes stable packages through R2, with backup downloads on [GitHub Releases](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest).
 
 ## Installation artifacts
 
@@ -26,10 +26,11 @@ Publish and verify the signed, versioned files and their dependencies before upd
 ## Source
 
 - [`publish.cake`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/publish.cake)
+- [Snap.Hutao.Extended.Deployment](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment)
 
 ## Original design and validation records
 
-- [`appinstaller-release.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/appinstaller-release.md)
+- [`appinstaller-release.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/appinstaller-release.md)
 
 ## See also
 

@@ -31,9 +31,9 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 
 ## Ресурсы проекта
 
-- [Репозиторий кода на GitHub](https://github.com/DGP-Studio/Snap.Hutao)
-- [Локализация и перевод Crowdin](https://translate.snaphutaorp.org/)
-- [Сообщество пользователей Snap Hutao](community.md)
+- [Репозитории исходного кода](/ru/development/repositories)
+- [Помочь с переводом](/ru/i18n)
+- [Руководство для участников](/ru/development/contribute)
 
 ## Полный обзор функций
 

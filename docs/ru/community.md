@@ -4,13 +4,15 @@ category: Объявление
 comment: false
 icon: iconfont icon-community
 order: 8
-description: Здесь вы можете присоединиться к сообществу Snap Hutao и общаться с другими игроками на самые разные темы.
+description: "Обратная связь по Snap Hutao Extended и сообщества исходных проектов."
 banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!1797064093.png
 ---
 
 # Присоединяйтесь к сообществу пользователей
 
-Как программное обеспечение с открытым исходным кодом, сообщество является важной частью экосистемы Snap Hutao, и вы можете присоединиться к сообществу пользователей Snap Hutao следующими способами.
+Группы ниже относятся к сообществам оригинальной версии и Remastered. По вопросам Snap Hutao Extended см. раздел «[Как сообщить о проблеме](/ru/statements/bug-report)».
+
+[Репозитории исходного кода](/ru/development/repositories) · [Руководство для участников](/ru/development/contribute)
 
 <div class="vp-card-container">
   <VPCard
@@ -33,13 +35,6 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
     logo="/images/202312/tencent.svg"
     link="https://qun.qq.com/universal-share/share?ac=1&authKey=cMD5dtedhqAh1zwnqYK39BY68wgKDFGGy9NMzP0p%2Fhr7CTiQMrMjGXz3MtqHeC4D&busi_data=eyJncm91cENvZGUiOiI4MDE4ODAyOTAiLCJ0b2tlbiI6IkhMN1haYnA0cjB3V3pUdGI2enpjSXAvdG4zL1pPSXZkWHYzUzdTMDByQ0tUQ3BXMkRBZklxTzZKOW5SckFSYjYiLCJ1aW4iOiI1NjI5NjEwNDgifQ%3D%3D&data=KI14eq9rziPTNyXn3cUiVL6N1BPLB_tHzF-QLBqUMWgk0rIE89ahlllfyPEkdEJ5D0zSLwuyd3DDto14JGvq3g&svctype=4&tempid=h5_group_info"
     background="rgba(245, 158, 0, 0.15)"
-  />
-  <VPCard
-    title="Обсуждения на GitHub"
-    desc="Раздел обсуждений репозитория Snap Hutao всегда открыт"
-    logo="/images/202312/github-mark.svg"
-    link="https://github.com/DGP-Studio/Snap.Hutao/discussions"
-    background="rgba(155, 233, 168, 0.15)"
   />
 </div>
 

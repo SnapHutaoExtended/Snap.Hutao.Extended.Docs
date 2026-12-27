@@ -102,50 +102,35 @@ export default defineConfig({
                 },
             })
 
-            // 添加 GitHub issue 链接转换插件
-            // 将 #xxx 格式的文本转换为 GitHub issue 链接
-            // 使用更简单的方法：在文本渲染前替换
-            const defaultRender = md.renderer.rules.text || function(tokens, idx, options, env, self) {
-                return self.renderToken(tokens, idx, options)
-            }
-            
-            md.renderer.rules.text = function(tokens, idx, options, env, self) {
-                const token = tokens[idx]
-                const content = token.content
-                
-                // 使用正则表达式匹配 # 后跟数字的模式
-                // 避免匹配已经是链接的部分
-                const regex = /(?<![a-zA-Z0-9/])#(\d+)(?![a-zA-Z0-9])/g
-                
-                let lastIndex = 0
-                let match
-                let result = ''
-                
-                while ((match = regex.exec(content)) !== null) {
-                    // 添加匹配前的文本
-                    if (match.index > lastIndex) {
-                        result += content.substring(lastIndex, match.index)
-                    }
-                    
-                    // 添加链接
-                    const issueNumber = match[1]
-                    result += `<a href="https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/issues/${issueNumber}" target="_blank" rel="noopener noreferrer">#${issueNumber}</a>`
-                    
-                    lastIndex = regex.lastIndex
+            // Older release notes refer to upstream trackers. Preserve those numbers as plain text.
+            md.core.ruler.after('inline', 'hutao-issue-links', ({ tokens, env, Token }) => {
+                const path = env.relativePath || ''
+                if (path.includes('/statements/update-log-pre-')) return
+                for (const [i, token] of tokens.entries()) {
+                    if (token.type !== 'inline') continue
+                    if (path.endsWith('/statements/update-log.md') && tokens[i - 1]?.tag === 'h2' &&
+                        /^2\.0\.2 Release\b/.test(token.content)) break
+
+                    let inLink = false
+                    token.children = token.children.flatMap(child => {
+                        if (child.type === 'link_open') inLink = true
+                        if (child.type === 'link_close') inLink = false
+                        if (inLink || child.type !== 'text' || !child.content.includes('#')) return child
+                        const parts = []
+                        let offset = 0
+                        for (const match of child.content.matchAll(/(?<![a-zA-Z0-9/])#(\d+)(?![a-zA-Z0-9])/g)) {
+                            if (offset < match.index) parts.push({ ...child, content: child.content.slice(offset, match.index) })
+                            const link = new Token('link_open', 'a', 1)
+                            link.attrSet('href', `https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues/${match[1]}`)
+                            parts.push(link, { ...child, content: match[0] }, new Token('link_close', 'a', -1))
+                            offset = match.index + match[0].length
+                        }
+                        if (!offset) return child
+                        if (offset < child.content.length) parts.push({ ...child, content: child.content.slice(offset) })
+                        return parts
+                    })
                 }
-                
-                // 添加剩余的文本
-                if (lastIndex < content.length) {
-                    result += content.substring(lastIndex)
-                }
-                
-                // 如果没有匹配，使用默认渲染
-                if (result === '') {
-                    return defaultRender(tokens, idx, options, env, self)
-                }
-                
-                return result
-            }
+            })
         },
         html: true,
         container: {
@@ -181,14 +166,19 @@ export default defineConfig({
             lang: 'en-US',
             link: '/en/',
             themeConfig: {
+                editLink: {
+                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/blob/main/docs/:path',
+                    text: 'View this page on GitHub',
+                },
                 footer: {
-                    message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · SnapHutaoExtended',
+                    message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · <a href="https://github.com/SnapHutaoExtended">SnapHutaoExtended</a>',
                     copyright: upstreamCopyright,
                 },
                 nav: [
                     { text: 'Home', link: '/en/' },
                     { text: 'Document', link: '/en/menu' },
                     { text: 'Download', link: '/en/download' },
+                    { text: 'Source', link: '/en/development/repositories' },
                     {
                         text: 'Help & Support',
                         items: [
@@ -218,14 +208,19 @@ export default defineConfig({
             lang: 'zh-CN',
             link: '/zh/',
             themeConfig: {
+                editLink: {
+                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/blob/main/docs/:path',
+                    text: '在 GitHub 上查看本页源码',
+                },
                 footer: {
-                    message: '<a href="https://hutao.dakang233.com/">胡桃延续版</a> · SnapHutaoExtended',
+                    message: '<a href="https://hutao.dakang233.com/">胡桃延续版</a> · <a href="https://github.com/SnapHutaoExtended">SnapHutaoExtended</a>',
                     copyright: upstreamCopyright,
                 },
                 nav: [
                     { text: '首页', link: '/zh/' },
                     { text: '文档', link: '/zh/menu' },
                     { text: '下载', link: '/zh/download' },
+                    { text: '源码', link: '/zh/development/repositories' },
                     {
                         text: '帮助与支持',
                         items: [
@@ -255,14 +250,19 @@ export default defineConfig({
             lang: 'ru-RU',
             link: '/ru/',
             themeConfig: {
+                editLink: {
+                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/blob/main/docs/:path',
+                    text: 'Посмотреть исходный текст страницы на GitHub',
+                },
                 footer: {
-                    message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · SnapHutaoExtended',
+                    message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · <a href="https://github.com/SnapHutaoExtended">SnapHutaoExtended</a>',
                     copyright: upstreamCopyright,
                 },
                 nav: [
                     { text: 'Главная', link: '/ru/' },
                     { text: 'Документация', link: '/ru/menu' },
                     { text: 'Скачать', link: '/ru/download' },
+                    { text: 'Исходный код', link: '/ru/development/repositories' },
                     {
                         text: 'Помощь и поддержка',
                         items: [
@@ -292,14 +292,19 @@ export default defineConfig({
             lang: 'id-ID',
             link: '/id/',
             themeConfig: {
+                editLink: {
+                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/blob/main/docs/:path',
+                    text: 'Lihat sumber halaman ini di GitHub',
+                },
                 footer: {
-                    message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · SnapHutaoExtended',
+                    message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · <a href="https://github.com/SnapHutaoExtended">SnapHutaoExtended</a>',
                     copyright: upstreamCopyright,
                 },
                 nav: [
                     { text: 'Beranda', link: '/id/' },
                     { text: 'Dokumentasi', link: '/id/menu' },
                     { text: 'Unduh', link: '/id/download' },
+                    { text: 'Kode sumber', link: '/id/development/repositories' },
                     {
                         text: 'Bantuan dan Dukungan',
                         items: [
@@ -329,14 +334,19 @@ export default defineConfig({
             lang: 'ja-JP',
             link: '/jp/',
             themeConfig: {
+                editLink: {
+                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/blob/main/docs/:path',
+                    text: 'GitHub でこのページのソースを見る',
+                },
                 footer: {
-                    message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · SnapHutaoExtended',
+                    message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · <a href="https://github.com/SnapHutaoExtended">SnapHutaoExtended</a>',
                     copyright: upstreamCopyright,
                 },
                 nav: [
                     { text: 'ホーム', link: '/jp/' },
                     { text: 'ドキュメント', link: '/jp/menu' },
                     { text: 'ダウンロード', link: '/jp/download' },
+                    { text: 'ソースコード', link: '/jp/development/repositories' },
                     {
                         text: 'ヘルプとサポート',
                         items: [
@@ -366,14 +376,19 @@ export default defineConfig({
             lang: 'zh-TW',
             link: '/tw/',
             themeConfig: {
+                editLink: {
+                    pattern: 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/blob/main/docs/:path',
+                    text: '在 GitHub 上檢視本頁原始碼',
+                },
                 footer: {
-                    message: '<a href="https://hutao.dakang233.com/">胡桃延續版</a> · SnapHutaoExtended',
+                    message: '<a href="https://hutao.dakang233.com/">胡桃延續版</a> · <a href="https://github.com/SnapHutaoExtended">SnapHutaoExtended</a>',
                     copyright: upstreamCopyright,
                 },
                 nav: [
                     { text: '首頁', link: '/tw/' },
                     { text: '文檔', link: '/tw/menu' },
                     { text: '下載', link: '/tw/download' },
+                    { text: '原始碼', link: '/tw/development/repositories' },
                     {
                         text: '幫助與支援',
                         items: [
@@ -530,7 +545,7 @@ export default defineConfig({
             { icon: 'github', link: 'https://github.com/SnapHutaoExtended' },
         ],
         footer: {
-            message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · SnapHutaoExtended',
+            message: '<a href="https://hutao.dakang233.com/">Snap Hutao Extended</a> · <a href="https://github.com/SnapHutaoExtended">SnapHutaoExtended</a>',
             copyright: upstreamCopyright,
         },
     },

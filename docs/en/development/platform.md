@@ -3,23 +3,16 @@ category: [Open Source, Development]
 tag: [Open Source, Hutao Database, Spiral Abyss Database, Enka, UIGF, Open Data]
 icon: iconfont icon-vscode
 order: 2
-description: Snap Hutao Remastered incorporates ideas from the community, and as our way of giving back, we also make certain services available to the community. If they are helpful to your development, feel free to use them, and we will do our best to maintain these forked projects.
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/development/platform.html
+description: "Snap Hutao Extended services and APIs"
 ---
 
-# Snap Hutao Remastered Open Platform
+# Snap Hutao Extended services and APIs
 
-Since its establishment on GitHub on April 18, 2022, the Snap Hutao Remastered project has received extensive support from the open-source community and users. As the project has developed, we have built a series of supporting services as middleware for Snap Hutao Remastered.
+The [Public API](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.API) provides patch information, resource redirects and an Enka proxy. The [Passport and cloud services](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Server) handle accounts, cloud backups and statistics.
 
-Currently, the development team is making some of these practical services available to the open-source community in the form of open interfaces, for use by developers who share our vision. We have written detailed usage documentation for these interfaces, provide maintenance support, and answer frequently asked questions. Whether you are an experienced developer or a beginner, we hope that these interfaces can assist you in your application development.
+For local setup, see the [deployment examples](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment/blob/main/deploy/README.md). Configure each service separately and keep credentials out of Git.
 
-## Snap Hutao Remastered API & Snap Hutao Remastered Cloud Developer License
-
-The Snap Hutao Remastered API is an interface service that exposes the Snap Hutao Remastered Spiral Abyss Database, designed to provide data access support for open-source software developers.
-
-By applying for the Snap Hutao Remastered API Developer License, developers will not only gain access to the database but also receive full access to the Snap Hutao Remastered Cloud features within Snap Hutao Remastered as a bonus.
-
-Developers can submit applications through the [Snap Hutao Remastered API Open Platform](https://homa.snapgenshin.com/) to obtain a developer license.
+[Source repositories](/en/development/repositories) · [Upstream platform guide](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/blob/df20605668a2c3f9e89074eba45ef3bff2029775/docs/en/development/platform.md)
 
 ## UIGF Interchangeable Data Record
 

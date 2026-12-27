@@ -3,8 +3,7 @@ category: [open source, разработка]
 tag: ["разработка", "GitHub"]
 icon: iconfont icon-code
 order: 3
-description: Snap Hutao использует C# и .NET Framework для разработки настольного клиента и сервера. Мы приветствуем отзывы от сообщества открытого исходного кода. Если вы хотите внести свой вклад в код, пожалуйста, прочтите это руководство.
-banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/development/contribute.html
+description: "Как предлагать изменения кода и документации Snap Hutao Extended."
 ---
 
 ::: important
@@ -13,11 +12,9 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/developm
 
 # Внесение своего вклада в код
 
-Snap Hutao использует `C#` и `.NET Framework` для разработки настольного клиента и сервера. Мы приветствуем отзывы от сообщества открытого исходного кода. Если вы заинтересованы в том, чтобы внести свой вклад в код, пожалуйста, прочтите это руководство.
+Выберите проект в разделе «[Репозитории исходного кода](/ru/development/repositories)» и просмотрите его задачи. Создайте ветку от `main`, проверьте изменения и отправьте запрос на слияние в тот же репозиторий.
 
 [Исходный код клиента](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Сборка и проверка клиента](/ru/development/build) · [Технологии и благодарности](/ru/development/credits)
-
-Вы можете просмотреть все текущие [нерешенные проблемы](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues) на GitHub.
 
 ## <HopeIcon icon="iconfont icon-visual-studio" size="1.5rem" color="rgb(193,142,241)" /> Настройка проекта Snap.Hutao
 Для получения более подробной информации о внесении вклада, пожалуйста, обратитесь к [CONTRIBUTING.md](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/CONTRIBUTING.md) на GitHub.
@@ -27,7 +24,7 @@ Snap Hutao использует `C#` и `.NET Framework` для разработ
      - `.NET desktop development` (Разработка классических приложений .NET)
      - `Desktop development with C++` (Разработка классических приложений на C++)
      - `Windows application development` (Разработка приложений Windows)
-2. Используйте Git для клонирования репозитория проекта: `git clone git@github.com:SnapHutaoExtended/Snap.Hutao.Extended.git`.
+2. Используйте Git для клонирования репозитория проекта: `git clone https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.git`.
 3. Новую ветку для разработки можно создать от `main`.
 4. Откройте решение проекта (Solution) в Visual Studio, используя соответствующий файл `src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx`, и можно начинать разработку.
 

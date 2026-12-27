@@ -3,16 +3,14 @@ category: [开源, 开发]
 tag: ["开发", "GitHub"]
 icon: iconfont icon-code
 order: 3
-description: 胡桃工具箱使用 C# 和 .NET 框架开发桌面客户端和服务端。我们广泛地接受来自开源社区的反馈，如果你愿意贡献你的代码，请阅读本页的指导文档。
+description: "为胡桃延续版提交代码和文档修改。"
 ---
 
 # 贡献你的代码
 
-胡桃工具箱使用 `C#` 和 `.NET 框架` 开发桌面客户端和服务端。我们广泛接受来自开源社区的反馈。如果你有兴趣贡献代码，请阅读本页的指导文档。
+在[源码与仓库](/zh/development/repositories)找到要修改的项目。请先查看该仓库已有的议题，再从 `main` 创建分支，完成修改和验证后向同一仓库提交拉取请求。
 
 [客户端源码](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [构建与验证客户端](/zh/development/build) · [技术栈与特别感谢](/zh/development/credits)
-
-你可以在 GitHub 上查看所有当前[未解决的问题](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues)。
 
 ## <HopeIcon icon="iconfont icon-visual-studio" size="1.5rem" color="rgb(193,142,241)" /> 设置 Snap.Hutao.Extended 项目
 更多贡献详情可参考 github 上的 [CONTRIBUTING.md](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/CONTRIBUTING.md)
@@ -22,7 +20,7 @@ description: 胡桃工具箱使用 C# 和 .NET 框架开发桌面客户端和服
      - `.NET desktop development`（.NET 桌面开发）
      - `Desktop development with C++`（使用 C++ 的桌面开发）
      - `Windows application development`（Windows 应用程序开发）
-2. 使用 Git 克隆项目仓库：`git clone git@github.com:SnapHutaoExtended/Snap.Hutao.Extended.git`。
+2. 使用 Git 克隆项目仓库：`git clone https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.git`。
 3. 新开发分支可以从 `main` 创建。
 4. 使用 Visual Studio 打开项目解决方案（Solution）对应的 `src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx` 文件，即可开始开发。
 

@@ -6,7 +6,7 @@ order: 2
 
 # Kanal rilis dan pembaruan aplikasi
 
-Paket stabil Snap Hutao Extended tersedia melalui R2 dengan unduhan cadangan di GitHub Releases.
+Paket stabil Snap Hutao Extended tersedia melalui R2 dengan unduhan cadangan di [GitHub Releases](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest).
 
 ## Artefak instalasi
 
@@ -26,10 +26,11 @@ Terbitkan dan verifikasi berkas bertanda tangan dengan nomor versi beserta depen
 ## Kode sumber
 
 - [`publish.cake`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/publish.cake)
+- [Snap.Hutao.Extended.Deployment](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment)
 
 ## Desain awal dan catatan validasi
 
-- [`appinstaller-release.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/appinstaller-release.md)
+- [`appinstaller-release.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/appinstaller-release.md)
 
 ## Lihat juga
 

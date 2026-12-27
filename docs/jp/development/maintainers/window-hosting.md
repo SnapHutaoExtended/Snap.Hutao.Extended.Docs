@@ -15,7 +15,7 @@ XAML ルートとコードの基底型を Window に統一します。IXamlWindo
 
 ## 元の設計と検証記録
 
-- [`window-hosting.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/window-hosting.md)
+- [`window-hosting.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/window-hosting.md)
 
 ## 関連項目
 

@@ -46,7 +46,7 @@ Peluncuran unpackaged dapat menggunakan `SNAP_HUTAO_PROFILE_ROOT` absolut untuk 
 
 ## Desain awal dan catatan validasi
 
-- [`aot-readiness.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/aot-readiness.md)
+- [`aot-readiness.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/aot-readiness.md)
 
 ## Lihat juga
 

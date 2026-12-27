@@ -1,8 +1,5 @@
-**If you believe Snap Hutao Remastered is a good project and helps you, you can support us by the following ways**
+If Snap Hutao Extended helps you, you can star the projects you use on GitHub.
 
-- Star our project on GitHub ⭐
-  - [Snap.Hutao](https://github.com/DGP-Studio/Snap.Hutao) ![hutao.stars](https://img.shields.io/github/stars/DGP-Studio/Snap.Hutao?style=plastic&color=red)
-  - [Snap.Hutao.Docs](https://github.com/DGP-Studio/Snap.Hutao.Docs) ![hutao.docs.stars](https://img.shields.io/github/stars/DGP-Studio/Snap.Hutao.Docs?style=plastic&color=red)
-- Promote our project in your network
+[Client](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Installer](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment) · [Passport and cloud services](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Server) · [Public API](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.API) · [Documentation](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs)
 
-![commit_activity](https://img.shields.io/github/commit-activity/y/DGP-Studio/Snap.Hutao?style=for-the-badge) ![hutao-last-commit](https://img.shields.io/github/last-commit/DGP-Studio/Snap.Hutao?label=Hutao%20Last%20Commit&style=for-the-badge)
+[Source repositories](/en/development/repositories) · [Contribution guide](/en/development/contribute)

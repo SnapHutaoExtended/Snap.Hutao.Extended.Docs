@@ -25,7 +25,7 @@ CachedImageResource はファイル、更新時刻、長さを記録します。
 
 ## 元の設計と検証記録
 
-- [`image-loading.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/image-loading.md)
+- [`image-loading.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/image-loading.md)
 
 ## 関連項目
 

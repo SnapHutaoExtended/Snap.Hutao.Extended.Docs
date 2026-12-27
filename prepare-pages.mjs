@@ -18,7 +18,7 @@ for (const lang of Object.keys(locales)) {
     pages.get(path).push(lang)
   }
 }
-for (const name of ['download', 'statements/tos', 'statements/privacy-notice', 'statements/bug-report', 'statements/latest']) {
+for (const name of ['download', 'development/repositories', 'statements/tos', 'statements/privacy-notice', 'statements/bug-report', 'statements/latest']) {
   if (pages.get(name + '.html')?.length !== Object.keys(locales).length) {
     throw new Error('A required localized page is missing at ' + name)
   }
@@ -47,6 +47,21 @@ for (const path of ['_header', 'ads.txt', 'fix-icon.ps1', 'upload-abyss-data.js'
   const out = join(dist, path)
   if (existsSync(out)) unlinkSync(out)
 }
+// The generated index is also the landing page for readers browsing the Pages repository.
+const site = 'https://docs.hutao.dakang233.com'
+const sources = 'https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs'
+writeFileSync(join(dist, 'README.md'), [
+  '# 胡桃延续版 · Snap Hutao Extended',
+  '',
+  `这里发布[胡桃非官方延续版文档](${site}/zh/)的构建产物。请在[文档源码仓库](${sources})提交修改或[反馈文档问题](${sources}/issues)。`,
+  '',
+  `This repository hosts the [published documentation](${site}/en/). Send changes and corrections to the [documentation source repository](${sources}).`,
+  '',
+  '## 源码与仓库 · Source repositories',
+  '',
+  Object.entries(locales).map(([lang, label]) => `[${label}](${site}/${lang}/development/repositories)`).join(' · '),
+  '',
+].join('\n'))
 writeFileSync(join(dist, 'CNAME'), 'docs.hutao.dakang233.com\n')
 writeFileSync(join(dist, '.nojekyll'), '')
 console.log('Generated ' + pages.size + ' language-neutral GitHub Pages entry points.')

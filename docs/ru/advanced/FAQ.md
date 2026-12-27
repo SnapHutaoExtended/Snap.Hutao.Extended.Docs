@@ -64,4 +64,4 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/advanced
 
 # Не удаётся создать значок в области уведомлений
 
-Не запускайте устаревший скрипт установки Snap Hutao из интернета через PowerShell. Проверьте настройки области уведомлений Windows и перезапустите приложение или Проводник. Если проблема остаётся, сообщите о ней в [GitHub Issues](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/issues).
+Не запускайте устаревший скрипт установки Snap Hutao из интернета через PowerShell. Проверьте настройки области уведомлений Windows и перезапустите приложение или Проводник. Если проблема остаётся, сообщите о ней в [GitHub Issues](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues).

@@ -6,7 +6,7 @@ order: 2
 
 # リリース チャネルとアプリ更新
 
-Snap Hutao Extended の正式版は R2 で配布しています。GitHub Releases からもダウンロードできます。
+Snap Hutao Extended の正式版は R2 で配布しています。[GitHub Releases](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest) からもダウンロードできます。
 
 ## インストール成果物
 
@@ -26,10 +26,11 @@ Windows は更新時にパッケージ ID、発行元、署名、バージョン
 ## ソース コード
 
 - [`publish.cake`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/publish.cake)
+- [Snap.Hutao.Extended.Deployment](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Deployment)
 
 ## 元の設計と検証記録
 
-- [`appinstaller-release.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/appinstaller-release.md)
+- [`appinstaller-release.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/appinstaller-release.md)
 
 ## 関連項目
 

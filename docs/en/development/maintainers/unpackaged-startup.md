@@ -15,7 +15,7 @@ The task name is `\Hutao\Autorun for <username>`. Bind trigger and principal to 
 
 ## Original design and validation records
 
-- [`unpackaged-startup.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/unpackaged-startup.md)
+- [`unpackaged-startup.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/62fd33d7128a591ffdc45f403b630a6badc4184d/docs/unpackaged-startup.md)
 
 ## See also
 
