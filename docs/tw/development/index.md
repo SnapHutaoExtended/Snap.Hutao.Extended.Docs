@@ -11,7 +11,7 @@ description: 本頁包含與 Snap Hutao 項目開發相關的公開文檔目錄�
 
 # 開源開發
 
-胡桃延續版的原始碼存放在私人儲存庫。檢視原始碼、複製儲存庫或提交變更需要相應的 GitHub 存取權限。
+[用戶端原始碼](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [建置與驗證用戶端](/tw/development/build) · [技術棧與特別感謝](/tw/development/credits)
 
 - [貢獻指南](contribute)
 - [加入我們](join)

@@ -11,7 +11,7 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/developm
 
 Snap Hutao dikembangkan menggunakan `C#` dan `.NET Framework` untuk klien desktop dan server. Kami sangat menghargai masukan dari komunitas open-source. Jika Anda ingin berkontribusi dengan kode, silakan baca panduan berikut.
 
-Repositori kode sumber Snap Hutao Extended bersifat privat. Anda memerlukan akses GitHub untuk membuka tautan kode sumber, mengkloning repositori, atau mengirim perubahan.
+[Kode sumber klien](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Membangun dan memverifikasi klien](/id/development/build) · [Teknologi dan ucapan terima kasih](/id/development/credits)
 
 Anda bisa menemukan semua [isu yang belum terselesaikan](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues) di GitHub.
 
@@ -41,4 +41,4 @@ Panduan ini tidak wajib; Anda dapat menyesuaikannya sesuai kebiasaan pribadi unt
 
 ## <HopeIcon icon="iconfont icon-build-package" size="1.5rem" color="rgb(254,189,105)" /> Menguji Paket Biner
 
-Periksa cabang dan commit yang digunakan untuk setiap build di [alur kerja Alpha](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/actions/workflows/alpha.yml). Build uji dan paket stabil mengikuti proses rilis yang berbeda. Untuk versi stabil, verifikasi penerbit dan sertifikat sesuai [panduan instalasi](../quick-start.md).
+[Membangun dan memverifikasi klien](/id/development/build) · [Instalasi dan pembaruan](/id/quick-start)

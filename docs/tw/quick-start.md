@@ -53,12 +53,22 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 ::: warning Dakang233 Root CA
 安裝程式會要求管理員權限。請僅在信任 Dakang233 Root CA 時確認。此根憑證會加入本機受信任的根憑證授權單位，影響這部電腦的所有使用者。程式碼簽署發行者為 SnapHutaoExtended。
 
+安裝程式 `Snap.Hutao.Extended.Deployment` 會將根憑證和中繼憑證安裝到本機憑證存放區。請核對下方根憑證的 SHA-256 指紋與簽章鏈。
+
+`SnapHutaoExtended` → `Dakang233 Code Signing Issuing CA 01` → `Dakang233 Root CA`
+
 SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
 ## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> 更新胡桃延續版
 
 在應用程式中檢查更新，或重新執行最新版安裝程式。
+
+延續版有獨立的 [App Installer 資訊清單](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller)。Windows 啟動別名為 `snap-hutao-extended.exe`，自訂通訊協定為 `snap-hutao-extended://`。
+
+解除安裝前請先[確認資料庫與備份位置](/tw/advanced/msix-migration)。在 Windows 設定的「已安裝的應用程式」中選擇「胡桃延續版」或「Snap Hutao Extended」。
+
+[建置與驗證用戶端](/tw/development/build) · [技術棧與特別感謝](/tw/development/credits)
 
 相容的資料庫直接使用。只有舊結構需要升級時，才先驗證副本，再使用交易升級。帳號、遊戲帳號、便箋、祈願紀錄和設定都會保留。服務仍可能要求重新驗證身分。
 

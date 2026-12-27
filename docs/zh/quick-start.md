@@ -53,12 +53,22 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 ::: warning Dakang233 Root CA
 安装器会请求管理员权限。只有在你信任 Dakang233 Root CA 时才确认。该根证书会加入本机受信任的根证书颁发机构，影响这台电脑上的所有用户。代码签名发布者为 SnapHutaoExtended。
 
+安装器 `Snap.Hutao.Extended.Deployment` 会将根证书和中间证书安装到本机证书存储。请核对下方根证书的 SHA-256 指纹和签名链。
+
+`SnapHutaoExtended` → `Dakang233 Code Signing Issuing CA 01` → `Dakang233 Root CA`
+
 SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
 ## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> 更新胡桃延续版
 
 在应用内检查更新，或重新运行最新版安装器。
+
+延续版有独立的 [App Installer 清单](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller)。Windows 启动别名为 `snap-hutao-extended.exe`，自定义协议为 `snap-hutao-extended://`。
+
+卸载前请先[确认数据库和备份的位置](/zh/advanced/msix-migration)。在 Windows 设置的“已安装的应用”中选择“胡桃延续版”或“Snap Hutao Extended”。
+
+[构建与验证客户端](/zh/development/build) · [技术栈与特别感谢](/zh/development/credits)
 
 兼容的库直接使用。只有旧结构需要升级时，才先验证副本，再通过事务升级。账号、游戏账号、便笺、祈愿记录和设置都会保留。服务端仍可能要求重新验证身份。
 

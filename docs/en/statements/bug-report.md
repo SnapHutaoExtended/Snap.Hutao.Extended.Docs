@@ -10,12 +10,12 @@ description: Snap Hutao Extended · Before you submit
 # Submitting a Bug Report
 
 ::: info Snap Hutao Extended
-Include your Snap Hutao Extended version, steps to reproduce, and Windows version. Users with repository access can file a report in the [Extended issue tracker](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues).
+File a report in the [client issue tracker](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues). Include your Snap Hutao Extended version, steps to reproduce and Windows version.
 :::
 
 ## Before you submit
 
-Search existing issues for the error message. The repository is private. A 404 may mean your GitHub account lacks access.
+Search existing issues for the error message before opening a new report.
 
 1. List the pages, buttons and options you used in order. Explain what you expected and what happened instead.
 2. For a crash, include the error code, time of the crash and a short excerpt from the relevant log.

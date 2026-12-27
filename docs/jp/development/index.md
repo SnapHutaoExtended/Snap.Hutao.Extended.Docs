@@ -11,7 +11,7 @@ description: このページには、Snap Hutaoプロジェクトの開発に関
 
 # オープンソース開発
 
-Snap Hutao Extended のソースコードは非公開です。ソースへのリンクを開く場合や、リポジトリのクローン、変更の提出には GitHub のアクセス権が必要です。
+[クライアントのソースコード](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [クライアントのビルドと検証](/jp/development/build) · [技術スタックと謝辞](/jp/development/credits)
 
 ::: important
 この翻訳は Google Gemini モデルによって作成されたものであり、PRによる修正を歓迎します。

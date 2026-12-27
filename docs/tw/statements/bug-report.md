@@ -10,12 +10,12 @@ description: 胡桃延續版 · 提交問題前
 # 提交 BUG 報告
 
 ::: info 胡桃延續版
-請附上 胡桃延續版 版本、重現步驟及系統版本。有儲存庫權限的使用者可在 [Extended 問題追蹤器](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues) 提交。
+在[用戶端問題追蹤器](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues)提交報告，請附上胡桃延續版版本、重現步驟與 Windows 版本。
 :::
 
 ## 提交問題前
 
-先搜尋既有問題中的錯誤訊息。儲存庫為私人，若出現 404，可能是目前的 GitHub 帳號沒有權限。
+先在既有問題中搜尋錯誤訊息，確認是否已有相同報告。
 
 1. 依序列出操作的頁面、按鈕與選項，分別說明預期結果和實際結果。
 2. 若應用程式當機，請附上錯誤碼、發生時間及相關記錄片段。

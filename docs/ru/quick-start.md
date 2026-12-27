@@ -57,12 +57,22 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 ::: warning Dakang233 Root CA
 Установщик запросит права администратора. Подтверждайте установку только при доверии к Dakang233 Root CA. Корневой сертификат будет добавлен для всех пользователей компьютера. Издатель подписи — SnapHutaoExtended.
 
+Установщик `Snap.Hutao.Extended.Deployment` добавляет корневой и промежуточный сертификаты в хранилища локального компьютера. Проверьте цепочку сертификатов и сравните отпечаток SHA-256 корневого сертификата со значением ниже.
+
+`SnapHutaoExtended` → `Dakang233 Code Signing Issuing CA 01` → `Dakang233 Root CA`
+
 SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
 ## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Обновление Snap Hutao Extended
 
 Проверьте обновления в приложении или запустите последнюю версию установщика.
+
+У Extended отдельный [манифест App Installer](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller). В Windows можно использовать псевдоним запуска `snap-hutao-extended.exe` и схему URI `snap-hutao-extended://`.
+
+Перед удалением [проверьте расположение базы данных и резервных копий](/ru/advanced/msix-migration). В параметрах Windows выберите «Snap Hutao Extended» или «胡桃延续版» в списке установленных приложений.
+
+[Сборка и проверка клиента](/ru/development/build) · [Технологии и благодарности](/ru/development/credits)
 
 Совместимые базы открываются напрямую. Если нужно обновить структуру, приложение сначала проверит обновление на копии, а затем выполнит его в транзакции. Учётные записи, игровые аккаунты, заметки, история молитв и настройки сохранятся. Сервис может запросить повторную проверку личности.
 

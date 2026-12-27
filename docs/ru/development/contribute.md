@@ -15,7 +15,7 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/developm
 
 Snap Hutao использует `C#` и `.NET Framework` для разработки настольного клиента и сервера. Мы приветствуем отзывы от сообщества открытого исходного кода. Если вы заинтересованы в том, чтобы внести свой вклад в код, пожалуйста, прочтите это руководство.
 
-Репозитории исходного кода Snap Hutao Extended закрыты. Чтобы открыть ссылки на код, клонировать репозиторий или предложить изменения, нужен доступ на GitHub.
+[Исходный код клиента](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Сборка и проверка клиента](/ru/development/build) · [Технологии и благодарности](/ru/development/credits)
 
 Вы можете просмотреть все текущие [нерешенные проблемы](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues) на GitHub.
 
@@ -45,4 +45,4 @@ Snap Hutao использует `C#` и `.NET Framework` для разработ
 
 ## <HopeIcon icon="iconfont icon-build-package" size="1.5rem" color="rgb(254,189,105)" /> Тестирование сборки пакета
 
-Проверьте ветку и коммит сборки в [процессе Alpha](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/actions/workflows/alpha.yml). Тестовые сборки и стабильные пакеты выпускаются отдельно. Перед установкой стабильной версии сверьте издателя и сертификат с [руководством по установке](../quick-start.md).
+[Сборка и проверка клиента](/ru/development/build) · [Установка и обновление](/ru/quick-start)

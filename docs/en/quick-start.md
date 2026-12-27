@@ -53,12 +53,22 @@ Get the x64 installer from the [download page](/en/download). Snap Hutao Extende
 ::: warning Dakang233 Root CA
 The installer requests administrator access. Confirm only if you trust Dakang233 Root CA. Adding it to the local machine’s trusted root store affects all users of this computer. The code-signing publisher is SnapHutaoExtended.
 
+The `Snap.Hutao.Extended.Deployment` installer adds the root and intermediate certificates to the local machine certificate stores. Check the signing chain and compare the root certificate’s SHA-256 fingerprint with the value below.
+
+`SnapHutaoExtended` → `Dakang233 Code Signing Issuing CA 01` → `Dakang233 Root CA`
+
 SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
 ## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Update Snap Hutao Extended
 
 Check for updates in the app or run the latest installer again.
+
+Extended has its own [App Installer manifest](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller). The Windows execution alias is `snap-hutao-extended.exe` and the custom URI scheme is `snap-hutao-extended://`.
+
+Before uninstalling, [check where your database and backups are stored](/en/advanced/msix-migration). Select “Snap Hutao Extended” or “胡桃延续版” under Installed apps in Windows Settings.
+
+[Build and verify the client](/en/development/build) · [Technology and acknowledgments](/en/development/credits)
 
 Compatible databases open directly. Only older schemas that need upgrading go through a trial on a copy and a transactional upgrade. Accounts, game accounts, notes, wish records and settings stay intact. A service may still require you to verify your identity again.
 

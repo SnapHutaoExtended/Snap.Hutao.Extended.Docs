@@ -10,7 +10,7 @@ description: 胡桃工具箱使用 C# 和 .NET 框架开发桌面客户端和服
 
 胡桃工具箱使用 `C#` 和 `.NET 框架` 开发桌面客户端和服务端。我们广泛接受来自开源社区的反馈。如果你有兴趣贡献代码，请阅读本页的指导文档。
 
-胡桃延续版的源码仓库为私有仓库。查看源码、克隆仓库或提交改动需要相应的 GitHub 访问权限。
+[客户端源码](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [构建与验证客户端](/zh/development/build) · [技术栈与特别感谢](/zh/development/credits)
 
 你可以在 GitHub 上查看所有当前[未解决的问题](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues)。
 
@@ -40,4 +40,4 @@ description: 胡桃工具箱使用 C# 和 .NET 框架开发桌面客户端和服
 
 ## <HopeIcon icon="iconfont icon-build-package" size="1.5rem" color="rgb(254,189,105)" /> 测试打包程序
 
-在 [Alpha 工作流](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/actions/workflows/alpha.yml) 中核对构建使用的分支和提交。测试包与正式版使用不同的发布流程。正式版请按[安装指南](../quick-start.md)核对发布者和证书。
+[构建与验证客户端](/zh/development/build) · [安装与更新](/zh/quick-start)

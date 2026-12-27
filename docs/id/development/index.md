@@ -10,7 +10,7 @@ dir:
 
 # Pengembangan Open Source
 
-Repositori kode sumber Snap Hutao Extended bersifat privat. Anda memerlukan akses GitHub untuk membuka tautan kode sumber, mengkloning repositori, atau mengirim perubahan.
+[Kode sumber klien](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Membangun dan memverifikasi klien](/id/development/build) · [Teknologi dan ucapan terima kasih](/id/development/credits)
 
 <Catalog />
 

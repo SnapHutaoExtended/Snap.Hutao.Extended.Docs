@@ -64,9 +64,17 @@ export const catalogTrees = {
       "title": "开源开发",
       "path": "zh/development",
       "children": {
+        "build": {
+          "title": "构建与验证客户端",
+          "path": "zh/development/build"
+        },
         "contribute": {
           "title": "贡献你的代码",
           "path": "zh/development/contribute"
+        },
+        "credits": {
+          "title": "技术栈与特别感谢",
+          "path": "zh/development/credits"
         },
         "index": {
           "title": "开源开发",
@@ -386,9 +394,17 @@ export const catalogTrees = {
       "title": "Open Source Development",
       "path": "en/development",
       "children": {
+        "build": {
+          "title": "Build and verify the client",
+          "path": "en/development/build"
+        },
         "contribute": {
           "title": "Contribute Your Code",
           "path": "en/development/contribute"
+        },
+        "credits": {
+          "title": "Technology and acknowledgments",
+          "path": "en/development/credits"
         },
         "index": {
           "title": "Open Source Development",
@@ -716,9 +732,17 @@ export const catalogTrees = {
       "title": "Разработка с открытым исходным кодом",
       "path": "ru/development",
       "children": {
+        "build": {
+          "title": "Сборка и проверка клиента",
+          "path": "ru/development/build"
+        },
         "contribute": {
           "title": "Внесение своего вклада в код",
           "path": "ru/development/contribute"
+        },
+        "credits": {
+          "title": "Технологии и благодарности",
+          "path": "ru/development/credits"
         },
         "index": {
           "title": "Разработка с открытым исходным кодом",
@@ -1046,9 +1070,17 @@ export const catalogTrees = {
       "title": "Pengembangan Open Source",
       "path": "id/development",
       "children": {
+        "build": {
+          "title": "Membangun dan memverifikasi klien",
+          "path": "id/development/build"
+        },
         "contribute": {
           "title": "Berkontribusi dengan Kode",
           "path": "id/development/contribute"
+        },
+        "credits": {
+          "title": "Teknologi dan ucapan terima kasih",
+          "path": "id/development/credits"
         },
         "index": {
           "title": "Pengembangan Open Source",
@@ -1376,9 +1408,17 @@ export const catalogTrees = {
       "title": "オープンソース開発",
       "path": "jp/development",
       "children": {
+        "build": {
+          "title": "クライアントのビルドと検証",
+          "path": "jp/development/build"
+        },
         "contribute": {
           "title": "コードの貢献",
           "path": "jp/development/contribute"
+        },
+        "credits": {
+          "title": "技術スタックと謝辞",
+          "path": "jp/development/credits"
         },
         "index": {
           "title": "オープンソース開発",
@@ -1702,9 +1742,17 @@ export const catalogTrees = {
       "title": "開源開發",
       "path": "tw/development",
       "children": {
+        "build": {
+          "title": "建置與驗證用戶端",
+          "path": "tw/development/build"
+        },
         "contribute": {
           "title": "貢獻你的代碼",
           "path": "tw/development/contribute"
+        },
+        "credits": {
+          "title": "技術棧與特別感謝",
+          "path": "tw/development/credits"
         },
         "index": {
           "title": "開源開發",

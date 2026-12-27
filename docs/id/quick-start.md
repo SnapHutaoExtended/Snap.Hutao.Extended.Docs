@@ -53,12 +53,22 @@ Unduh penginstal x64 dari [halaman unduhan](/id/download). Snap Hutao Extended d
 ::: warning Dakang233 Root CA
 Penginstal meminta hak administrator. Konfirmasi hanya jika Anda memercayai Dakang233 Root CA. Sertifikat akar akan dipercaya untuk semua pengguna komputer ini. Penerbit penanda tangan kode adalah SnapHutaoExtended.
 
+Penginstal `Snap.Hutao.Extended.Deployment` menambahkan sertifikat akar dan perantara ke penyimpanan sertifikat komputer. Periksa rantai penandatanganan dan cocokkan sidik jari SHA-256 sertifikat akar dengan nilai berikut.
+
+`SnapHutaoExtended` → `Dakang233 Code Signing Issuing CA 01` → `Dakang233 Root CA`
+
 SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
 ## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Perbarui Snap Hutao Extended
 
 Periksa pembaruan di aplikasi atau jalankan penginstal terbaru.
+
+Extended memiliki [manifes App Installer](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller) tersendiri. Alias eksekusi Windows adalah `snap-hutao-extended.exe` dan skema URI khususnya `snap-hutao-extended://`.
+
+Sebelum menghapus aplikasi, [periksa lokasi basis data dan cadangan](/id/advanced/msix-migration). Pilih “Snap Hutao Extended” atau “胡桃延续版” di bagian Aplikasi terinstal pada Pengaturan Windows.
+
+[Membangun dan memverifikasi klien](/id/development/build) · [Teknologi dan ucapan terima kasih](/id/development/credits)
 
 Basis data yang kompatibel langsung dibuka. Jika struktur lama perlu diperbarui, aplikasi menguji salinan lebih dahulu lalu menjalankan pembaruan dalam satu transaksi. Akun, akun game, catatan, riwayat permohonan, dan pengaturan tetap tersimpan. Layanan mungkin meminta verifikasi ulang.
 

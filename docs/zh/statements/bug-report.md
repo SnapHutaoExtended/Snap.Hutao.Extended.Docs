@@ -10,12 +10,12 @@ description: 胡桃延续版 · 提交问题前
 # 提交 BUG 报告
 
 ::: info 胡桃延续版
-请在报告中注明 胡桃延续版 版本、复现步骤和系统版本。拥有仓库访问权限的用户可在 [Extended 问题跟踪器](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues) 提交。
+在[客户端问题跟踪器](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues)提交报告，请附上胡桃延续版版本号、复现步骤和 Windows 版本。
 :::
 
 ## 提交问题前
 
-先在已有问题中搜索错误提示。仓库为私有，访问时显示 404 可能表示当前 GitHub 账号没有权限。
+先搜索已有问题中的错误提示，确认是否已有相同报告。
 
 1. 按顺序列出点击的页面、按钮和所选选项，分别说明预期结果和实际结果。
 2. 如遇崩溃，请附上错误代码、发生时间和相关日志片段。

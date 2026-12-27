@@ -10,7 +10,7 @@ dir:
 
 # Open Source Development
 
-The Snap Hutao Extended source repositories are private. You need GitHub access to follow source links, clone a repository or submit changes.
+[Client source](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Build and verify the client](/en/development/build) · [Technology and acknowledgments](/en/development/credits)
 
 <Catalog />
 

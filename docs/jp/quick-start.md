@@ -57,12 +57,22 @@ banner: https://img.alicdn.com/imgextra/i1/1797064093/O1CN01FkOS5H1g6e1z8LCaD_!!
 ::: warning Dakang233 Root CA
 管理者権限が必要です。Dakang233 Root CA を信頼する場合のみ承認してください。ローカルコンピューターの信頼されたルート証明書ストアに追加され、すべてのユーザーに影響します。コード署名の発行元は SnapHutaoExtended です。
 
+インストーラー `Snap.Hutao.Extended.Deployment` はローカルコンピューターの証明書ストアにルート証明書と中間証明書を追加します。署名の証明書チェーンを確認し、ルート証明書の SHA-256 フィンガープリントを下記の値と照合してください。
+
+`SnapHutaoExtended` → `Dakang233 Code Signing Issuing CA 01` → `Dakang233 Root CA`
+
 SHA-256  `94135C0CF2716E9F7371C9CAFCF9DE242E1267B293E25F58AB6C28F8787A900D`
 :::
 
 ## <HopeIcon icon="iconfont icon-update" size="1.5rem" color="rgb(255, 185, 0)" /> Snap Hutao Extended のアップデート
 
 アプリ内で更新を確認するか、最新のインストーラーを実行してください。
+
+Extended には専用の [App Installer マニフェスト](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller)があります。Windows の実行エイリアスは `snap-hutao-extended.exe`、独自の URI スキームは `snap-hutao-extended://` です。
+
+アンインストールする前に[データベースとバックアップの保存先](/jp/advanced/msix-migration)を確認してください。Windows の設定で「インストールされているアプリ」を開き、「Snap Hutao Extended」または「胡桃延续版」を選択します。
+
+[クライアントのビルドと検証](/jp/development/build) · [技術スタックと謝辞](/jp/development/credits)
 
 互換性のあるデータベースは直接開きます。更新が必要な場合だけ、コピーで検証してからトランザクションで更新します。アカウント、ゲームアカウント、リアルタイムノート、祈願履歴、設定は保持されます。サービスによっては再認証が必要です。
 

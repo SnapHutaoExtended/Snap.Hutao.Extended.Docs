@@ -11,7 +11,7 @@ description: На этой странице представлен катало�
 
 # Разработка с открытым исходным кодом
 
-Репозитории исходного кода Snap Hutao Extended закрыты. Чтобы открыть ссылки на код, клонировать репозиторий или предложить изменения, нужен доступ на GitHub.
+[Исходный код клиента](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended) · [Сборка и проверка клиента](/ru/development/build) · [Технологии и благодарности](/ru/development/credits)
 
 <Catalog />
 
