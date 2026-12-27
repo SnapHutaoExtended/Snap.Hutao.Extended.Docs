@@ -11,7 +11,34 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Log Pembaruan
 
-## 2.1.9.0 Release <Badge text="Terbaru" type="tip" />
+## 2.1.10.0 Release <Badge text="Terbaru" type="tip" />
+
+Pembaruan ini memulihkan **Hutao Passport, statistik cloud dan latar daring** serta menambahkan statistik Stygian Onslaught. Injeksi game dinonaktifkan. Embedded Yae tetap dapat digunakan secara terpisah.
+
+### 🎉 Fitur Baru {#v2110-new}
+
+- **【🎉Baru】** Stygian Onslaught kini menampilkan statistik Hutao Cloud di samping peringkat resmi. Bandingkan penggunaan karakter, jumlah pemain yang berhasil di tiap tingkat kesulitan, serta waktu rata-rata dan tercepat pada periode ini dan sebelumnya dalam mode solo atau co-op. Pengiriman memerlukan konfirmasi. Tiap akun dihitung sekali per mode per periode.
+- **【🎉Baru】** Pilihan berbagi ringkasan crash di Pengaturan nonaktif secara bawaan. Jika diaktifkan, aplikasi mengirim versi aplikasi, versi utama Windows, dan kategori kesalahan ke Hutao Cloud saat dibuka kembali. Menonaktifkannya menghapus ringkasan yang menunggu untuk dikirim.
+
+### ✨ Peningkatan {#v2110-improvements}
+
+- **【✨Peningkatan】** Imaginarium Theater kini menampilkan jumlah sampel dan statistik karakter untuk dua periode. Statistik Permohonan global memberi tahu jika sampel kosong dan dapat dimuat ulang jika ada kesalahan.
+- **【✨Peningkatan】** Gambar peluncur resmi dan gambar harian Bing diambil langsung dari penyedia terlebih dahulu. Gambar harian Hutao dan API latar versi lama tetap tersedia.
+- **【✨Peningkatan】** Pengelola dapat mempratinjau, menerbitkan, mengedit dan menarik pengumuman untuk bahasa dan versi tertentu di dasbor Hutao Cloud.
+
+### 🔨 Perbaikan Masalah {#v2110-fixes}
+
+- **【🔨Perbaikan】** Memperbaiki kegagalan pengiriman email verifikasi saat mendaftar atau mengatur ulang kata sandi Hutao Passport. Aplikasi memberi tahu jika pengiriman gagal.
+- **【🔨Perbaikan】** Memperbaiki statistik Spiral Abyss yang hilang setelah pergantian periode, pengiriman ganda yang memengaruhi peringkat, serta banner dan sampel yang terlewat dalam statistik Permohonan global.
+- **【🔨Perbaikan】** Memperbaiki tautan panduan karakter. Jika tautan langsung tidak tersedia, aplikasi membuka pencarian karakter di komunitas resmi.
+
+### Catatan Penggunaan {#v2110-notes}
+
+Gunakan pemeriksaan pembaruan dari versi 2.1.9.0. Anda dapat mempertahankan instalasi dan `Userdata.db`. Versi 2.1.10.0 menonaktifkan injeksi game meski sebelumnya diaktifkan. Peluncuran biasa dan Embedded Yae tetap tersedia.
+
+[Catatan Perubahan Lengkap](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/tag/v2.1.10.0)
+
+## 2.1.9.0 Release
 
 Rilis ini menyeragamkan **nama proyek dan alat pengembangan plugin** serta memperbaiki kegagalan kompilasi pertama pada templat plugin C#.
 

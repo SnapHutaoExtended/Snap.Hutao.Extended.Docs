@@ -1,5 +1,5 @@
 ---
-description: "This release standardizes project and plugin tool names and fixes a build failure in the C# plugin template."
+description: "This update restores Hutao Passport, cloud statistics and online backgrounds and adds Stygian Onslaught statistics. Game injection is disabled. Embedded Yae remains available separately."
 comment: false
 externalLinkIcon: false
 index: false
@@ -16,22 +16,30 @@ backToTop: false
 pageInfo: false
 ---
 
-# 2.1.9.0 Release
+# 2.1.10.0 Release
 
-This release standardizes **project and plugin tool names** and fixes a build failure in the C# plugin template.
+This update restores **Hutao Passport, cloud statistics and online backgrounds** and adds Stygian Onslaught statistics. Game injection is disabled. Embedded Yae remains available separately.
+
+## 🎉 New Features
+
+- **【🎉New】** Stygian Onslaught now has a Hutao Cloud tab alongside the official popularity rankings. Compare character usage, clears by difficulty, and average and fastest times across the current and previous periods in solo or co-op mode. Submissions require confirmation. Each account counts once per mode and period.
+- **【🎉New】** Share crash summaries in Settings is off by default. If enabled, the next launch sends the app version, Windows major version and error category to Hutao Cloud. Turning it off clears the pending summary.
 
 ## ✨ Improvements
 
-- **【✨Improved】** The client, installer and plugin tools now use the `Snap.Hutao.Extended` project prefix. The developer guides include updated paths, build commands and a revised [plugin tutorial](/en/development/PluginSDK2-GettingStarted).
-- **【✨Improved】** The plugin SDK package is now `Snap.Hutao.Extended.Plugin.SDK`. The host retains the existing WinRT service and contract identifiers.
+- **【✨Improved】** Imaginarium Theater now shows sample sizes and character statistics for both periods. Global Wish statistics distinguish an empty sample from a loading error and offer a retry.
+- **【✨Improved】** The client requests launcher artwork and Bing's daily image directly from their providers first. Hutao Daily and the wallpaper endpoints used by older versions remain available.
+- **【✨Improved】** Maintainers can preview, publish, edit and withdraw announcements for specific languages and client versions in the Hutao Cloud dashboard.
 
 ## 🔨 Bug Fixes
 
-- **【🔨Fix】** Fixed a missing `Plugin_XamlTypeInfo` error that could occur when building a new C# plugin on its own for the first time.
+- **【🔨Fix】** Fixed verification email failures during Hutao Passport registration and password resets. The client now reports delivery errors.
+- **【🔨Fix】** Fixed missing Spiral Abyss statistics after a reset, duplicate submissions affecting rankings, and skipped banners and samples in global Wish statistics.
+- **【🔨Fix】** Restored character guide links. When a direct link is unavailable, the client opens a search for the character on the official community site.
 
 ## Usage Notes
 
-To upgrade from 2.1.8.0, check for updates in the app. You can keep the current installation and `Userdata.db` in place. Links to Development Plan from earlier versions still work.
+Use Check for updates to upgrade from 2.1.9.0. You can keep your installation and `Userdata.db`. Version 2.1.10.0 disables game injection even if an earlier setting enabled it. Normal game launch and Embedded Yae remain available.
 
 [Full Changelog](/en/statements/update-log)
 
