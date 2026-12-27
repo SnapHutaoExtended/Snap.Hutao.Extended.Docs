@@ -1,12 +1,12 @@
 ---
 title: "Создание первого плагина"
-description: "Создайте плагин из шаблона Visual Studio, опубликуйте собственную DLL x64, упакуйте её в `.hutao` и откройте страницу в Snap Hutao Remastered."
+description: "Создайте плагин из шаблона Visual Studio, опубликуйте собственную DLL x64, упакуйте её в `.hutao` и откройте страницу в Snap Hutao Extended."
 order: 10
 ---
 
 # Создание первого плагина
 
-Создайте плагин из шаблона Visual Studio, опубликуйте собственную DLL x64, упакуйте её в `.hutao` и откройте страницу в Snap Hutao Remastered.
+Создайте плагин из шаблона Visual Studio, опубликуйте собственную DLL x64, упакуйте её в `.hutao` и откройте страницу в Snap Hutao Extended.
 
 ## Предварительные требования
 
@@ -16,17 +16,17 @@ order: 10
 
 В корне репозитория соберите локальный дистрибутив SDK. `2.0.0-preview.1` — пример версии локального пакета; подставьте свою версию. Скопируйте результат в `C:\HutaoSdk`.
 ```powershell
-pwsh -File .\src\Snap.Hutao.Plugin.SDK\build\Build-Sdk.ps1 -Version 2.0.0-preview.1 -IncludePrototypeHost
+pwsh -File .\src\Snap.Hutao.Extended.Plugin.SDK\build\Build-Sdk.ps1 -Version 2.0.0-preview.1 -IncludePrototypeHost
 ```
 
-1. Откройте `nuget/Snap.Hutao.Plugin.SDK.<version>.nupkg` как ZIP и извлеките шаблоны из `tools/VisualStudio/`.
-2. Скопируйте `Snap.Hutao.Plugin.CSharp.zip`, `Snap.Hutao.Plugin.Cpp.zip` или `Snap.Hutao.Plugin.CppModules.zip` в папку пользовательских шаблонов проектов Visual Studio.
+1. Откройте `nuget/Snap.Hutao.Extended.Plugin.SDK.<version>.nupkg` как ZIP и извлеките шаблоны из `tools/VisualStudio/`.
+2. Скопируйте `Snap.Hutao.Extended.Plugin.CSharp.zip`, `Snap.Hutao.Extended.Plugin.Cpp.zip` или `Snap.Hutao.Extended.Plugin.CppModules.zip` в папку пользовательских шаблонов проектов Visual Studio.
 3. Перезапустите Visual Studio, найдите **Snap Hutao Plugin** и выберите C# Native AOT, C++/WinRT Headers или Modules.
 4. Задайте постоянный `id`, имя, автора и версию в `manifest.template.json`.
 
 ### C#
 
-Добавьте локальный источник NuGet для `Snap.Hutao.Plugin.SDK` и `Snap.Hutao.Plugin.Projection`. Профиль NativeAot создаёт собственную общую библиотеку. Выполните команды в каталоге проекта.
+Добавьте локальный источник NuGet для `Snap.Hutao.Extended.Plugin.SDK` и `Snap.Hutao.Extended.Plugin.Projection`. Профиль NativeAot создаёт собственную общую библиотеку. Выполните команды в каталоге проекта.
 ```powershell
 dotnet nuget add source C:\HutaoSdk\nuget --name HutaoPluginSDK
 dotnet publish .\MyPlugin.csproj -c Release -p:Platform=x64 -p:PublishProfile=NativeAot -r win-x64
@@ -50,7 +50,7 @@ using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 using Microsoft.UI.Xaml;
 using Snap.Hutao.Plugin.Contracts;
-using Snap.Hutao.Plugin.SDK;
+using Snap.Hutao.Extended.Plugin.SDK;
 
 namespace Example.MyPlugin;
 
@@ -83,8 +83,8 @@ public sealed class MyPlugin : HutaoPlugin
 
 ## Исходный код
 
-- [`templates/CSharpPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin)
-- [`templates/CppPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CppPlugin)
+- [`templates/CSharpPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin)
+- [`templates/CppPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CppPlugin)
 
 ## См. также
 

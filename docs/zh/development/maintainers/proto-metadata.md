@@ -18,15 +18,15 @@ HTTP 路径为 `{apiRoot}/static/metadata/GenshinMetadata.{locale}.hutaobin`，�
 维护 protobuf-net 字段编号与生产者契约一致。`MetadataCache` 使用来源、语言及代际区分键，防止旧任务写入新代缓存。服务端与客户端同步发布 wire 契约；完整版本协商方案参见历史设计记录。运行元数据相关测试，覆盖解码错误、缓存代际、类别覆盖与 HTTP 更新。
 
 ```powershell
-dotnet test src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.slnx --filter "FullyQualifiedName~Metadata"
+dotnet test src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx --filter "FullyQualifiedName~Metadata"
 ```
 
 
 ## 源代码
 
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Proto/README.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Proto/README.md)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/MetadataService.cs`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/MetadataService.cs)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Proto/README.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Proto/README.md)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/MetadataService.cs`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/MetadataService.cs)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs)
 
 ## 原始设计及验证记录
 

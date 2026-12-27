@@ -10,7 +10,7 @@ order: 18
 
 ## 步驟
 
-在 SDK 根目錄開啟 `Snap.Hutao.Plugin.SDK.slnx`，選擇 Debug | x64，建置方案。發佈 Samples/TestPlugin.Aot 的 NativeAot 設定，執行下列封裝命令。將 PrototypeHost 設為啟始專案，F5，選擇範例套件並執行 Inspect and load。
+在 SDK 根目錄開啟 `Snap.Hutao.Extended.Plugin.SDK.slnx`，選擇 Debug | x64，建置方案。發佈 Samples/TestPlugin.Aot 的 NativeAot 設定，執行下列封裝命令。將 PrototypeHost 設為啟始專案，F5，選擇範例套件並執行 Inspect and load。
 ```powershell
 pwsh -File .\build\Pack-Samples.ps1 -Configuration Debug
 ```
@@ -39,8 +39,8 @@ pwsh -File .\build\Test-Packaging.ps1 -ManagedDll .\artifacts\managed-fixture\Te
 
 ## 原始碼
 
-- [`tests/PrototypeHost`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/tests/PrototypeHost)
-- [`build`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/build)
+- [`tests/PrototypeHost`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/tests/PrototypeHost)
+- [`build`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/build)
 
 ## 另請參閱
 

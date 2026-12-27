@@ -78,12 +78,12 @@ DLL 注入为插件系统的高级功能，仅在通过胡桃工具箱启动游�
 ## 插件开发
 
 ::: tip 开发者信息
-如需开发自己的胡桃工具箱插件，请参考 `Snap.Hutao.Plugin.SDK` NuGet 包。该 SDK 提供了插件基类 `HutaoPlugin`、设置管理 `PluginSetting<T>`、自定义页面 `PluginScopedPage` 等核心 API。
+如需开发自己的胡桃工具箱插件，请参考 `Snap.Hutao.Extended.Plugin.SDK` NuGet 包。该 SDK 提供了插件基类 `HutaoPlugin`、设置管理 `PluginSetting<T>`、自定义页面 `PluginScopedPage` 等核心 API。
 :::
 
 插件开发的基本步骤：
 
-1. 创建 .NET 类库项目，安装 `Snap.Hutao.Plugin.SDK` 包
+1. 创建 .NET 类库项目，安装 `Snap.Hutao.Extended.Plugin.SDK` 包
 2. 创建继承 `HutaoPlugin` 的主类，并使用 `[PluginMain]` 特性标记
 3. 实现 `OnInstall()`、`OnLoad()`、`OnEnable()`、`OnDisable()`、`OnUninstall()` 生命周期方法
 4. 在 `manifest.json` 中填写插件元数据（名称、ID、版本、作者、描述）

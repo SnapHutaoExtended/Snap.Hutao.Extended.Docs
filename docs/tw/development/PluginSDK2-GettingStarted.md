@@ -1,12 +1,12 @@
 ---
 title: "建立第一個外掛程式"
-description: "使用 Visual Studio 專案範本建立外掛程式，將其發佈為 x64 原生 DLL，產生 `.hutao` 套件並在 Snap Hutao Remastered 中開啟外掛程式頁面。"
+description: "使用 Visual Studio 專案範本建立外掛程式，將其發佈為 x64 原生 DLL，產生 `.hutao` 套件並在 Snap Hutao Extended 中開啟外掛程式頁面。"
 order: 10
 ---
 
 # 建立第一個外掛程式
 
-使用 Visual Studio 專案範本建立外掛程式，將其發佈為 x64 原生 DLL，產生 `.hutao` 套件並在 Snap Hutao Remastered 中開啟外掛程式頁面。
+使用 Visual Studio 專案範本建立外掛程式，將其發佈為 x64 原生 DLL，產生 `.hutao` 套件並在 Snap Hutao Extended 中開啟外掛程式頁面。
 
 ## 先決條件
 
@@ -16,17 +16,17 @@ order: 10
 
 從主存放庫根目錄執行下列命令產生本機 SDK。`2.0.0-preview.1` 是本機套件範例版本；請使用實際發佈版本。將輸出複製到 `C:\HutaoSdk`。
 ```powershell
-pwsh -File .\src\Snap.Hutao.Plugin.SDK\build\Build-Sdk.ps1 -Version 2.0.0-preview.1 -IncludePrototypeHost
+pwsh -File .\src\Snap.Hutao.Extended.Plugin.SDK\build\Build-Sdk.ps1 -Version 2.0.0-preview.1 -IncludePrototypeHost
 ```
 
-1. 開啟 `nuget/Snap.Hutao.Plugin.SDK.<version>.nupkg`（ZIP），從 `tools/VisualStudio/` 擷取範本 ZIP。
-2. 將 `Snap.Hutao.Plugin.CSharp.zip`、`Snap.Hutao.Plugin.Cpp.zip` 或 `Snap.Hutao.Plugin.CppModules.zip` 複製到 Visual Studio 使用者專案範本目錄。
+1. 開啟 `nuget/Snap.Hutao.Extended.Plugin.SDK.<version>.nupkg`（ZIP），從 `tools/VisualStudio/` 擷取範本 ZIP。
+2. 將 `Snap.Hutao.Extended.Plugin.CSharp.zip`、`Snap.Hutao.Extended.Plugin.Cpp.zip` 或 `Snap.Hutao.Extended.Plugin.CppModules.zip` 複製到 Visual Studio 使用者專案範本目錄。
 3. 重新啟動 Visual Studio，搜尋 **Snap Hutao Plugin**，選擇 C# Native AOT、C++/WinRT Headers 或 C++/WinRT Modules。
 4. 在 `manifest.template.json` 填寫穩定的 `id`、名稱、作者及版本。
 
 ### C#
 
-新增本機 NuGet 來源以還原 `Snap.Hutao.Plugin.SDK` 和 `Snap.Hutao.Plugin.Projection`。範本的 NativeAot 發佈設定產生原生共用程式庫。於範本專案目錄執行。
+新增本機 NuGet 來源以還原 `Snap.Hutao.Extended.Plugin.SDK` 和 `Snap.Hutao.Extended.Plugin.Projection`。範本的 NativeAot 發佈設定產生原生共用程式庫。於範本專案目錄執行。
 ```powershell
 dotnet nuget add source C:\HutaoSdk\nuget --name HutaoPluginSDK
 dotnet publish .\MyPlugin.csproj -c Release -p:Platform=x64 -p:PublishProfile=NativeAot -r win-x64
@@ -50,7 +50,7 @@ using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 using Microsoft.UI.Xaml;
 using Snap.Hutao.Plugin.Contracts;
-using Snap.Hutao.Plugin.SDK;
+using Snap.Hutao.Extended.Plugin.SDK;
 
 namespace Example.MyPlugin;
 
@@ -83,8 +83,8 @@ public sealed class MyPlugin : HutaoPlugin
 
 ## 原始碼
 
-- [`templates/CSharpPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin)
-- [`templates/CppPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CppPlugin)
+- [`templates/CSharpPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin)
+- [`templates/CppPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CppPlugin)
 
 ## 另請參閱
 

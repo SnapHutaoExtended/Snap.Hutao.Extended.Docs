@@ -21,7 +21,7 @@ Plugin menyediakan `UIElement` WinUI melalui `IPluginView`. Buat halaman dengan 
 
 Templat C# memakai `PluginPage.xaml`, `PluginPage.xaml.cs`, dan `XamlExports.cs`. Kompilasi halaman sebagai item Page dan panggil InitializeComponent pada konstruktor. Terbitkan DLL dan PRI bernama sama ke `bin/x64/`. XBF adalah XAML terkompilasi; PRI indeks sumber daya paket yang memuat XBF. `ui.metadataProvider` menunjuk nama kelas runtime WinRT; awalan URI cocok dengan nama DLL. Host menyelesaikan sumber daya melalui PluginPriResources dan tipe melalui IXamlMetadataProvider.
 
-[PluginPage.xaml](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin/PluginPage.xaml) · [XamlExports.cs](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin/XamlExports.cs)
+[PluginPage.xaml](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin/PluginPage.xaml) · [XamlExports.cs](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin/XamlExports.cs)
 
 ## Loose XAML
 
@@ -50,13 +50,13 @@ private PluginView CreateView()
 
 Di C# AOT, `{Binding}` menggunakan ICustomPropertyProvider hasil generator untuk mengakses properti ViewModel. Deklarasikan ViewModel partial, tambahkan `[WinRT.GeneratedBindableCustomProperty]`, implementasikan INotifyPropertyChanged. x:Bind menghasilkan kode saat kompilasi. Gunakan PackageDirectory untuk path absolut aset dan URI komponen untuk sumber daya terkompilasi.
 
-[SampleViewModel.cs](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Plugin.SDK/samples/CSharpAot/SampleViewModel.cs) · [BindingPage.xaml](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Plugin.SDK/samples/CSharpAot/BindingPage.xaml)
+[SampleViewModel.cs](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/samples/CSharpAot/SampleViewModel.cs) · [BindingPage.xaml](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/samples/CSharpAot/BindingPage.xaml)
 
 ## Kode sumber
 
-- [`samples/CSharpAot`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/samples/CSharpAot)
-- [`samples/CppCompiled`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/samples/CppCompiled)
-- [`templates/CSharpPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin)
+- [`samples/CSharpAot`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/samples/CSharpAot)
+- [`samples/CppCompiled`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/samples/CppCompiled)
+- [`templates/CSharpPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin)
 
 ## Lihat juga
 

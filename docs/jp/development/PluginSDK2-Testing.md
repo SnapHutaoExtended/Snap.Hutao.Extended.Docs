@@ -1,16 +1,16 @@
 ---
 title: "プラグインをビルドしてテストする"
-description: "PrototypeHost で ABI 呼び出し、ページ、ライフサイクルを確認し、Snap Hutao Remastered で実際のサービスと UI 統合をテストします。"
+description: "PrototypeHost で ABI 呼び出し、ページ、ライフサイクルを確認し、Snap Hutao Extended で実際のサービスと UI 統合をテストします。"
 order: 18
 ---
 
 # プラグインをビルドしてテストする
 
-PrototypeHost で ABI 呼び出し、ページ、ライフサイクルを確認し、Snap Hutao Remastered で実際のサービスと UI 統合をテストします。
+PrototypeHost で ABI 呼び出し、ページ、ライフサイクルを確認し、Snap Hutao Extended で実際のサービスと UI 統合をテストします。
 
 ## 手順
 
-SDK ルートで `Snap.Hutao.Plugin.SDK.slnx` を開き、Debug | x64 を選択してビルドします。Samples/TestPlugin.Aot を NativeAot で発行し、以下を実行します。PrototypeHost をスタートアップに設定し、F5 でサンプル パッケージを選び、Inspect and load を実行します。
+SDK ルートで `Snap.Hutao.Extended.Plugin.SDK.slnx` を開き、Debug | x64 を選択してビルドします。Samples/TestPlugin.Aot を NativeAot で発行し、以下を実行します。PrototypeHost をスタートアップに設定し、F5 でサンプル パッケージを選び、Inspect and load を実行します。
 ```powershell
 pwsh -File .\build\Pack-Samples.ps1 -Configuration Debug
 ```
@@ -39,8 +39,8 @@ pwsh -File .\build\Test-Packaging.ps1 -ManagedDll .\artifacts\managed-fixture\Te
 
 ## ソース コード
 
-- [`tests/PrototypeHost`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/tests/PrototypeHost)
-- [`build`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/build)
+- [`tests/PrototypeHost`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/tests/PrototypeHost)
+- [`build`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/build)
 
 ## 関連項目
 

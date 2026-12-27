@@ -18,15 +18,15 @@ HTTP-путь: `{apiRoot}/static/metadata/GenshinMetadata.{locale}.hutaobin`, IV
 Согласуйте номера полей protobuf-net с производителем. Ключи MetadataCache различают источник, язык и поколение, предотвращая устаревшие записи. Выпускайте wire-контракт синхронно с производителем; предложение согласования версий находится в истории. Тестируйте ошибки декодирования, поколения, категории и HTTP-обновление.
 
 ```powershell
-dotnet test src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.slnx --filter "FullyQualifiedName~Metadata"
+dotnet test src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx --filter "FullyQualifiedName~Metadata"
 ```
 
 
 ## Исходный код
 
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Proto/README.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Proto/README.md)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/MetadataService.cs`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/MetadataService.cs)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Proto/README.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Proto/README.md)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/MetadataService.cs`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/MetadataService.cs)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs)
 
 ## Исходный проект и записи проверки
 

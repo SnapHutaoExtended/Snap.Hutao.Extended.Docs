@@ -18,15 +18,15 @@ HTTP パスは `{apiRoot}/static/metadata/GenshinMetadata.{locale}.hutaobin` で
 protobuf-net のフィールド番号を生成側コントラクトと一致させます。MetadataCache はソース、言語、世代でキーを区別し、古い書き込みを防ぎます。wire コントラクトを生成側と同時に発行します。バージョン交渉案は設計履歴を参照してください。デコード失敗、世代、カテゴリ、HTTP 更新をテストします。
 
 ```powershell
-dotnet test src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.slnx --filter "FullyQualifiedName~Metadata"
+dotnet test src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx --filter "FullyQualifiedName~Metadata"
 ```
 
 
 ## ソース コード
 
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Proto/README.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Proto/README.md)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/MetadataService.cs`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/MetadataService.cs)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Proto/README.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Proto/README.md)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/MetadataService.cs`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/MetadataService.cs)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs)
 
 ## 元の設計と検証記録
 

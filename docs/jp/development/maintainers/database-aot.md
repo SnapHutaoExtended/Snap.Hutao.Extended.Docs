@@ -13,9 +13,9 @@ order: 5
 移行、エンティティ、クエリ、EF バージョン変更後に生成します。Schema の空設計コンテキストは既存移行の読み取り用です。新規移行は本番モデルと履歴スナップショットを含む設計環境で作成します。公開済み移行 ID を保持します。
 
 ```powershell
-dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Debug -- .
-dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Debug -- . --check
-dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Debug -- . --verify
+dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema -c Debug -- .
+dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema -c Debug -- . --check
+dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema -c Debug -- . --verify
 ./scripts/Generate-DatabaseAot.ps1
 ./scripts/Generate-DatabaseAot.ps1 -Check -Native
 ```
@@ -28,9 +28,9 @@ dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Deb
 
 ## ソース コード
 
-- [`scripts/Generate-DatabaseAot.ps1`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/scripts/Generate-DatabaseAot.ps1)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Database.Model`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Database.Model)
+- [`scripts/Generate-DatabaseAot.ps1`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/scripts/Generate-DatabaseAot.ps1)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Model`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Model)
 
 ## 元の設計と検証記録
 

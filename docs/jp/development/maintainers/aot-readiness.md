@@ -12,9 +12,9 @@ Debug と Release は既定で ReadyToRun (R2R) を使用します。Native AOT 
 
 
 ```powershell
-dotnet restore src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.slnx
-dotnet build src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.slnx -c Debug -p:Platform=x64
-dotnet test src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.Test -c Debug --logger trx
+dotnet restore src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx
+dotnet build src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx -c Debug -p:Platform=x64
+dotnet test src/Snap.Hutao.Extended/Snap.Hutao.Extended.Test -c Debug --logger trx
 ```
 
 
@@ -23,7 +23,7 @@ dotnet test src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.Test -c Debug --logg
 同じ AOT パラメーターで復元と発行を行い、新しいディレクトリに出力します。EXE、PRI、XBF、リソースが同じビルドに対応します。検証は PE、CLR データ ディレクトリ、ランタイム ファイル、リソース構成を確認します。
 
 ```powershell
-$project = 'src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Snap.Hutao.Remastered.csproj'
+$project = 'src/Snap.Hutao.Extended/Snap.Hutao.Extended/Snap.Hutao.Extended.csproj'
 $nativeOutput = Join-Path $PWD ('artifacts/aot/publish-' + (Get-Date -Format yyyyMMdd-HHmmss))
 dotnet restore $project -r win-x64 -p:PublishAot=true -p:PublishReadyToRun=false
 dotnet publish $project -c Debug -p:Platform=x64 -r win-x64 -p:PublishAot=true -p:PublishReadyToRun=false -p:SelfContained=true -p:JsonSerializerIsReflectionEnabledByDefault=false "-p:PublishDir=$nativeOutput/"
@@ -42,7 +42,7 @@ dotnet publish $project -c Debug -p:Platform=x64 -r win-x64 -p:PublishAot=true -
 
 ## ソース コード
 
-- [`scripts/Test-NativePublish.ps1`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/scripts/Test-NativePublish.ps1)
+- [`scripts/Test-NativePublish.ps1`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/scripts/Test-NativePublish.ps1)
 
 ## 元の設計と検証記録
 

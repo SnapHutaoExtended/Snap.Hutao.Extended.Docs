@@ -12,9 +12,9 @@ Build Debug dan Release memakai ReadyToRun (R2R) secara default. Native AOT adal
 
 
 ```powershell
-dotnet restore src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.slnx
-dotnet build src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.slnx -c Debug -p:Platform=x64
-dotnet test src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.Test -c Debug --logger trx
+dotnet restore src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx
+dotnet build src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx -c Debug -p:Platform=x64
+dotnet test src/Snap.Hutao.Extended/Snap.Hutao.Extended.Test -c Debug --logger trx
 ```
 
 
@@ -23,7 +23,7 @@ dotnet test src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.Test -c Debug --logg
 Restore dan publish dengan parameter AOT sama ke direktori baru. EXE, PRI, XBF, dan sumber daya berasal dari build yang sama. Validasi memeriksa PE, direktori CLR, berkas runtime, dan layout sumber daya.
 
 ```powershell
-$project = 'src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Snap.Hutao.Remastered.csproj'
+$project = 'src/Snap.Hutao.Extended/Snap.Hutao.Extended/Snap.Hutao.Extended.csproj'
 $nativeOutput = Join-Path $PWD ('artifacts/aot/publish-' + (Get-Date -Format yyyyMMdd-HHmmss))
 dotnet restore $project -r win-x64 -p:PublishAot=true -p:PublishReadyToRun=false
 dotnet publish $project -c Debug -p:Platform=x64 -r win-x64 -p:PublishAot=true -p:PublishReadyToRun=false -p:SelfContained=true -p:JsonSerializerIsReflectionEnabledByDefault=false "-p:PublishDir=$nativeOutput/"
@@ -42,7 +42,7 @@ Peluncuran unpackaged dapat menggunakan `SNAP_HUTAO_PROFILE_ROOT` absolut untuk 
 
 ## Kode sumber
 
-- [`scripts/Test-NativePublish.ps1`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/scripts/Test-NativePublish.ps1)
+- [`scripts/Test-NativePublish.ps1`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/scripts/Test-NativePublish.ps1)
 
 ## Desain awal dan catatan validasi
 

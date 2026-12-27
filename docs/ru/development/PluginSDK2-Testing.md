@@ -1,16 +1,16 @@
 ---
 title: "Сборка и тестирование плагинов"
-description: "Проверьте ABI, страницы и жизненный цикл в PrototypeHost, затем проверьте реальные службы и интеграцию интерфейса в Snap Hutao Remastered."
+description: "Проверьте ABI, страницы и жизненный цикл в PrototypeHost, затем проверьте реальные службы и интеграцию интерфейса в Snap Hutao Extended."
 order: 18
 ---
 
 # Сборка и тестирование плагинов
 
-Проверьте ABI, страницы и жизненный цикл в PrototypeHost, затем проверьте реальные службы и интеграцию интерфейса в Snap Hutao Remastered.
+Проверьте ABI, страницы и жизненный цикл в PrototypeHost, затем проверьте реальные службы и интеграцию интерфейса в Snap Hutao Extended.
 
 ## Действия
 
-Откройте `Snap.Hutao.Plugin.SDK.slnx` в корне SDK, выберите Debug | x64 и соберите решение. Опубликуйте Samples/TestPlugin.Aot с профилем NativeAot и выполните упаковку. Запустите PrototypeHost через F5, выберите пакет и Inspect and load.
+Откройте `Snap.Hutao.Extended.Plugin.SDK.slnx` в корне SDK, выберите Debug | x64 и соберите решение. Опубликуйте Samples/TestPlugin.Aot с профилем NativeAot и выполните упаковку. Запустите PrototypeHost через F5, выберите пакет и Inspect and load.
 ```powershell
 pwsh -File .\build\Pack-Samples.ps1 -Configuration Debug
 ```
@@ -39,8 +39,8 @@ pwsh -File .\build\Test-Packaging.ps1 -ManagedDll .\artifacts\managed-fixture\Te
 
 ## Исходный код
 
-- [`tests/PrototypeHost`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/tests/PrototypeHost)
-- [`build`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/build)
+- [`tests/PrototypeHost`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/tests/PrototypeHost)
+- [`build`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/build)
 
 ## См. также
 

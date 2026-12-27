@@ -1,12 +1,12 @@
 ---
 title: "Membuat plugin pertama"
-description: "Buat plugin dari templat proyek Visual Studio, terbitkan DLL native x64, kemas sebagai `.hutao`, lalu buka halamannya di Snap Hutao Remastered."
+description: "Buat plugin dari templat proyek Visual Studio, terbitkan DLL native x64, kemas sebagai `.hutao`, lalu buka halamannya di Snap Hutao Extended."
 order: 10
 ---
 
 # Membuat plugin pertama
 
-Buat plugin dari templat proyek Visual Studio, terbitkan DLL native x64, kemas sebagai `.hutao`, lalu buka halamannya di Snap Hutao Remastered.
+Buat plugin dari templat proyek Visual Studio, terbitkan DLL native x64, kemas sebagai `.hutao`, lalu buka halamannya di Snap Hutao Extended.
 
 ## Prasyarat
 
@@ -16,17 +16,17 @@ Instal Visual Studio 2026, workload Desktop development with C++, .NET 11 SDK, W
 
 Dari akar repositori sumber, buat distribusi SDK lokal. `2.0.0-preview.1` adalah contoh versi paket lokal; ganti dengan versi distribusi Anda. Salin hasil ke `C:\HutaoSdk`.
 ```powershell
-pwsh -File .\src\Snap.Hutao.Plugin.SDK\build\Build-Sdk.ps1 -Version 2.0.0-preview.1 -IncludePrototypeHost
+pwsh -File .\src\Snap.Hutao.Extended.Plugin.SDK\build\Build-Sdk.ps1 -Version 2.0.0-preview.1 -IncludePrototypeHost
 ```
 
-1. Buka `nuget/Snap.Hutao.Plugin.SDK.<version>.nupkg` sebagai ZIP dan ekstrak ZIP templat dari `tools/VisualStudio/`.
-2. Salin `Snap.Hutao.Plugin.CSharp.zip`, `Snap.Hutao.Plugin.Cpp.zip`, atau `Snap.Hutao.Plugin.CppModules.zip` ke folder templat proyek pengguna Visual Studio.
+1. Buka `nuget/Snap.Hutao.Extended.Plugin.SDK.<version>.nupkg` sebagai ZIP dan ekstrak ZIP templat dari `tools/VisualStudio/`.
+2. Salin `Snap.Hutao.Extended.Plugin.CSharp.zip`, `Snap.Hutao.Extended.Plugin.Cpp.zip`, atau `Snap.Hutao.Extended.Plugin.CppModules.zip` ke folder templat proyek pengguna Visual Studio.
 3. Mulai ulang Visual Studio, cari **Snap Hutao Plugin**, lalu pilih C# Native AOT, C++/WinRT Headers, atau Modules.
 4. Tetapkan `id` yang stabil, nama, penulis, dan versi di `manifest.template.json`.
 
 ### C#
 
-Tambahkan sumber NuGet lokal untuk `Snap.Hutao.Plugin.SDK` dan `Snap.Hutao.Plugin.Projection`. Profil NativeAot menghasilkan pustaka native bersama. Jalankan perintah dari direktori proyek.
+Tambahkan sumber NuGet lokal untuk `Snap.Hutao.Extended.Plugin.SDK` dan `Snap.Hutao.Extended.Plugin.Projection`. Profil NativeAot menghasilkan pustaka native bersama. Jalankan perintah dari direktori proyek.
 ```powershell
 dotnet nuget add source C:\HutaoSdk\nuget --name HutaoPluginSDK
 dotnet publish .\MyPlugin.csproj -c Release -p:Platform=x64 -p:PublishProfile=NativeAot -r win-x64
@@ -50,7 +50,7 @@ using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 using Microsoft.UI.Xaml;
 using Snap.Hutao.Plugin.Contracts;
-using Snap.Hutao.Plugin.SDK;
+using Snap.Hutao.Extended.Plugin.SDK;
 
 namespace Example.MyPlugin;
 
@@ -83,8 +83,8 @@ public sealed class MyPlugin : HutaoPlugin
 
 ## Kode sumber
 
-- [`templates/CSharpPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin)
-- [`templates/CppPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CppPlugin)
+- [`templates/CSharpPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin)
+- [`templates/CppPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CppPlugin)
 
 ## Lihat juga
 

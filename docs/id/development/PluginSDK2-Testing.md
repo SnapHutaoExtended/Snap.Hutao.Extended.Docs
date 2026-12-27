@@ -1,16 +1,16 @@
 ---
 title: "Membangun dan menguji plugin"
-description: "Gunakan PrototypeHost untuk memverifikasi ABI, halaman, dan siklus hidup, lalu uji layanan nyata dan integrasi UI di Snap Hutao Remastered."
+description: "Gunakan PrototypeHost untuk memverifikasi ABI, halaman, dan siklus hidup, lalu uji layanan nyata dan integrasi UI di Snap Hutao Extended."
 order: 18
 ---
 
 # Membangun dan menguji plugin
 
-Gunakan PrototypeHost untuk memverifikasi ABI, halaman, dan siklus hidup, lalu uji layanan nyata dan integrasi UI di Snap Hutao Remastered.
+Gunakan PrototypeHost untuk memverifikasi ABI, halaman, dan siklus hidup, lalu uji layanan nyata dan integrasi UI di Snap Hutao Extended.
 
 ## Langkah
 
-Buka `Snap.Hutao.Plugin.SDK.slnx` di akar SDK, pilih Debug | x64 dan build solusi. Terbitkan Samples/TestPlugin.Aot memakai profil NativeAot, lalu jalankan pengemasan. Jadikan PrototypeHost proyek startup, tekan F5, pilih paket sampel dan Inspect and load.
+Buka `Snap.Hutao.Extended.Plugin.SDK.slnx` di akar SDK, pilih Debug | x64 dan build solusi. Terbitkan Samples/TestPlugin.Aot memakai profil NativeAot, lalu jalankan pengemasan. Jadikan PrototypeHost proyek startup, tekan F5, pilih paket sampel dan Inspect and load.
 ```powershell
 pwsh -File .\build\Pack-Samples.ps1 -Configuration Debug
 ```
@@ -39,8 +39,8 @@ pwsh -File .\build\Test-Packaging.ps1 -ManagedDll .\artifacts\managed-fixture\Te
 
 ## Kode sumber
 
-- [`tests/PrototypeHost`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/tests/PrototypeHost)
-- [`build`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/build)
+- [`tests/PrototypeHost`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/tests/PrototypeHost)
+- [`build`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/build)
 
 ## Lihat juga
 

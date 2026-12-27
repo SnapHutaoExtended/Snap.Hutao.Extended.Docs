@@ -14,8 +14,8 @@ Declare a WinRT-compatible signature and assign a stable GUID in `contracts/Serv
 
 
 ```powershell
-dotnet build .\contracts\Services\Snap.Hutao.Plugin.Services.Authoring.csproj -c Release -p:Platform=x64
-dotnet build .\libraries\Snap.Hutao.Plugin.Projection\Snap.Hutao.Plugin.Projection.csproj -c Release -p:Platform=x64
+dotnet build .\contracts\Services\Snap.Hutao.Extended.Plugin.Services.Authoring.csproj -c Release -p:Platform=x64
+dotnet build .\libraries\Snap.Hutao.Extended.Plugin.Projection\Snap.Hutao.Extended.Plugin.Projection.csproj -c Release -p:Platform=x64
 ```
 
 ## IHutaoGamePathService
@@ -64,8 +64,8 @@ Capture `CaptureDispatcher()` (C++: `context.Dispatcher()`) on the UI thread bef
 
 ## Source
 
-- [`contracts/Services`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/contracts/Services)
-- [`libraries/Snap.Hutao.Plugin.Projection`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/libraries/Snap.Hutao.Plugin.Projection)
+- [`contracts/Services`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/contracts/Services)
+- [`libraries/Snap.Hutao.Extended.Plugin.Projection`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/libraries/Snap.Hutao.Extended.Plugin.Projection)
 
 ## See also
 

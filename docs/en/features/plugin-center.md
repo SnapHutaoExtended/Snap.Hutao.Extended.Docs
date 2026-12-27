@@ -78,12 +78,12 @@ This feature allows plugins to interact with the game at runtime, enabling riche
 ## Plugin Development
 
 ::: tip Developer Information
-To develop your own Snap Hutao plugin, refer to the `Snap.Hutao.Plugin.SDK` NuGet package. The SDK provides core APIs including the `HutaoPlugin` base class, `PluginSetting<T>` for settings management, and `PluginScopedPage` for custom pages.
+To develop your own Snap Hutao plugin, refer to the `Snap.Hutao.Extended.Plugin.SDK` NuGet package. The SDK provides core APIs including the `HutaoPlugin` base class, `PluginSetting<T>` for settings management, and `PluginScopedPage` for custom pages.
 :::
 
 Basic steps for plugin development:
 
-1. Create a .NET class library project and install the `Snap.Hutao.Plugin.SDK` package
+1. Create a .NET class library project and install the `Snap.Hutao.Extended.Plugin.SDK` package
 2. Create a main class inheriting from `HutaoPlugin` and mark it with the `[PluginMain]` attribute
 3. Implement the lifecycle methods: `OnInstall()`, `OnLoad()`, `OnEnable()`, `OnDisable()`, `OnUninstall()`
 4. Fill in plugin metadata (name, ID, version, author, description) in `manifest.json`

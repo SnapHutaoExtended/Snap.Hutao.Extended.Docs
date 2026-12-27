@@ -1,16 +1,16 @@
 ---
 title: "Build and test plugins"
-description: "Use PrototypeHost to verify ABI calls, pages, and lifecycle, then test real services and UI integration in Snap Hutao Remastered."
+description: "Use PrototypeHost to verify ABI calls, pages, and lifecycle, then test real services and UI integration in Snap Hutao Extended."
 order: 18
 ---
 
 # Build and test plugins
 
-Use PrototypeHost to verify ABI calls, pages, and lifecycle, then test real services and UI integration in Snap Hutao Remastered.
+Use PrototypeHost to verify ABI calls, pages, and lifecycle, then test real services and UI integration in Snap Hutao Extended.
 
 ## Steps
 
-Open `Snap.Hutao.Plugin.SDK.slnx` from the SDK root, select Debug | x64, and build the solution. Publish Samples/TestPlugin.Aot using the NativeAot profile, then run the packaging command below. Set PrototypeHost as startup project, press F5, select a sample package, and choose Inspect and load.
+Open `Snap.Hutao.Extended.Plugin.SDK.slnx` from the SDK root, select Debug | x64, and build the solution. Publish Samples/TestPlugin.Aot using the NativeAot profile, then run the packaging command below. Set PrototypeHost as startup project, press F5, select a sample package, and choose Inspect and load.
 ```powershell
 pwsh -File .\build\Pack-Samples.ps1 -Configuration Debug
 ```
@@ -39,8 +39,8 @@ pwsh -File .\build\Test-Packaging.ps1 -ManagedDll .\artifacts\managed-fixture\Te
 
 ## Source
 
-- [`tests/PrototypeHost`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/tests/PrototypeHost)
-- [`build`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/build)
+- [`tests/PrototypeHost`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/tests/PrototypeHost)
+- [`build`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/build)
 
 ## See also
 

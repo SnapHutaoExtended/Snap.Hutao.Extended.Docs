@@ -21,7 +21,7 @@ order: 15
 
 Шаблон C# использует `PluginPage.xaml`, `PluginPage.xaml.cs` и `XamlExports.cs`. Компилируйте страницу как элемент Page, вызывайте InitializeComponent в конструкторе. Опубликуйте DLL и одноимённый PRI в `bin/x64/`. XBF — компилированный XAML; PRI — индекс ресурсов пакета с XBF. `ui.metadataProvider` указывает полное имя класса WinRT, префикс URI соответствует имени DLL. Приложение разрешает ресурсы через PluginPriResources, типы — через IXamlMetadataProvider.
 
-[PluginPage.xaml](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin/PluginPage.xaml) · [XamlExports.cs](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin/XamlExports.cs)
+[PluginPage.xaml](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin/PluginPage.xaml) · [XamlExports.cs](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin/XamlExports.cs)
 
 ## Loose XAML
 
@@ -50,13 +50,13 @@ private PluginView CreateView()
 
 В C# AOT `{Binding}` получает свойства ViewModel через сгенерированный ICustomPropertyProvider. Объявите partial ViewModel, добавьте `[WinRT.GeneratedBindableCustomProperty]` и реализуйте INotifyPropertyChanged. x:Bind генерирует код при компиляции. Для ресурсов используйте абсолютные пути на основе PackageDirectory или URI компонента для компилированных ресурсов.
 
-[SampleViewModel.cs](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Plugin.SDK/samples/CSharpAot/SampleViewModel.cs) · [BindingPage.xaml](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Plugin.SDK/samples/CSharpAot/BindingPage.xaml)
+[SampleViewModel.cs](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/samples/CSharpAot/SampleViewModel.cs) · [BindingPage.xaml](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/samples/CSharpAot/BindingPage.xaml)
 
 ## Исходный код
 
-- [`samples/CSharpAot`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/samples/CSharpAot)
-- [`samples/CppCompiled`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/samples/CppCompiled)
-- [`templates/CSharpPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin)
+- [`samples/CSharpAot`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/samples/CSharpAot)
+- [`samples/CppCompiled`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/samples/CppCompiled)
+- [`templates/CSharpPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin)
 
 ## См. также
 

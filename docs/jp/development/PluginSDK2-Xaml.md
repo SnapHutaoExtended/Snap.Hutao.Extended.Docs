@@ -21,7 +21,7 @@ order: 15
 
 C# テンプレートは `PluginPage.xaml`、`PluginPage.xaml.cs`、`XamlExports.cs` を使用します。Page 項目としてコンパイルし、コンストラクターで InitializeComponent を呼び出します。DLL と同名 PRI を `bin/x64/` に発行します。XBF はコンパイル済み XAML、PRI は XBF を含むパッケージ リソース インデックスです。`ui.metadataProvider` は生成された WinRT ランタイム クラス名、URI のプレフィックスは DLL 名に対応します。ホストは PluginPriResources と IXamlMetadataProvider でリソースと型を解決します。
 
-[PluginPage.xaml](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin/PluginPage.xaml) · [XamlExports.cs](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin/XamlExports.cs)
+[PluginPage.xaml](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin/PluginPage.xaml) · [XamlExports.cs](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin/XamlExports.cs)
 
 ## Loose XAML
 
@@ -50,13 +50,13 @@ private PluginView CreateView()
 
 C# AOT の `{Binding}` は生成された ICustomPropertyProvider で ViewModel のプロパティにアクセスします。partial ViewModel に `[WinRT.GeneratedBindableCustomProperty]` を付与し、INotifyPropertyChanged を実装します。x:Bind はコンパイル時にコードを生成します。素材の絶対パスには PackageDirectory、コンパイル済みリソースにはコンポーネント URI を使用します。
 
-[SampleViewModel.cs](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Plugin.SDK/samples/CSharpAot/SampleViewModel.cs) · [BindingPage.xaml](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Plugin.SDK/samples/CSharpAot/BindingPage.xaml)
+[SampleViewModel.cs](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/samples/CSharpAot/SampleViewModel.cs) · [BindingPage.xaml](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/samples/CSharpAot/BindingPage.xaml)
 
 ## ソース コード
 
-- [`samples/CSharpAot`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/samples/CSharpAot)
-- [`samples/CppCompiled`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/samples/CppCompiled)
-- [`templates/CSharpPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin)
+- [`samples/CSharpAot`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/samples/CSharpAot)
+- [`samples/CppCompiled`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/samples/CppCompiled)
+- [`templates/CSharpPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin)
 
 ## 関連項目
 

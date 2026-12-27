@@ -10,6 +10,8 @@ dir:
 
 # Pengembangan Open Source
 
+Repositori kode sumber Snap Hutao Extended bersifat privat. Anda memerlukan akses GitHub untuk membuka tautan kode sumber, mengkloning repositori, atau mengirim perubahan.
+
 <Catalog />
 
 ## Pengembangan plugin (SDK 2.0)

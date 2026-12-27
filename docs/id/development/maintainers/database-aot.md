@@ -13,9 +13,9 @@ Aplikasi memanggil DatabaseSchema.Upgrade sebelum membuat pool konteks EF dan me
 Generate ulang setelah perubahan migrasi, entitas, query, atau versi EF. Konteks desain kosong Schema membaca migrasi lama; buat migrasi produksi dengan lingkungan desain berisi model produksi dan snapshot riwayat lengkap. Pertahankan ID migrasi yang telah diterbitkan.
 
 ```powershell
-dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Debug -- .
-dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Debug -- . --check
-dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Debug -- . --verify
+dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema -c Debug -- .
+dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema -c Debug -- . --check
+dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema -c Debug -- . --verify
 ./scripts/Generate-DatabaseAot.ps1
 ./scripts/Generate-DatabaseAot.ps1 -Check -Native
 ```
@@ -28,9 +28,9 @@ Upgrader memperoleh transaksi tulis immediate pada koneksi non-pool, membaca __E
 
 ## Kode sumber
 
-- [`scripts/Generate-DatabaseAot.ps1`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/scripts/Generate-DatabaseAot.ps1)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Database.Model`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Database.Model)
+- [`scripts/Generate-DatabaseAot.ps1`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/scripts/Generate-DatabaseAot.ps1)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Model`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Model)
 
 ## Desain awal dan catatan validasi
 

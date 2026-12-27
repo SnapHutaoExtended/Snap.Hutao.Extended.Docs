@@ -1,30 +1,31 @@
 ---
 title: "リリース チャネルとアプリ更新"
-description: "Publish、Alpha、Canary は個別の MSIX ID とチャネルを使用します。Windows は ID、発行元、署名、バージョンに従ってインストールと更新を行います。"
+description: "Snap Hutao Extended の正式版は R2 で配布しています。GitHub Releases からもダウンロードできます。"
 order: 2
 ---
 
 # リリース チャネルとアプリ更新
 
-Publish、Alpha、Canary は個別の MSIX ID とチャネルを使用します。Windows は ID、発行元、署名、バージョンに従ってインストールと更新を行います。
+Snap Hutao Extended の正式版は R2 で配布しています。GitHub Releases からもダウンロードできます。
 
 ## インストール成果物
 
-Publish の ID は `E8B6E2B3-D2A0-4435-A81D-2A16AAF405C8`、Publisher は `CN=SnapHutaoRemasteringProject` です。署名証明書を Publisher と一致させます。App Installer は更新元を関連付け、単体 MSIX は Windows 配置 API、従来の EXE は Setup で更新します。
+Windows は更新時にパッケージ ID、発行元、署名、バージョンを確認します。正式版では以下の値を確認してください。
 
-- [Publish App Installer](https://package.snaphutaorp.org/Publish/Snap.Hutao.Remastered.Publish.x64.appinstaller)
-- `Snap.Hutao.Remastered-<version>.msix`
-- `Snap.Hutao.Remastered-<version>-Setup.exe`
-- `Snap.Hutao.Remastered-<version>-Setup-cache.exe`
+- `Identity Name="Snap.Hutao.Extended"`
+- `Publisher="CN=SnapHutaoExtended, OU=SnapHutaoExtended Windows, O=Dakang233"`
+- [App Installer](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller)
+- `Snap.Hutao.Extended_<version>_x64.msix`
+- `Snap.Hutao.Extended.Deployment_<version>_x64.exe`
 
 ## 発行ワークフロー
 
-Publish と Alpha は個別の R2 チャネルにアップロードします。バージョン ディレクトリ内の署名済み MSIX、証明書、依存関係を検証し、固定 `.appinstaller` を置き換え、検証後に旧版を整理します。Canary は CI 成果物を生成します。Native AOT PDB は Sentry と Actions シンボル成果物に保存します。各インストール方式とデータ保持をテストします。
+バージョン番号が付いた署名済みファイルと依存パッケージを公開して検証した後、インストーラーの記述ファイルとバージョン一覧を更新します。CI の一時ファイルは公開済みのファイルと分けてください。隔離環境で新規インストール、更新、既存データベースの保持を確認します。
 
 
 ## ソース コード
 
-- [`publish.cake`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/publish.cake)
+- [`publish.cake`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/publish.cake)
 
 ## 元の設計と検証記録
 

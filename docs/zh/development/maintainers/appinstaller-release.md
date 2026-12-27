@@ -1,30 +1,31 @@
 ---
 title: "发布渠道与应用更新"
-description: "正式版、Alpha 和 Canary 使用各自的 MSIX 包身份与频道。Windows 根据包身份、发布者、签名和版本完成安装与升级。正式版 App Installer 地址为下方链接。"
+description: "胡桃延续版的正式安装包由 R2 分发，GitHub Releases 提供备用下载。"
 order: 2
 ---
 
 # 发布渠道与应用更新
 
-正式版、Alpha 和 Canary 使用各自的 MSIX 包身份与频道。Windows 根据包身份、发布者、签名和版本完成安装与升级。正式版 App Installer 地址为下方链接。
+胡桃延续版的正式安装包由 R2 分发，GitHub Releases 提供备用下载。
 
 ## 安装产物
 
-正式版使用 `E8B6E2B3-D2A0-4435-A81D-2A16AAF405C8`、Publisher `CN=SnapHutaoRemasteringProject`。发布签名证书与 Publisher 匹配。使用 App Installer 关联更新源；独立 MSIX 可通过应用内 Windows 部署 API 更新；旧 EXE 安装版使用 Setup 更新。
+Windows 通过包身份、发布者、签名和版本判断是否可以升级。请核对正式渠道的包名和发布者。
 
-- [Publish App Installer](https://package.snaphutaorp.org/Publish/Snap.Hutao.Remastered.Publish.x64.appinstaller)
-- `Snap.Hutao.Remastered-<version>.msix`
-- `Snap.Hutao.Remastered-<version>-Setup.exe`
-- `Snap.Hutao.Remastered-<version>-Setup-cache.exe`
+- `Identity Name="Snap.Hutao.Extended"`
+- `Publisher="CN=SnapHutaoExtended, OU=SnapHutaoExtended Windows, O=Dakang233"`
+- [App Installer](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller)
+- `Snap.Hutao.Extended_<version>_x64.msix`
+- `Snap.Hutao.Extended.Deployment_<version>_x64.exe`
 
 ## 发布工作流
 
-Publish 与 Alpha 上传到各自的 R2 频道。先上传并校验版本目录内的已签名 MSIX、证书和依赖，再替换固定的 `.appinstaller`，完成验证后清理同频道的旧版本。Canary 生成 CI 工件。Native AOT PDB 单独上传 Sentry 并保留 Actions 符号工件。发布测试覆盖 App Installer 安装、独立 MSIX 安装、EXE 更新与用户数据保留。
+先发布并验证带版本号的已签名文件和依赖，再更新安装描述文件和版本清单。不要用 CI 暂存产物覆盖已发布的文件。使用隔离环境验证全新安装、升级和原有数据库保留。
 
 
 ## 源代码
 
-- [`publish.cake`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/publish.cake)
+- [`publish.cake`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/publish.cake)
 
 ## 原始设计及验证记录
 

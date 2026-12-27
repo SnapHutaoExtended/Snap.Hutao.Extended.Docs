@@ -15,19 +15,21 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/zh/developm
 
 Snap Hutaoは、`C#`と`.NET Framework`を使用してデスクトップクライアントとサーバーサイドを開発しています。オープンソースコミュニティからのフィードバックを広く受け付けています。コードの貢献にご興味がある場合は、本ページのガイドドキュメントをお読みください。
 
-現在のすべての[未解決の問題](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/issues)はGitHubで確認できます。
+Snap Hutao Extended のソースコードは非公開です。ソースへのリンクを開く場合や、リポジトリのクローン、変更の提出には GitHub のアクセス権が必要です。
+
+現在のすべての[未解決の問題](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/issues)はGitHubで確認できます。
 
 ## <HopeIcon icon="iconfont icon-visual-studio" size="1.5rem" color="rgb(193,142,241)" /> Snap.Hutao プロジェクトの設定
-より詳細な貢献情報については、GitHubの[CONTRIBUTING.md](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered?tab=contributing-ov-file#contribute-your-code)を参照してください。  
+より詳細な貢献情報については、GitHubの[CONTRIBUTING.md](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/CONTRIBUTING.md)を参照してください。
 このガイドは必須ではありません。状況に応じて個人の習慣に合わせて調整できます。
 1. [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/)をダウンロードしてインストールします。
    - 次のコンポーネントをインストールする必要があります。
      - `.NET desktop development` (.NET デスクトップ開発)
      - `Desktop development with C++` (C++ を使用したデスクトップ開発)
      - `Windows application development` (Windows アプリケーション開発)
-2. Gitを使用してプロジェクトリポジトリをクローンします：`git@github.com:SnapHutaoRemasteringProject/Snap.Hutao.Remastered.git`。
-3. ブランチを `develop` に切り替えます。
-4. Visual Studio を使用して、対応する .slnx ファイルでプロジェクトソリューションを開くと、開発を開始できます。
+2. Gitを使用してプロジェクトリポジトリをクローンします：`git clone git@github.com:SnapHutaoExtended/Snap.Hutao.Extended.git`。
+3. 新しい開発ブランチは `main` から作成できます。
+4. Visual Studio を使用して、対応する `src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx` ファイルでプロジェクトソリューションを開くと、開発を開始できます。
 
 ## <HopeIcon icon="iconfont icon-debug" size="1.5rem" color="rgb(73,156,84)" /> デバッグの開始
 
@@ -38,16 +40,9 @@ Snap Hutaoは、`C#`と`.NET Framework`を使用してデスクトップクラ�
 
 ## <HopeIcon icon="iconfont icon-pull-request" size="1.5rem" color="rgb(130,80,223)"/> プルリクエストの発行
 
-- プロジェクトの他のブランチから発行されたものではないプルリクエストは、`develop` ブランチへのマージのみが許可されます。
+- プルリクエストを作成する前に、対象ブランチをメンテナーに確認してください。
 - あなたのコードが既存のissueに関連する場合は、[キーワード](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/using-keywords-in-issues-and-pull-requests)を使用して、あなたのPRを関連するissueに関連付けてください。これにより、PRが `main` ブランチにマージされたときに、関連するissueが自動的に閉じられます。
 
 ## <HopeIcon icon="iconfont icon-build-package" size="1.5rem" color="rgb(254,189,105)" /> テストパッケージングプログラム
 
-::: warning 注意事項
-最新のアルファバージョンを試用したい場合は、まず[**SnapHutaoRemasteringProjectRootCA.cer**](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/raw/refs/heads/main/SnapHutaoRemasteringProjectRootCA.cer)を **信頼されたルート証明機関** にダウンロードしてインストールしてください。
-:::
-
-- `push` するたびに、GitHub Actions スクリプトが自動的に実行され、最新のソリューションがビルドされます。
-  - `main`、`develop`、および `feat` ブランチの場合、スクリプトはテスト用にビルドされた `Snap Hutao Alpha` 圧縮パッケージを自動的にアップロードします。
-  - 他のブランチは、コードのビルド可能性のみを検証し、アップロード機能は提供しません。
-- すべてのコンパイル記録は、[Alpha パイプライン](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/actions/workflows/alpha.yml)で確認できます。
+[Alpha ワークフロー](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/actions/workflows/alpha.yml)でビルド対象のブランチとコミットを確認してください。テストビルドと正式版では配布手順が異なります。正式版をインストールする際は、[インストールガイド](../quick-start.md)で発行元と証明書を確認してください。

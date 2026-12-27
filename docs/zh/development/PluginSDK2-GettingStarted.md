@@ -1,12 +1,12 @@
 ---
 title: "创建第一个插件"
-description: "使用 Visual Studio 项目模板创建一个插件，将其发布为 x64 原生 DLL，生成 `.hutao` 包并在 Snap Hutao Remastered 中打开插件页面。"
+description: "使用 Visual Studio 项目模板创建一个插件，将其发布为 x64 原生 DLL，生成 `.hutao` 包并在 Snap Hutao Extended 中打开插件页面。"
 order: 10
 ---
 
 # 创建第一个插件
 
-使用 Visual Studio 项目模板创建一个插件，将其发布为 x64 原生 DLL，生成 `.hutao` 包并在 Snap Hutao Remastered 中打开插件页面。
+使用 Visual Studio 项目模板创建一个插件，将其发布为 x64 原生 DLL，生成 `.hutao` 包并在 Snap Hutao Extended 中打开插件页面。
 
 ## 先决条件
 
@@ -14,19 +14,19 @@ order: 10
 
 ## 步骤
 
-从主仓库根目录运行以下命令生成本地 SDK。`2.0.0-preview.1` 是用于示例的本地包版本；使用实际分发版本替换它。将输出 `src/Snap.Hutao.Plugin.SDK/artifacts/sdk/2.0.0-preview.1` 解压或复制到 `C:\HutaoSdk`。
+从主仓库根目录运行以下命令生成本地 SDK。`2.0.0-preview.1` 是用于示例的本地包版本；使用实际分发版本替换它。将输出 `src/Snap.Hutao.Extended.Plugin.SDK/artifacts/sdk/2.0.0-preview.1` 解压或复制到 `C:\HutaoSdk`。
 ```powershell
-pwsh -File .\src\Snap.Hutao.Plugin.SDK\build\Build-Sdk.ps1 -Version 2.0.0-preview.1 -IncludePrototypeHost
+pwsh -File .\src\Snap.Hutao.Extended.Plugin.SDK\build\Build-Sdk.ps1 -Version 2.0.0-preview.1 -IncludePrototypeHost
 ```
 
-1. 打开 `nuget/Snap.Hutao.Plugin.SDK.<version>.nupkg`（ZIP），从 `tools/VisualStudio/` 提取模板 ZIP。
-2. 将 `Snap.Hutao.Plugin.CSharp.zip`、`Snap.Hutao.Plugin.Cpp.zip` 或 `Snap.Hutao.Plugin.CppModules.zip` 复制到 Visual Studio 的用户项目模板目录。
+1. 打开 `nuget/Snap.Hutao.Extended.Plugin.SDK.<version>.nupkg`（ZIP），从 `tools/VisualStudio/` 提取模板 ZIP。
+2. 将 `Snap.Hutao.Extended.Plugin.CSharp.zip`、`Snap.Hutao.Extended.Plugin.Cpp.zip` 或 `Snap.Hutao.Extended.Plugin.CppModules.zip` 复制到 Visual Studio 的用户项目模板目录。
 3. 重启 Visual Studio，在创建新项目时搜索 **Snap Hutao Plugin**，选择 C# Native AOT、C++/WinRT Headers 或 C++/WinRT Modules。
 4. 在 `manifest.template.json` 中填写稳定的插件 `id`、名称、作者和版本。
 
 ### C#
 
-添加本地 NuGet 源，供 `Snap.Hutao.Plugin.SDK` 与 `Snap.Hutao.Plugin.Projection` 还原。模板的 NativeAot 发布配置生成原生共享库。以下命令在模板项目目录运行。
+添加本地 NuGet 源，供 `Snap.Hutao.Extended.Plugin.SDK` 与 `Snap.Hutao.Extended.Plugin.Projection` 还原。模板的 NativeAot 发布配置生成原生共享库。以下命令在模板项目目录运行。
 ```powershell
 dotnet nuget add source C:\HutaoSdk\nuget --name HutaoPluginSDK
 dotnet publish .\MyPlugin.csproj -c Release -p:Platform=x64 -p:PublishProfile=NativeAot -r win-x64
@@ -50,7 +50,7 @@ using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 using Microsoft.UI.Xaml;
 using Snap.Hutao.Plugin.Contracts;
-using Snap.Hutao.Plugin.SDK;
+using Snap.Hutao.Extended.Plugin.SDK;
 
 namespace Example.MyPlugin;
 
@@ -83,8 +83,8 @@ public sealed class MyPlugin : HutaoPlugin
 
 ## 源代码
 
-- [`templates/CSharpPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin)
-- [`templates/CppPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CppPlugin)
+- [`templates/CSharpPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin)
+- [`templates/CppPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CppPlugin)
 
 ## 另请参阅
 

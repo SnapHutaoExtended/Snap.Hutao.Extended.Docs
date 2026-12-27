@@ -1,30 +1,31 @@
 ---
 title: "Каналы выпуска и обновление приложения"
-description: "Publish, Alpha и Canary используют отдельные идентификаторы MSIX и каналы. Windows устанавливает и обновляет пакеты по идентификатору, издателю, подписи и версии."
+description: "Стабильные пакеты Snap Hutao Extended размещаются в R2. Резервные ссылки доступны на GitHub Releases."
 order: 2
 ---
 
 # Каналы выпуска и обновление приложения
 
-Publish, Alpha и Canary используют отдельные идентификаторы MSIX и каналы. Windows устанавливает и обновляет пакеты по идентификатору, издателю, подписи и версии.
+Стабильные пакеты Snap Hutao Extended размещаются в R2. Резервные ссылки доступны на GitHub Releases.
 
 ## Артефакты установки
 
-Publish использует `E8B6E2B3-D2A0-4435-A81D-2A16AAF405C8` и Publisher `CN=SnapHutaoRemasteringProject`. Сертификат соответствует Publisher. App Installer привязывает источник обновлений; отдельный MSIX обновляется через API развёртывания Windows, старый EXE — через Setup.
+При обновлении Windows проверяет идентификатор пакета, издателя, подпись и версию. Сверьте приведённые ниже данные стабильной версии.
 
-- [Publish App Installer](https://package.snaphutaorp.org/Publish/Snap.Hutao.Remastered.Publish.x64.appinstaller)
-- `Snap.Hutao.Remastered-<version>.msix`
-- `Snap.Hutao.Remastered-<version>-Setup.exe`
-- `Snap.Hutao.Remastered-<version>-Setup-cache.exe`
+- `Identity Name="Snap.Hutao.Extended"`
+- `Publisher="CN=SnapHutaoExtended, OU=SnapHutaoExtended Windows, O=Dakang233"`
+- [App Installer](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller)
+- `Snap.Hutao.Extended_<version>_x64.msix`
+- `Snap.Hutao.Extended.Deployment_<version>_x64.exe`
 
 ## Процесс публикации
 
-Publish и Alpha загружаются в отдельные каналы R2. Загрузите и проверьте подписанный MSIX, сертификат и зависимости, замените постоянный `.appinstaller`, затем очистите старые версии. Canary создаёт артефакты CI. PDB Native AOT загружаются в Sentry и сохраняются в Actions. Проверьте App Installer, отдельный MSIX, обновление EXE и сохранность данных.
+Сначала опубликуйте и проверьте подписанные файлы с номерами версий и их зависимости, затем обновите дескриптор установщика и списки версий. Храните промежуточные сборки CI отдельно от опубликованных файлов. В изолированной среде проверьте установку с нуля, обновление и сохранность базы данных.
 
 
 ## Исходный код
 
-- [`publish.cake`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/publish.cake)
+- [`publish.cake`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/publish.cake)
 
 ## Исходный проект и записи проверки
 

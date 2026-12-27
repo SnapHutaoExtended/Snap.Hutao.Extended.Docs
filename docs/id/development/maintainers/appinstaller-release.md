@@ -1,30 +1,31 @@
 ---
 title: "Kanal rilis dan pembaruan aplikasi"
-description: "Publish, Alpha, dan Canary memakai identitas MSIX serta kanal terpisah. Windows menginstal dan memperbarui paket berdasarkan identitas, penerbit, tanda tangan, dan versi."
+description: "Paket stabil Snap Hutao Extended tersedia melalui R2 dengan unduhan cadangan di GitHub Releases."
 order: 2
 ---
 
 # Kanal rilis dan pembaruan aplikasi
 
-Publish, Alpha, dan Canary memakai identitas MSIX serta kanal terpisah. Windows menginstal dan memperbarui paket berdasarkan identitas, penerbit, tanda tangan, dan versi.
+Paket stabil Snap Hutao Extended tersedia melalui R2 dengan unduhan cadangan di GitHub Releases.
 
 ## Artefak instalasi
 
-Publish memakai `E8B6E2B3-D2A0-4435-A81D-2A16AAF405C8` dan Publisher `CN=SnapHutaoRemasteringProject`. Cocokkan sertifikat dengan Publisher. App Installer mengaitkan sumber pembaruan; MSIX mandiri dapat diperbarui melalui API deployment Windows; instalasi EXE lama memakai Setup.
+Windows memeriksa identitas paket, penerbit, tanda tangan, dan versi saat memperbarui aplikasi. Periksa nilai berikut untuk rilis stabil.
 
-- [Publish App Installer](https://package.snaphutaorp.org/Publish/Snap.Hutao.Remastered.Publish.x64.appinstaller)
-- `Snap.Hutao.Remastered-<version>.msix`
-- `Snap.Hutao.Remastered-<version>-Setup.exe`
-- `Snap.Hutao.Remastered-<version>-Setup-cache.exe`
+- `Identity Name="Snap.Hutao.Extended"`
+- `Publisher="CN=SnapHutaoExtended, OU=SnapHutaoExtended Windows, O=Dakang233"`
+- [App Installer](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller)
+- `Snap.Hutao.Extended_<version>_x64.msix`
+- `Snap.Hutao.Extended.Deployment_<version>_x64.exe`
 
 ## Alur penerbitan
 
-Publish dan Alpha mengunggah ke kanal R2 terpisah. Unggah dan validasi MSIX bertanda tangan, sertifikat, dan dependensi, ganti `.appinstaller` tetap, lalu bersihkan versi lama. Canary membuat artefak CI. PDB Native AOT diunggah ke Sentry dan disimpan sebagai artefak simbol Actions. Uji App Installer, MSIX mandiri, pembaruan EXE, serta retensi data.
+Terbitkan dan verifikasi berkas bertanda tangan dengan nomor versi beserta dependensinya sebelum memperbarui deskriptor penginstal dan daftar versi. Pisahkan hasil sementara CI dari berkas yang sudah diterbitkan. Uji instalasi baru, pembaruan, dan penyimpanan basis data di lingkungan terisolasi.
 
 
 ## Kode sumber
 
-- [`publish.cake`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/publish.cake)
+- [`publish.cake`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/publish.cake)
 
 ## Desain awal dan catatan validasi
 

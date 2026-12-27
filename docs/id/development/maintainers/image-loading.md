@@ -20,8 +20,8 @@ Deduplikasi membandingkan path, panjang, SHA-256, lalu memvalidasi ulang berkas 
 
 ## Kode sumber
 
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Core/Caching/ImageResourceBundle.cs`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Core/Caching/ImageResourceBundle.cs)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Core/Caching/ImageCacheDownloadOperation.cs`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Core/Caching/ImageCacheDownloadOperation.cs)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Core/Caching/ImageResourceBundle.cs`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Core/Caching/ImageResourceBundle.cs)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Core/Caching/ImageCacheDownloadOperation.cs`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Core/Caching/ImageCacheDownloadOperation.cs)
 
 ## Desain awal dan catatan validasi
 

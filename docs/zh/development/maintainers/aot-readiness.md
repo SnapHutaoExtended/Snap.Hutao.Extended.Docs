@@ -1,20 +1,20 @@
 ---
 title: "构建与发布应用"
-description: "Snap Hutao Remastered 的 Debug 与 Release 默认使用 ReadyToRun (R2R)。Native AOT 是独立的显式发布配置。应用目标架构为 x64；在 Windows 上安装 Visual Studio、Windows SDK、C++ 工具及 .NET 11 SDK。"
+description: "Snap Hutao Extended 的 Debug 与 Release 默认使用 ReadyToRun (R2R)。Native AOT 是独立的显式发布配置。应用目标架构为 x64；在 Windows 上安装 Visual Studio、Windows SDK、C++ 工具及 .NET 11 SDK。"
 order: 1
 ---
 
 # 构建与发布应用
 
-Snap Hutao Remastered 的 Debug 与 Release 默认使用 ReadyToRun (R2R)。Native AOT 是独立的显式发布配置。应用目标架构为 x64；在 Windows 上安装 Visual Studio、Windows SDK、C++ 工具及 .NET 11 SDK。
+Snap Hutao Extended 的 Debug 与 Release 默认使用 ReadyToRun (R2R)。Native AOT 是独立的显式发布配置。应用目标架构为 x64；在 Windows 上安装 Visual Studio、Windows SDK、C++ 工具及 .NET 11 SDK。
 
 ## 生成解决方案
 
 
 ```powershell
-dotnet restore src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.slnx
-dotnet build src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.slnx -c Debug -p:Platform=x64
-dotnet test src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.Test -c Debug --logger trx
+dotnet restore src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx
+dotnet build src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx -c Debug -p:Platform=x64
+dotnet test src/Snap.Hutao.Extended/Snap.Hutao.Extended.Test -c Debug --logger trx
 ```
 
 
@@ -23,7 +23,7 @@ dotnet test src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.Test -c Debug --logg
 使用相同的 AOT 参数还原和发布，输出到新目录，以匹配当前 EXE、PRI、XBF 与资源。原生发布检查同时验证 PE、CLR 数据目录、运行时文件与资源布局。
 
 ```powershell
-$project = 'src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Snap.Hutao.Remastered.csproj'
+$project = 'src/Snap.Hutao.Extended/Snap.Hutao.Extended/Snap.Hutao.Extended.csproj'
 $nativeOutput = Join-Path $PWD ('artifacts/aot/publish-' + (Get-Date -Format yyyyMMdd-HHmmss))
 dotnet restore $project -r win-x64 -p:PublishAot=true -p:PublishReadyToRun=false
 dotnet publish $project -c Debug -p:Platform=x64 -r win-x64 -p:PublishAot=true -p:PublishReadyToRun=false -p:SelfContained=true -p:JsonSerializerIsReflectionEnabledByDefault=false "-p:PublishDir=$nativeOutput/"
@@ -42,7 +42,7 @@ dotnet publish $project -c Debug -p:Platform=x64 -r win-x64 -p:PublishAot=true -
 
 ## 源代码
 
-- [`scripts/Test-NativePublish.ps1`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/scripts/Test-NativePublish.ps1)
+- [`scripts/Test-NativePublish.ps1`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/scripts/Test-NativePublish.ps1)
 
 ## 原始设计及验证记录
 

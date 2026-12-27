@@ -18,15 +18,15 @@ The HTTP path is `{apiRoot}/static/metadata/GenshinMetadata.{locale}.hutaobin`, 
 Keep protobuf-net field numbers aligned with the producer contract. MetadataCache keys distinguish source, language, and generation to prevent stale writes. Ship the wire contract in lockstep with the producer; the original design records the version negotiation proposal. Test decode failures, cache generations, category coverage, and HTTP refresh.
 
 ```powershell
-dotnet test src/Snap.Hutao.Remastered/Snap.Hutao.Remastered.slnx --filter "FullyQualifiedName~Metadata"
+dotnet test src/Snap.Hutao.Extended/Snap.Hutao.Extended.slnx --filter "FullyQualifiedName~Metadata"
 ```
 
 
 ## Source
 
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Proto/README.md`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Proto/README.md)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/MetadataService.cs`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/MetadataService.cs)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Remastered/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Proto/README.md`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Proto/README.md)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/MetadataService.cs`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/MetadataService.cs)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended/Service/Metadata/Provider/Proto/ProtoMetadataProvider.cs)
 
 ## Original design and validation records
 

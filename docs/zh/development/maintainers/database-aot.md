@@ -13,9 +13,9 @@ order: 5
 在修改迁移、实体、查询或 EF 版本后，从仓库根目录生成产物。Schema 的空设计上下文用于读取现有迁移；新增生产迁移使用包含生产模型和完整历史快照的设计时环境。保留已经发布的迁移 ID。
 
 ```powershell
-dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Debug -- .
-dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Debug -- . --check
-dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Debug -- . --verify
+dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema -c Debug -- .
+dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema -c Debug -- . --check
+dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema -c Debug -- . --verify
 ./scripts/Generate-DatabaseAot.ps1
 ./scripts/Generate-DatabaseAot.ps1 -Check -Native
 ```
@@ -28,9 +28,9 @@ dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Deb
 
 ## 源代码
 
-- [`scripts/Generate-DatabaseAot.ps1`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/scripts/Generate-DatabaseAot.ps1)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Database.Model`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Database.Model)
+- [`scripts/Generate-DatabaseAot.ps1`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/scripts/Generate-DatabaseAot.ps1)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Model`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Model)
 
 ## 原始设计及验证记录
 

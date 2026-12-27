@@ -1,30 +1,31 @@
 ---
 title: "Release channels and application updates"
-description: "Publish, Alpha, and Canary use separate MSIX identities and channels. Windows installs and upgrades packages using identity, publisher, signature, and version."
+description: "Snap Hutao Extended distributes stable packages through R2, with backup downloads on GitHub Releases."
 order: 2
 ---
 
 # Release channels and application updates
 
-Publish, Alpha, and Canary use separate MSIX identities and channels. Windows installs and upgrades packages using identity, publisher, signature, and version.
+Snap Hutao Extended distributes stable packages through R2, with backup downloads on GitHub Releases.
 
 ## Installation artifacts
 
-Publish uses `E8B6E2B3-D2A0-4435-A81D-2A16AAF405C8` and Publisher `CN=SnapHutaoRemasteringProject`. Match the signing certificate to Publisher. App Installer associates an update source; standalone MSIX can update through Windows deployment APIs; legacy EXE installations use Setup updates.
+Windows checks the package identity, publisher, signature and version when applying an update. Verify the following values for stable releases.
 
-- [Publish App Installer](https://package.snaphutaorp.org/Publish/Snap.Hutao.Remastered.Publish.x64.appinstaller)
-- `Snap.Hutao.Remastered-<version>.msix`
-- `Snap.Hutao.Remastered-<version>-Setup.exe`
-- `Snap.Hutao.Remastered-<version>-Setup-cache.exe`
+- `Identity Name="Snap.Hutao.Extended"`
+- `Publisher="CN=SnapHutaoExtended, OU=SnapHutaoExtended Windows, O=Dakang233"`
+- [App Installer](https://static-hutao.dakang233.com/_assets/Snap.Hutao.Extended.appinstaller)
+- `Snap.Hutao.Extended_<version>_x64.msix`
+- `Snap.Hutao.Extended.Deployment_<version>_x64.exe`
 
 ## Publishing workflow
 
-Publish and Alpha upload to separate R2 channels. Upload and validate signed MSIX, certificate, and dependencies in the version directory, replace the stable `.appinstaller`, then clean old versions after verification. Canary produces CI artifacts. Native AOT PDB files are uploaded to Sentry and retained as Actions symbol artifacts. Test App Installer, standalone MSIX, legacy EXE upgrades, and data retention.
+Publish and verify the signed, versioned files and their dependencies before updating the installer descriptor and version feeds. Keep CI staging output separate from published files. Test fresh installation, upgrades and database retention in an isolated environment.
 
 
 ## Source
 
-- [`publish.cake`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/publish.cake)
+- [`publish.cake`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/publish.cake)
 
 ## Original design and validation records
 

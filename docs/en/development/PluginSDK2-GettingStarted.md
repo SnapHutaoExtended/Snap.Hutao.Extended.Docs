@@ -1,12 +1,12 @@
 ---
 title: "Create your first plugin"
-description: "Create a plugin from a Visual Studio project template, publish an x64 native DLL, package it as a `.hutao` file, and open its page in Snap Hutao Remastered."
+description: "Create a plugin from a Visual Studio project template, publish an x64 native DLL, package it as a `.hutao` file, and open its page in Snap Hutao Extended."
 order: 10
 ---
 
 # Create your first plugin
 
-Create a plugin from a Visual Studio project template, publish an x64 native DLL, package it as a `.hutao` file, and open its page in Snap Hutao Remastered.
+Create a plugin from a Visual Studio project template, publish an x64 native DLL, package it as a `.hutao` file, and open its page in Snap Hutao Extended.
 
 ## Prerequisites
 
@@ -14,19 +14,19 @@ Install Visual Studio 2026, the Desktop development with C++ workload, the .NET 
 
 ## Steps
 
-From the source repository root, build a local SDK distribution. `2.0.0-preview.1` is an example local package version. Substitute your distribution version. Copy the output at `src/Snap.Hutao.Plugin.SDK/artifacts/sdk/2.0.0-preview.1` to `C:\HutaoSdk`.
+From the source repository root, build a local SDK distribution. `2.0.0-preview.1` is an example local package version. Substitute your distribution version. Copy the output at `src/Snap.Hutao.Extended.Plugin.SDK/artifacts/sdk/2.0.0-preview.1` to `C:\HutaoSdk`.
 ```powershell
-pwsh -File .\src\Snap.Hutao.Plugin.SDK\build\Build-Sdk.ps1 -Version 2.0.0-preview.1 -IncludePrototypeHost
+pwsh -File .\src\Snap.Hutao.Extended.Plugin.SDK\build\Build-Sdk.ps1 -Version 2.0.0-preview.1 -IncludePrototypeHost
 ```
 
-1. Open `nuget/Snap.Hutao.Plugin.SDK.<version>.nupkg` as a ZIP archive and extract the template ZIP files from `tools/VisualStudio/`.
-2. Copy `Snap.Hutao.Plugin.CSharp.zip`, `Snap.Hutao.Plugin.Cpp.zip`, or `Snap.Hutao.Plugin.CppModules.zip` to the Visual Studio user project templates location.
+1. Open `nuget/Snap.Hutao.Extended.Plugin.SDK.<version>.nupkg` as a ZIP archive and extract the template ZIP files from `tools/VisualStudio/`.
+2. Copy `Snap.Hutao.Extended.Plugin.CSharp.zip`, `Snap.Hutao.Extended.Plugin.Cpp.zip`, or `Snap.Hutao.Extended.Plugin.CppModules.zip` to the Visual Studio user project templates location.
 3. Restart Visual Studio, search for **Snap Hutao Plugin** in Create a new project, and choose C# Native AOT, C++/WinRT Headers, or C++/WinRT Modules.
 4. Set a stable `id`, name, author, and version in `manifest.template.json`.
 
 ### C#
 
-Add the local NuGet source for `Snap.Hutao.Plugin.SDK` and `Snap.Hutao.Plugin.Projection`. The template's NativeAot publish profile produces a native shared library. Run these commands from the template project directory.
+Add the local NuGet source for `Snap.Hutao.Extended.Plugin.SDK` and `Snap.Hutao.Extended.Plugin.Projection`. The template's NativeAot publish profile produces a native shared library. Run these commands from the template project directory.
 ```powershell
 dotnet nuget add source C:\HutaoSdk\nuget --name HutaoPluginSDK
 dotnet publish .\MyPlugin.csproj -c Release -p:Platform=x64 -p:PublishProfile=NativeAot -r win-x64
@@ -50,7 +50,7 @@ using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 using Microsoft.UI.Xaml;
 using Snap.Hutao.Plugin.Contracts;
-using Snap.Hutao.Plugin.SDK;
+using Snap.Hutao.Extended.Plugin.SDK;
 
 namespace Example.MyPlugin;
 
@@ -83,8 +83,8 @@ public sealed class MyPlugin : HutaoPlugin
 
 ## Source
 
-- [`templates/CSharpPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CSharpPlugin)
-- [`templates/CppPlugin`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/tree/dev/src/Snap.Hutao.Plugin.SDK/templates/CppPlugin)
+- [`templates/CSharpPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CSharpPlugin)
+- [`templates/CppPlugin`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/templates/CppPlugin)
 
 ## See also
 

@@ -13,9 +13,9 @@ The application calls DatabaseSchema.Upgrade before creating the EF context pool
 Regenerate after changes to migrations, entities, queries, or EF versions. The empty Schema design context reads existing migrations; create production migrations with a design environment containing the production model and full history snapshot. Preserve published migration IDs.
 
 ```powershell
-dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Debug -- .
-dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Debug -- . --check
-dotnet run --project src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema -c Debug -- . --verify
+dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema -c Debug -- .
+dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema -c Debug -- . --check
+dotnet run --project src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema -c Debug -- . --verify
 ./scripts/Generate-DatabaseAot.ps1
 ./scripts/Generate-DatabaseAot.ps1 -Check -Native
 ```
@@ -28,9 +28,9 @@ The upgrader obtains an immediate write transaction on a non-pooled connection, 
 
 ## Source
 
-- [`scripts/Generate-DatabaseAot.ps1`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/scripts/Generate-DatabaseAot.ps1)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Database.Schema)
-- [`src/Snap.Hutao.Remastered/Snap.Hutao.Database.Model`](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/blob/dev/src/Snap.Hutao.Remastered/Snap.Hutao.Database.Model)
+- [`scripts/Generate-DatabaseAot.ps1`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/scripts/Generate-DatabaseAot.ps1)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Schema)
+- [`src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Model`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended/Snap.Hutao.Extended.Database.Model)
 
 ## Original design and validation records
 

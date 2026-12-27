@@ -10,6 +10,8 @@ dir:
 
 # Open Source Development
 
+The Snap Hutao Extended source repositories are private. You need GitHub access to follow source links, clone a repository or submit changes.
+
 <Catalog />
 
 ## Plugin development (SDK 2.0)

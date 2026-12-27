@@ -11,6 +11,8 @@ description: 本页包含与 Snap Hutao 项目开发相关的公开文档目录�
 
 # 开源开发
 
+胡桃延续版的源码仓库为私有仓库。查看源码、克隆仓库或提交改动需要相应的 GitHub 访问权限。
+
 - [贡献指南](contribute)
 - [加入我们](join)
 - [平台要求](platform)
