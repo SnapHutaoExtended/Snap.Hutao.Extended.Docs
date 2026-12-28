@@ -11,7 +11,20 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Log Pembaruan
 
-## 2.1.11.0 Release <Badge text="Terbaru" type="tip" />
+## 2.1.11.1 Release <Badge text="Terbaru" type="tip" />
+
+Hotfix ini memperbaiki **kegagalan peluncuran game setelah mengaktifkan injeksi biasa** dan memulihkan deskripsi asli fitur injeksi.
+
+## 🔨 Perbaikan Bug
+
+- **【🔨Perbaikan】** Memperbaiki pengecualian marshalling pada klien Native AOT saat memverifikasi tanda tangan Authenticode plugin injeksi yang mencegah proses game dimulai.
+- **【🔨Perbaikan】** Memulihkan deskripsi asli fitur injeksi. Otorisasi server, verifikasi unduhan, pemeriksaan tanda tangan, dan pembersihan cache terjadwal tidak berubah.
+
+## Catatan Penggunaan
+
+Perbarui langsung dari 2.1.11.0 tanpa menghapus atau memigrasikan `Userdata.db`. Injeksi biasa tetap memerlukan akun Hu Tao Cloud yang masuk dan otorisasi server yang valid. Embedded Yae tetap independen.
+
+## 2.1.11.0 Release
 
 Pembaruan ini memulihkan **injeksi game biasa dengan otorisasi server waktu nyata**. Fitur ini nonaktif secara default dan memerlukan akun Hu Tao Cloud yang terdaftar serta masuk dengan persetujuan server. Embedded Yae tetap memakai persetujuan terpisah.
 

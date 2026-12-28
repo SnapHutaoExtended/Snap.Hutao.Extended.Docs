@@ -1,5 +1,5 @@
 ---
-description: "Pembaruan ini memulihkan injeksi game biasa dengan otorisasi server waktu nyata. Fitur ini nonaktif secara default dan memerlukan akun Hu Tao Cloud yang terdaftar serta masuk dengan persetujuan server."
+description: "Hotfix ini memperbaiki kegagalan peluncuran game setelah mengaktifkan injeksi biasa dan memulihkan deskripsi asli fitur injeksi."
 comment: false
 externalLinkIcon: false
 index: false
@@ -16,19 +16,18 @@ backToTop: false
 pageInfo: false
 ---
 
-# 2.1.11.0 Release
+# 2.1.11.1 Release
 
-Pembaruan ini memulihkan **injeksi game biasa dengan otorisasi server waktu nyata**. Fitur ini nonaktif secara default dan memerlukan akun Hu Tao Cloud yang terdaftar serta masuk dengan persetujuan server. Embedded Yae tetap memakai persetujuan terpisah.
+Hotfix ini memperbaiki **kegagalan peluncuran game setelah mengaktifkan injeksi biasa** dan memulihkan deskripsi asli fitur injeksi.
 
-## 🎉 Fitur Baru
+## 🔨 Perbaikan Bug
 
-- **【🎉Baru】** Injeksi game biasa nonaktif secara default. Sebelum setiap peluncuran, klien menanyakan server secara waktu nyata dan mengunduh berkas injeksi hanya jika injeksi diaktifkan secara global atau untuk perangkat ini. Saat offline, keluar akun, tidak berwenang, atau server tidak dapat dijangkau, game dimulai secara normal.
-- **【🎉Baru】** Server mendukung mode nonaktif global, aktif global, dan daftar putih perangkat. Otorisasi terikat pada akun Hu Tao Cloud dan perangkat. Status serta unduhan memerlukan kredensial yang valid, dan perubahan berlaku segera.
-- **【🎉Baru】** Klien hanya memuat plugin injeksi dengan tanda tangan Authenticode valid dari sertifikat tepercaya dan memverifikasi hash artefak server serta lisensi jangka pendek. Berkas injeksi memakai cache khusus yang dibersihkan otomatis sepuluh menit setelah startup klien selesai.
+- **【🔨Perbaikan】** Memperbaiki pengecualian marshalling pada klien Native AOT saat memverifikasi tanda tangan Authenticode plugin injeksi yang mencegah proses game dimulai.
+- **【🔨Perbaikan】** Memulihkan deskripsi asli fitur injeksi. Otorisasi server, verifikasi unduhan, pemeriksaan tanda tangan, dan pembersihan cache terjadwal tidak berubah.
 
 ## Catatan Penggunaan
 
-Dari 2.1.10.0, gunakan Periksa pembaruan tanpa menghapus atau memigrasikan `Userdata.db`. Sakelar injeksi hanya tersedia selama otorisasi server valid; pengaturan lama tidak melewati pemeriksaan waktu nyata. Peluncuran normal dan Embedded Yae tetap independen.
+Perbarui langsung dari 2.1.11.0 tanpa menghapus atau memigrasikan `Userdata.db`. Injeksi biasa tetap memerlukan akun Hu Tao Cloud yang masuk dan otorisasi server yang valid. Embedded Yae tetap independen.
 
 [Catatan Perubahan Lengkap](/id/statements/update-log)
 

@@ -10,7 +10,20 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # 更新日志
 
-## 2.1.11.0 Release <Badge text="最新版" type="tip" />
+## 2.1.11.1 Release <Badge text="最新版" type="tip" />
+
+本次热修复解决**开启普通注入后游戏启动异常**的问题，并恢复注入选项的原始说明。
+
+## 🔨 问题修复
+
+- **【🔨修复】** 修复 Native AOT 客户端校验注入插件 Authenticode 签名时触发封送异常、导致游戏进程未能启动的问题。
+- **【🔨修复】** 将注入功能的说明恢复为原始文案；服务器授权、下载校验、签名检查与定时清理规则保持不变。
+
+## 使用提示
+
+从 2.1.11.0 可直接检查更新，无需卸载或迁移 `Userdata.db`。普通注入仍需已登录的胡桃云账号和有效的服务器授权，Embedded Yae 保持独立。
+
+## 2.1.11.0 Release
 
 本次更新恢复了**受服务器实时授权的普通游戏注入**。该功能默认关闭，只有已注册并登录的胡桃云账号在获得服务器允许后才能使用；Embedded Yae 继续保持独立授权。
 

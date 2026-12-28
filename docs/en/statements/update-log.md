@@ -11,7 +11,20 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Update Logs
 
-## 2.1.11.0 Release <Badge text="Latest" type="tip" />
+## 2.1.11.1 Release <Badge text="Latest" type="tip" />
+
+This hotfix resolves a **game launch failure after enabling ordinary injection** and restores the original injection description.
+
+## 🔨 Bug Fixes
+
+- **【🔨Fix】** Fixed a marshalling exception in Native AOT clients while verifying the injection plugin Authenticode signature, which prevented the game process from starting.
+- **【🔨Fix】** Restored the original injection feature description. Server authorization, download verification, signature checks and scheduled cache cleanup are unchanged.
+
+## Usage Notes
+
+Update directly from 2.1.11.0. You can keep your installation and `Userdata.db`. Ordinary injection still needs a signed-in Hu Tao Cloud account and valid server authorization. Embedded Yae remains independent.
+
+## 2.1.11.0 Release
 
 This update restores **ordinary game injection under real-time server authorization**. The feature is off by default and requires a registered, signed-in Hu Tao Cloud account with server approval. Embedded Yae keeps its separate consent.
 
