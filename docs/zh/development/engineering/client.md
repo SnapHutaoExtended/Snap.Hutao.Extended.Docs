@@ -23,7 +23,7 @@ pageClass: engineering-handbook
 | 深境螺旋、幻想真境剧诗、幽境危战 | `Service/SpiralAbyss/`、`Service/RoleCombat/`、`Service/HardChallenge/` 及对应的 `ViewModel/`                                   | 区分个人战绩、官方数据和胡桃云统计。核对本期与上期、空结果、周期切换、提交确认和失败反馈。幽境危战另核对单人、联机和难度。                                 |
 | 百科、攻略与图片                 | `ViewModel/Wiki/`、`Service/Metadata/`、`Service/StaticResource/`、`Web/Hutao/Strategy/`                                        | 按语言验证角色、武器和怪物元数据。检查攻略跳转、无直达链接时的处理和资源解码。                                                                             |
 | 外观与在线背景                   | `Service/BackgroundImage/`、`Web/Hutao/Wallpaper/`                                                                              | 分别验证必应、官方启动器、胡桃每日一图。前两项优先向图片提供方请求，胡桃每日一图使用兼容接口。覆盖取消、网络失败、损坏文件和没有系统 WebP 扩展的 Windows。 |
-| 启动、游戏管理与悬浮窗           | `ViewModel/Game/`、`Service/Game/`、`ViewModel/Overlay/`                                                                        | 核对检测、普通启动、启动参数、恢复启动、关闭、游戏路径和地区转换。2.1.10.0 起普通注入强制停用。                                                            |
+| 启动、游戏管理与悬浮窗           | `ViewModel/Game/`、`Service/Game/`、`ViewModel/Overlay/`                                                                        | 核对检测、普通启动、启动参数、恢复启动、关闭、游戏路径和地区转换。普通注入默认关闭，开启后实时查询服务器授权、下载并验证租约与插件签名；离线、未登录或拒绝时降级普通启动。                                                            |
 | 公告、反馈、更新与崩溃摘要       | `Service/Announcement/`、`ViewModel/Feedback/`、`Service/Update/`、`Core/Logging/CrashSummary*.cs`                              | 检查公告语言与版本筛选、更新确认、反馈脱敏。崩溃摘要默认关闭，开启后仅发送约定字段，关闭后清空待发摘要。                                                   |
 | 插件中心、SDK 与账户洞察         | `Service/Plugin/`、`ViewModel/Plugin/`、仓库的 `src/Snap.Hutao.Extended.Plugin.SDK/`、`Service/AccountInsights/`、`Service/AI/` | 插件涉及用户信任、WinRT ABI 和启停生命周期。账户洞察单独验收模型配置、发往模型的数据范围、会话保存与取消，使用本地测试数据和测试服务。                     |
 
@@ -51,7 +51,7 @@ pageClass: engineering-handbook
 
 ## Embedded Yae 与普通启动
 
-普通启动和恢复启动独立于 Embedded Yae。保留 2.1.10.0 的本地停用约束，验证既有设置、离线启动和悬浮窗入口。服务端提供只读停用声明，普通启动无需请求该声明。
+普通启动和恢复启动独立于 Embedded Yae。普通注入以服务器实时授权为准，未开启本地开关时不请求授权；开启后遇到离线、未登录、无权限或产物校验失败均按普通启动处理。注入缓存位于独立目录，应用初始化完成后十分钟开始清理。旧版只读停用声明仅作兼容保留。
 
 Embedded Yae 的授权、版本匹配、采集结果解析和档案写入分别验收。出现异常时，记录客户端构建、游戏版本和地区、API 配置请求状态、发布包中依赖的版本、界面错误以及数据是否写入。游戏版本更新后先用已知正确的样本检查支持范围。客户端项目通过中央包管理维护随包依赖，打包脚本核对实际发布目录。
 

@@ -133,7 +133,7 @@ Custom launch allows you to conveniently run programs external to Snap Hutao Rem
 
 ## Game launch restrictions {#extended-launch}
 
-Version 2.1.10.0 disables game injection regardless of earlier settings. Standard game launch and the separate Embedded Yae consent flow remain available.
+Ordinary game injection is off by default and requires a registered, signed-in Hu Tao Cloud account. Before it can be enabled, the client asks the server whether injection is enabled globally or for this machine. When offline, unable to reach the server, or no longer authorized, injection is skipped and the game launches normally. Injection files are downloaded only from authenticated server endpoints, verified for signature and hash, and removed from a dedicated cache after a delay following each client startup. Standard launch and the separate Embedded Yae consent flow remain available.
 
 ## Inter-Process Linking
 
