@@ -1,5 +1,5 @@
 ---
-description: "This update restores Hutao Passport, cloud statistics and online backgrounds and adds Stygian Onslaught statistics. Game injection is disabled. Embedded Yae remains available separately."
+description: "This update restores ordinary game injection under real-time server authorization. It is off by default and requires a registered, signed-in Hu Tao Cloud account with server approval."
 comment: false
 externalLinkIcon: false
 index: false
@@ -16,30 +16,19 @@ backToTop: false
 pageInfo: false
 ---
 
-# 2.1.10.0 Release
+# 2.1.11.0 Release
 
-This update restores **Hutao Passport, cloud statistics and online backgrounds** and adds Stygian Onslaught statistics. Game injection is disabled. Embedded Yae remains available separately.
+This update restores **ordinary game injection under real-time server authorization**. The feature is off by default and requires a registered, signed-in Hu Tao Cloud account with server approval. Embedded Yae keeps its separate consent.
 
 ## 🎉 New Features
 
-- **【🎉New】** Stygian Onslaught now has a Hutao Cloud tab alongside the official popularity rankings. Compare character usage, clears by difficulty, and average and fastest times across the current and previous periods in solo or co-op mode. Submissions require confirmation. Each account counts once per mode and period.
-- **【🎉New】** Share crash summaries in Settings is off by default. If enabled, the next launch sends the app version, Windows major version and error category to Hutao Cloud. Turning it off clears the pending summary.
-
-## ✨ Improvements
-
-- **【✨Improved】** Imaginarium Theater now shows sample sizes and character statistics for both periods. Global Wish statistics distinguish an empty sample from a loading error and offer a retry.
-- **【✨Improved】** The client requests launcher artwork and Bing's daily image directly from their providers first. Hutao Daily and the wallpaper endpoints used by older versions remain available.
-- **【✨Improved】** Maintainers can preview, publish, edit and withdraw announcements for specific languages and client versions in the Hutao Cloud dashboard.
-
-## 🔨 Bug Fixes
-
-- **【🔨Fix】** Fixed verification email failures during Hutao Passport registration and password resets. The client now reports delivery errors.
-- **【🔨Fix】** Fixed missing Spiral Abyss statistics after a reset, duplicate submissions affecting rankings, and skipped banners and samples in global Wish statistics.
-- **【🔨Fix】** Restored character guide links. When a direct link is unavailable, the client opens a search for the character on the official community site.
+- **【🎉New】** Ordinary game injection is off by default. Before each launch the client asks the server in real time and downloads injection files only when injection is enabled globally or for this machine. When offline, signed out, unauthorized or unable to reach the server, the game starts normally.
+- **【🎉New】** The server supports globally disabled, globally enabled and selected-machine allowlist modes. Authorization is tied to the Hu Tao Cloud account and device. Status and download endpoints require valid credentials, and changes apply immediately.
+- **【🎉New】** The client loads only injection plugins with a valid Authenticode signature from a trusted certificate and verifies the server artifact hash and short-lived lease. Injection files use a dedicated cache that is cleaned automatically ten minutes after client startup completes.
 
 ## Usage Notes
 
-Use Check for updates to upgrade from 2.1.9.0. You can keep your installation and `Userdata.db`. Version 2.1.10.0 disables game injection even if an earlier setting enabled it. Normal game launch and Embedded Yae remain available.
+Use Check for updates to upgrade from 2.1.10.0. You can keep your installation and `Userdata.db`. The injection switch is available only while server authorization is valid; earlier settings do not bypass the live check. Normal launch and Embedded Yae remain independent.
 
 [Full Changelog](/en/statements/update-log)
 

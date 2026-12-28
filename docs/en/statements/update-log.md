@@ -11,7 +11,21 @@ banner: https://opengraph.snapgenshin.cn/generate?url=https://hut.ao/en/statemen
 
 # Update Logs
 
-## 2.1.10.0 Release <Badge text="Latest" type="tip" />
+## 2.1.11.0 Release <Badge text="Latest" type="tip" />
+
+This update restores **ordinary game injection under real-time server authorization**. The feature is off by default and requires a registered, signed-in Hu Tao Cloud account with server approval. Embedded Yae keeps its separate consent.
+
+## 🎉 New Features
+
+- **【🎉New】** Ordinary game injection is off by default. Before each launch the client asks the server in real time and downloads injection files only when injection is enabled globally or for this machine. When offline, signed out, unauthorized or unable to reach the server, the game starts normally.
+- **【🎉New】** The server supports globally disabled, globally enabled and selected-machine allowlist modes. Authorization is tied to the Hu Tao Cloud account and device. Status and download endpoints require valid credentials, and changes apply immediately.
+- **【🎉New】** The client loads only injection plugins with a valid Authenticode signature from a trusted certificate and verifies the server artifact hash and short-lived lease. Injection files use a dedicated cache that is cleaned automatically ten minutes after client startup completes.
+
+## Usage Notes
+
+Use Check for updates to upgrade from 2.1.10.0. You can keep your installation and `Userdata.db`. The injection switch is available only while server authorization is valid; earlier settings do not bypass the live check. Normal launch and Embedded Yae remain independent.
+
+## 2.1.10.0 Release
 
 This update restores **Hutao Passport, cloud statistics and online backgrounds** and adds Stygian Onslaught statistics. Game injection is disabled. Embedded Yae remains available separately.
 

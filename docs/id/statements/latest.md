@@ -1,5 +1,5 @@
 ---
-description: "Pembaruan ini memulihkan Hutao Passport, statistik cloud dan latar daring serta menambahkan statistik Stygian Onslaught. Injeksi game dinonaktifkan. Embedded Yae tetap dapat digunakan secara terpisah."
+description: "Pembaruan ini memulihkan injeksi game biasa dengan otorisasi server waktu nyata. Fitur ini nonaktif secara default dan memerlukan akun Hu Tao Cloud yang terdaftar serta masuk dengan persetujuan server."
 comment: false
 externalLinkIcon: false
 index: false
@@ -16,30 +16,19 @@ backToTop: false
 pageInfo: false
 ---
 
-# 2.1.10.0 Release
+# 2.1.11.0 Release
 
-Pembaruan ini memulihkan **Hutao Passport, statistik cloud dan latar daring** serta menambahkan statistik Stygian Onslaught. Injeksi game dinonaktifkan. Embedded Yae tetap dapat digunakan secara terpisah.
+Pembaruan ini memulihkan **injeksi game biasa dengan otorisasi server waktu nyata**. Fitur ini nonaktif secara default dan memerlukan akun Hu Tao Cloud yang terdaftar serta masuk dengan persetujuan server. Embedded Yae tetap memakai persetujuan terpisah.
 
 ## 🎉 Fitur Baru
 
-- **【🎉Baru】** Stygian Onslaught kini menampilkan statistik Hutao Cloud di samping peringkat resmi. Bandingkan penggunaan karakter, jumlah pemain yang berhasil di tiap tingkat kesulitan, serta waktu rata-rata dan tercepat pada periode ini dan sebelumnya dalam mode solo atau co-op. Pengiriman memerlukan konfirmasi. Tiap akun dihitung sekali per mode per periode.
-- **【🎉Baru】** Pilihan berbagi ringkasan crash di Pengaturan nonaktif secara bawaan. Jika diaktifkan, aplikasi mengirim versi aplikasi, versi utama Windows, dan kategori kesalahan ke Hutao Cloud saat dibuka kembali. Menonaktifkannya menghapus ringkasan yang menunggu untuk dikirim.
-
-## ✨ Peningkatan
-
-- **【✨Peningkatan】** Imaginarium Theater kini menampilkan jumlah sampel dan statistik karakter untuk dua periode. Statistik Permohonan global memberi tahu jika sampel kosong dan dapat dimuat ulang jika ada kesalahan.
-- **【✨Peningkatan】** Gambar peluncur resmi dan gambar harian Bing diambil langsung dari penyedia terlebih dahulu. Gambar harian Hutao dan API latar versi lama tetap tersedia.
-- **【✨Peningkatan】** Pengelola dapat mempratinjau, menerbitkan, mengedit dan menarik pengumuman untuk bahasa dan versi tertentu di dasbor Hutao Cloud.
-
-## 🔨 Perbaikan Masalah
-
-- **【🔨Perbaikan】** Memperbaiki kegagalan pengiriman email verifikasi saat mendaftar atau mengatur ulang kata sandi Hutao Passport. Aplikasi memberi tahu jika pengiriman gagal.
-- **【🔨Perbaikan】** Memperbaiki statistik Spiral Abyss yang hilang setelah pergantian periode, pengiriman ganda yang memengaruhi peringkat, serta banner dan sampel yang terlewat dalam statistik Permohonan global.
-- **【🔨Perbaikan】** Memperbaiki tautan panduan karakter. Jika tautan langsung tidak tersedia, aplikasi membuka pencarian karakter di komunitas resmi.
+- **【🎉Baru】** Injeksi game biasa nonaktif secara default. Sebelum setiap peluncuran, klien menanyakan server secara waktu nyata dan mengunduh berkas injeksi hanya jika injeksi diaktifkan secara global atau untuk perangkat ini. Saat offline, keluar akun, tidak berwenang, atau server tidak dapat dijangkau, game dimulai secara normal.
+- **【🎉Baru】** Server mendukung mode nonaktif global, aktif global, dan daftar putih perangkat. Otorisasi terikat pada akun Hu Tao Cloud dan perangkat. Status serta unduhan memerlukan kredensial yang valid, dan perubahan berlaku segera.
+- **【🎉Baru】** Klien hanya memuat plugin injeksi dengan tanda tangan Authenticode valid dari sertifikat tepercaya dan memverifikasi hash artefak server serta lisensi jangka pendek. Berkas injeksi memakai cache khusus yang dibersihkan otomatis sepuluh menit setelah startup klien selesai.
 
 ## Catatan Penggunaan
 
-Gunakan pemeriksaan pembaruan dari versi 2.1.9.0. Anda dapat mempertahankan instalasi dan `Userdata.db`. Versi 2.1.10.0 menonaktifkan injeksi game meski sebelumnya diaktifkan. Peluncuran biasa dan Embedded Yae tetap tersedia.
+Dari 2.1.10.0, gunakan Periksa pembaruan tanpa menghapus atau memigrasikan `Userdata.db`. Sakelar injeksi hanya tersedia selama otorisasi server valid; pengaturan lama tidak melewati pemeriksaan waktu nyata. Peluncuran normal dan Embedded Yae tetap independen.
 
 [Catatan Perubahan Lengkap](/id/statements/update-log)
 
