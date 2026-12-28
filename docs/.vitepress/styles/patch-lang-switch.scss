@@ -17,3 +17,10 @@ html[data-theme="dark"] {
     background: var(--bg-color);
   }
 }
+
+// 工程手册当前仅提供简体中文版，避免在该手册内显示缺失的翻译入口。
+.engineering-handbook .VPNavBarTranslations,
+.engineering-handbook .VPNavBarExtra .translations,
+.engineering-handbook .VPNavScreenTranslations {
+  display: none;
+}

@@ -32,4 +32,5 @@ description: "胡桃延续版开发文档与源码入口。"
 
 ## 维护者指南
 
+- [工程手册](./engineering/index.md)
 - [维护者指南](./maintainers/index.md)

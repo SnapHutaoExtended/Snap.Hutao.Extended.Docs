@@ -5,6 +5,8 @@ order: 30
 
 # 维护者指南
 
+跨仓开发、功能分工、Agent 协作、验收与运维见[工程手册](../engineering/index.md)。
+
 - [构建与发布应用](./aot-readiness.md)
 - [发布渠道与应用更新](./appinstaller-release.md)
 - [将图片快照加入安装包](./bundled-images.md)

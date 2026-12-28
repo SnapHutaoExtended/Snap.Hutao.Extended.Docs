@@ -76,6 +76,40 @@ export const catalogTrees = {
           "title": "技术栈与特别感谢",
           "path": "zh/development/credits"
         },
+        "engineering": {
+          "title": "工程手册",
+          "path": "zh/development/engineering",
+          "children": {
+            "client": {
+              "title": "Windows 客户端开发与维护",
+              "path": "zh/development/engineering/client"
+            },
+            "collaboration": {
+              "title": "开发与 Agent 协作规范",
+              "path": "zh/development/engineering/collaboration"
+            },
+            "delivery": {
+              "title": "部署、资源与发行维护",
+              "path": "zh/development/engineering/delivery"
+            },
+            "index": {
+              "title": "工程手册",
+              "path": "zh/development/engineering"
+            },
+            "operations": {
+              "title": "运行维护与故障处理",
+              "path": "zh/development/engineering/operations"
+            },
+            "quality": {
+              "title": "质量与验收规范",
+              "path": "zh/development/engineering/quality"
+            },
+            "services": {
+              "title": "云服务与公共 API",
+              "path": "zh/development/engineering/services"
+            }
+          }
+        },
         "index": {
           "title": "开源开发",
           "path": "zh/development"

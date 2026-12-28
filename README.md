@@ -8,6 +8,10 @@ Edit the relevant Markdown in `docs/<locale>/` and open a pull request against `
 
 The site builds on [Snap Hutao Remastered Docs](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Docs/tree/df20605668a2c3f9e89074eba45ef3bff2029775). Upstream terms, privacy notices and attribution are preserved. See the [license](LICENSE).
 
+## Engineering handbook
+
+The [engineering handbook in Simplified Chinese](docs/zh/development/engineering/index.md) covers the organization’s projects, agent coordination, validation, releases and maintenance.
+
 ## Windows downloads
 
 The download page reads the [installation feed](https://static-hutao.dakang233.com/patch/installer.json) from R2. The [GitHub Releases link](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended.Static/releases/latest) also works while the feed is unavailable. When publishing a mirrored build, update the release tag, signed installer filename and SHA-256 in `docs/.vitepress/theme/components/DownloadPage.vue` after comparing the two published files. The direct mirror button appears only for the matching file.

@@ -31,4 +31,6 @@ comment: false
 
 ## 反馈与修改
 
+跨仓库开发、Agent 分工及各项目维护说明见[工程手册](./engineering/index.md)。
+
 在对应源码仓库的 Issues 中查找已有问题，或向该仓库的 `main` 分支提交拉取请求。修正文档时请修改 Docs 中对应语言的 Markdown。安装和运行问题请先阅读[反馈指南](/zh/statements/bug-report)，公开附件前请移除个人信息和登录凭据。
