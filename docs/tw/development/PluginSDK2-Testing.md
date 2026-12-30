@@ -26,6 +26,13 @@ pwsh -File .\build\Pack-Samples.ps1 -Configuration Debug
 | Disable / uninstall | 貢獻消失；重新啟用恢復；解除安裝保留使用者資料。 |
 | Update / rollback | 相同 ID 高版本暫存、重啟套用、啟用；測試失敗復原與雜湊驗證。 |
 | Game path | 測試主機回傳 fixture；正式主機回傳實際路徑或空字串。 |
+| Game libraries | PrototypeHost 不會載入遊戲附加程式庫；須在符合一般注入授權條件的正式主機中，驗證宣告的程式庫確實載入及其遊戲內行為。 |
+
+### PrototypeHost 的邊界
+
+PrototypeHost 用於快速驗證主機處理程序內的 SDK 2 合約、檢視與生命週期，不會執行一般遊戲注入，也沒有 `gameLibraries` 的啟動與載入流程。涉及遊戲附加程式庫的外掛程式，須在正式 Snap.Hutao.Extended 中驗證，且外掛程式授權、Island 與資訊清單中的附加程式庫都必須通過驗證。
+
+PrototypeHost 以主機版本 `1.0.0` 啟用測試套件。若正式外掛程式套件宣告了更高的 `minHostVersion`，會被此測試主機的版本檢查擋下；這是 PrototypeHost 的限制，不應因此降低正式套件的相容性要求。需要完整主機服務時，請使用對應版本的正式應用程式進行測試。
 
 
 ## 範例

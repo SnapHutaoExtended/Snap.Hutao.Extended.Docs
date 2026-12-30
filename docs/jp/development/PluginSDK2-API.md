@@ -324,6 +324,8 @@ UI スレッドで `CaptureDispatcher()`（C++ は `context.Dispatcher()`）を�
 
 プラグインはホスト プロセスの権限でネイティブ コードを実行します。機能宣言は SDK サービスの認可に、ダイジェストは整合性検証に使用されます。信頼できる発行元のパッケージを使用してください。`PackageDirectory` からリソースを読み、`DataDirectory` に永続データを保存します。
 
+`IPluginContext` は、プラグインに任意のゲーム プロセスへ注入するための API を公開しません。ゲーム内のネイティブ拡張はマニフェストの `gameLibraries` と `game-libraries` で宣言し、正式ホストが通常注入のリアルタイム認可を通過した後に読み込みます。PrototypeHost はゲーム注入を実行せず、ゲーム追加ライブラリも読み込みません。詳しくは[プラグインのアーキテクチャ](./PluginSDK2-Architecture.md)と[プラグイン パッケージ形式](./PluginSDK2-Packages.md)を参照してください。
+
 ## ソース コード
 
 - [`contracts/HutaoPlugin.idl`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/contracts/HutaoPlugin.idl)

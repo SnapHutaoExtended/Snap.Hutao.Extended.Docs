@@ -26,7 +26,13 @@ Jalankan kasus berikut untuk CSharpAot, CppCore, dan CppCompiled. Terbitkan Prot
 | Disable / uninstall | Kontribusi hilang, kembali saat aktif ulang; penghapusan mempertahankan data. |
 | Update / rollback | Stage versi lebih tinggi dengan ID sama, restart, terapkan, aktifkan; uji rollback dan digest. |
 | Game path | PrototypeHost mengembalikan fixture; aplikasi mengembalikan path nyata atau string kosong. |
+| Game libraries | PrototypeHost tidak memuat pustaka ekstensi game; verifikasi pemuatan pustaka yang dideklarasikan dan perilakunya di dalam game pada host resmi yang memenuhi syarat otorisasi injeksi biasa. |
 
+### Batas PrototypeHost
+
+PrototypeHost digunakan untuk memverifikasi secara cepat kontrak SDK 2, tampilan, dan siklus hidup di dalam proses host; host ini tidak menjalankan injeksi game biasa dan tidak memiliki rantai peluncuran maupun pemuatan `gameLibraries`. Plugin yang melibatkan pustaka ekstensi game perlu diverifikasi di Snap Hutao Extended resmi, dan otorisasi plugin, Island, serta pustaka tambahan dalam manifes harus seluruhnya lolos verifikasi.
+
+PrototypeHost mengaktifkan paket uji dengan versi host `1.0.0`. Plugin resmi yang mendeklarasikan `minHostVersion` lebih tinggi akan ditolak oleh pemeriksaan versi host uji tersebut. Ini merupakan keterbatasan PrototypeHost, bukan alasan untuk menurunkan persyaratan kompatibilitas paket resmi. Saat membutuhkan layanan host secara lengkap, ujilah menggunakan aplikasi resmi dengan versi yang sesuai.
 
 ## Contoh
 

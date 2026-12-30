@@ -32,6 +32,16 @@ Host → HutaoPluginCreate → IHutaoPlugin → IPluginContext
 
 生命周期由宿主的 UI STA（单线程单元）调用。`OnLoad` 成功后可执行 `OnInstall`，随后调用 `OnEnable`。禁用时宿主撤销贡献；DLL 映射保留到进程退出。卸载已禁用包时直接移除包文件。视图工厂按导航请求创建 UI，离开视图时宿主调用 `OnClosing`，然后移除控件树。
 
+## 游戏附加库与加载边界
+
+插件本体是在 Snap.Hutao.Extended 进程内执行的原生 DLL，由宿主直接调用 `HutaoPluginCreate` 和生命周期方法。`IPluginContext` 面向宿主进程内的功能与 UI；游戏内原生扩展通过清单声明的 `gameLibraries` 单独交付，不经过 `OnEnable` 直接加载进游戏。
+
+需要在游戏进程内运行的附加库放在包内顶层 `inject/*.dll`，数量为 1–16，并在清单中同时声明 `game-libraries` 能力和 `gameLibraries` 列表。路径必须唯一且显式声明；打包和安装验证会检查这些文件属于清单、为原生 x64 DLL 且哈希一致，运行时不会扫描目录加入未声明文件。
+
+宿主只在已批准、已启用且活动的插件会话中贡献声明的附加库。实际加载仅发生在用户通过胡桃启动游戏、启用本地普通注入并得到服务器实时授权之后：宿主先验证注入租约、下载并校验产物，加载经 Authenticode 签名的 Island，再在恢复游戏主线程前加载这些游戏附加库。普通启动、离线、未登录、服务器策略未允许当前账号或设备、游戏版本没有对应产物、协议过期、授权被撤销或产物校验失败时，游戏按普通方式运行，附加库不会被加载。
+
+PrototypeHost 只验证宿主进程内的 ABI、页面和生命周期，不执行普通游戏注入，也不加载 `gameLibraries`。携带游戏附加库的插件需要在满足上述授权条件的正式宿主中验收。
+
 ## 说明
 
 在 UI 线程获取 `CaptureDispatcher()`（C++ 为 `context.Dispatcher()`），将调度器保存到后台任务。后台处理普通数据，通过 `InvokeAsync` 在 UI 上运行回调。C# WinUI 异步事件使用 `RunOnUiAsync` 建立插件运行时的同步上下文；该方法要求从 UI 线程进入。宿主和 Native AOT 插件各自拥有托管运行时，同步上下文也各自独立。

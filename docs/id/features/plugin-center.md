@@ -1,90 +1,95 @@
 ---
 headerDepth: 2
-category: [功能, 教程]
+category: [Fitur, Tutorial]
 order: 5
-tag: [插件, 扩展, 插件中心]
+tag: [plugin, ekstensi, pusat plugin]
 comment: false
-description: 胡桃工具箱的插件中心支持安装和管理第三方插件，通过插件系统扩展工具箱功能，包括插件安装、启用、禁用、设置管理以及游戏内 DLL 注入。
+description: Pusat Plugin Snap Hutao mendukung pemasangan dan pengelolaan plugin pihak ketiga untuk memperluas fungsi Snap Hutao melalui sistem plugin, termasuk pemasangan plugin, pengaktifan, penonaktifan, pengelolaan pengaturan, serta injeksi DLL dalam game.
 ---
 
-# 插件中心
+# Pusat Plugin
 
-插件中心是 Snap Hutao 提供的可扩展插件系统，允许用户安装和管理第三方插件，从而灵活扩展胡桃工具箱的功能。
-所有已安装的插件将在程序启动时自动加载，用户可在插件中心页面统一管理。
+Pusat Plugin adalah sistem plugin yang dapat diperluas dari Snap Hutao Extended. Sistem ini memungkinkan pengguna memasang dan mengelola plugin native SDK 2 untuk memperluas fungsi Snap Hutao secara fleksibel.
+Saat aplikasi dimulai, plugin yang telah lolos konfirmasi kepercayaan dan berstatus aktif akan dijalankan secara otomatis; pengguna dapat mengelolanya secara terpusat di halaman Pusat Plugin.
 
-## 安装插件
+## Memasang plugin
 
-![插件中心](/images/202608/plugin-center.webp)
+![Pusat Plugin](/images/202608/plugin-center.webp)
 
-::: tip 插件格式
-胡桃工具箱的插件文件以 `.hutao` 为扩展名，实际为包含插件清单、程序集和可选资源文件的 ZIP 压缩包。
+::: tip Format plugin
+Berkas plugin Snap Hutao berekstensi `.hutao`; isinya sebenarnya arsip ZIP yang memuat `manifest.json` di direktori akar, entri native x64, sumber daya opsional, serta daftar SHA-256 berkas. Paket lama SDK 1.x tidak didukung oleh Pusat Plugin saat ini dan perlu dibangun ulang menggunakan templat SDK 2.
 :::
 
-1. 打开胡桃工具箱，进入左侧导航栏的**插件中心**页面
-2. 点击工具栏上的**安装插件**按钮
-3. 在文件选择器中选择一个 `.hutao` 插件文件
-4. 程序将自动解压并验证插件包中的 `manifest.json`，确认无误后完成安装
-5. 安装成功后，插件将出现在插件列表中
+1. Buka Snap Hutao, lalu buka halaman **Pusat Plugin** di bilah navigasi kiri.
+2. Klik tombol **Pasang Plugin** di bilah alat.
+3. Pilih berkas plugin `.hutao` di pemilih berkas.
+4. Aplikasi akan memverifikasi manifes, digest berkas, dan entri native, lalu menampilkan ID plugin, versi, SHA-256, kemampuan yang diminta, serta daftar pustaka ekstensi game yang dideklarasikan. Setelah Anda mengonfirmasi kepercayaan, pemasangan selesai.
+5. Setelah pemasangan berhasil, plugin akan muncul dalam daftar plugin; paket dengan ekstensi `.hutao` akan diaktifkan setelah konfirmasi kepercayaan.
 
-## 管理插件
+## Mengelola plugin
 
-插件中心页面以卡片形式展示所有已安装的插件，每张卡片包含以下信息：
+Halaman Pusat Plugin menampilkan semua plugin terpasang dalam bentuk kartu. Setiap kartu memuat informasi berikut:
 
-- **插件图标**：由插件包内的 `icon.png` 提供，若无图标则显示默认图标
-- **插件名称与描述**：来自插件清单中的 `name` 和 `description` 字段
-- **版本号**：展示插件的当前版本
-- **作者信息**：显示插件的作者列表
-- **状态标识**：以彩色标签展示插件当前处于**已启用**或**已禁用**状态
+- **Ikon plugin**: Disediakan oleh ikon yang ditunjuk `iconPath` dalam manifes paket plugin; jika tidak ada ikon, ikon bawaan akan ditampilkan.
+- **Nama dan deskripsi plugin**: Berasal dari bidang `name` dan `description` dalam manifes plugin.
+- **Nomor versi**: Menampilkan versi plugin saat ini.
+- **Informasi penulis**: Menampilkan daftar penulis plugin.
+- **Penanda status**: Menampilkan status plugin saat ini, **diaktifkan** atau **dinonaktifkan**, dengan label berwarna.
 
-### 启用与禁用插件
+### Mengaktifkan dan menonaktifkan plugin
 
-- 点击插件卡片上的**启用**按钮可激活插件，程序将调用插件的 `OnEnable()` 生命周期方法
-- 点击**禁用**按钮可停用插件，程序将调用插件的 `OnDisable()` 方法并释放相关资源
-- 启用/禁用的状态切换同时会重命名插件文件扩展名（`.hutao` ↔ `.hutaodisabled`）
+- Klik tombol **Aktifkan** pada kartu plugin untuk mengaktifkan plugin; aplikasi akan memanggil metode siklus hidup `OnEnable()` milik plugin.
+- Klik tombol **Nonaktifkan** untuk menonaktifkan plugin; aplikasi akan memanggil metode `OnDisable()` milik plugin serta melepaskan kontribusi, langganan, dan sumber daya sesi.
+- Peralihan status aktif/nonaktif juga mengubah ekstensi berkas plugin (`.hutao` ↔ `.hutaodisabled`).
+- Jangan mengubah ruang kerja plugin selama plugin aktif; saat plugin diaktifkan kembali setelah dinonaktifkan, host akan memverifikasi ulang hash paket yang telah disetujui.
 
-### 卸载插件
+### Menghapus plugin
 
-1. 点击插件卡片上的**卸载**按钮
-2. 在确认对话框中确认操作
-3. 程序将先禁用插件，再删除插件文件，完成卸载
+1. Klik tombol **Copot Pasang** pada kartu plugin.
+2. Pilih konfirmasi pada dialog yang muncul.
+3. Aplikasi akan menonaktifkan plugin terlebih dahulu, lalu menghapus paket plugin; pengaturan plugin dan direktori privat `data/` dipertahankan secara bawaan.
 
-### 其他操作
+### Tindakan lainnya
 
-- **刷新**：点击工具栏的刷新按钮，重新扫描并加载插件目录
-- **打开插件目录**：点击工具栏的文件夹按钮，在资源管理器中打开插件存放目录
+- **Segarkan**: Klik tombol segarkan di bilah alat untuk memindai ulang dan memuat direktori plugin.
+- **Buka direktori plugin**: Klik tombol folder di bilah alat untuk membuka direktori penyimpanan plugin di File Explorer.
 
-## 插件设置
+## Pengaturan plugin
 
-如果插件提供了可配置的设置项，点击插件卡片上的**设置**按钮即可进入该插件的设置页面。
+Jika plugin menyediakan pengaturan yang dapat dikonfigurasi, klik tombol **Pengaturan** pada kartu plugin untuk membuka halaman pengaturan plugin tersebut.
 
-设置页面会根据设置项的值类型提供不同的输入控件：
+Halaman pengaturan menampilkan kontrol masukan yang berbeda sesuai jenis nilai pengaturan:
 
-- **字符串类型**：使用文本输入框（TextBox）
-- **整数类型**：使用数字输入框（NumberBox）
-- **布尔类型**：使用开关控件（ToggleSwitch）
+- **Jenis string**: Menggunakan kotak teks (TextBox)
+- **Jenis bilangan bulat**: Menggunakan kotak angka (NumberBox)
+- **Jenis Boolean**: Menggunakan sakelar (ToggleSwitch)
 
-每个设置项均提供**保存**和**重置为默认值**按钮，方便用户调整和恢复设置。
+Setiap item pengaturan menyediakan tombol **Simpan** dan **Kembalikan ke Bawaan** untuk memudahkan penyesuaian dan pemulihan pengaturan. Pengaturan SDK 2 mendukung bilangan bulat 32-bit, Boolean, dan string; nilai pecahan dapat ditulis sebagai string dan divalidasi di dalam plugin.
 
-## 游戏内 DLL 注入
+## Injeksi DLL dalam game
 
-::: important 高级功能
-DLL 注入为插件系统的高级功能，仅在通过胡桃工具箱启动游戏时生效。
+::: important Pustaka ekstensi game yang memerlukan otorisasi
+DLL di dalam game merupakan pustaka ekstensi game yang dideklarasikan dalam manifes SDK 2 dan hanya dimuat setelah pengguna meluncurkan game melalui Snap Hutao, otorisasi server waktu nyata untuk injeksi game biasa berhasil, dan verifikasi artefak lulus. Memasang atau mengaktifkan plugin saja tidak akan menginjeksi DLL ke dalam game.
 :::
 
-当用户通过胡桃工具箱启动游戏时，程序会遍历所有已启用插件，检查其插件包内是否包含 `inject/` 目录。若存在该目录，其中的所有 `.dll` 文件将被注入到游戏进程中。
+Plugin itu sendiri adalah DLL native yang dimuat ke dalam proses Snap.Hutao.Extended. Jika plugin perlu memperluas fungsi di dalam proses game, plugin harus mendeklarasikan kemampuan `game-libraries` dalam manifes dan mencantumkan berkas native x64 yang didistribusikan bersama paket dalam `gameLibraries`. Setiap jalur harus berupa `inject/*.dll` yang unik di tingkat teratas, dengan jumlah 1–16 berkas; host hanya membaca berkas yang dideklarasikan secara eksplisit dari paket plugin yang telah disetujui, diaktifkan, dan aktif, tidak memindai direktori yang dapat berubah, dan berkas yang tidak dideklarasikan akan ditemukan saat validasi paket.
 
-此功能允许插件在游戏运行时与游戏进行交互，实现更丰富的功能扩展。
+Injeksi game biasa nonaktif secara bawaan dan memerlukan akun Hu Tao Cloud yang telah terdaftar dan masuk. Setelah pengguna mengaktifkan sakelar utama injeksi di halaman peluncuran dan mendapatkan izin server, host mengunduh serta memverifikasi lisensi (lease) otorisasi injeksi, hash artefak, dan tanda tangan Authenticode secara waktu nyata, memuat Island yang bertanda tangan, lalu memuat pustaka ekstensi game yang dideklarasikan plugin aktif sebelum melanjutkan thread utama game. Kebijakan server dapat berupa penonaktifan global, izin global, atau izin khusus perangkat dalam daftar putih (whitelist). Saat offline, server tidak dapat dijangkau, pengguna belum masuk, perangkat belum diizinkan, versi game tidak memiliki artefak yang sesuai, protokol kedaluwarsa, otorisasi dicabut, atau verifikasi artefak gagal, host meluncurkan game secara normal tanpa memuat pustaka ekstensi tersebut.
 
-## 插件开发
+Deklarasi plugin hanya menentukan konten yang disertakan dalam paket dan cakupan yang dapat dimuat; deklarasi ini tidak menyediakan antarmuka bagi plugin untuk memilih proses atau target mana pun secara bebas. Bidang kemampuan dan manifes dijelaskan dalam [Format paket plugin](../development/PluginSDK2-Packages.md), sedangkan urutan pemuatan lengkapnya dijelaskan dalam [Arsitektur plugin](../development/PluginSDK2-Architecture.md).
 
-::: tip 开发者信息
-如需开发自己的胡桃工具箱插件，请参考 `Snap.Hutao.Extended.Plugin.SDK` NuGet 包。该 SDK 提供了插件基类 `HutaoPlugin`、设置管理 `PluginSetting<T>`、自定义页面 `PluginScopedPage` 等核心 API。
+## Pengembangan plugin
+
+::: tip Informasi pengembang
+SDK 2 menggunakan kontrak Windows Runtime untuk memuat plugin native x64. C# menerbitkan DLL native melalui Native AOT, sedangkan C++ menggunakan C++/WinRT; entri mengekspor `HutaoPluginCreate` dan terhubung ke host melalui `HutaoPluginCreate → IHutaoPlugin → IPluginContext`. Templat pustaka kelas terkelola SDK 1.x yang lama dan atribut `[PluginMain]` sudah tidak berlaku lagi di Pusat Plugin saat ini.
 :::
 
-插件开发的基本步骤：
+Ringkasan alur pengembangan:
 
-1. 创建 .NET 类库项目，安装 `Snap.Hutao.Extended.Plugin.SDK` 包
-2. 创建继承 `HutaoPlugin` 的主类，并使用 `[PluginMain]` 特性标记
-3. 实现 `OnInstall()`、`OnLoad()`、`OnEnable()`、`OnDisable()`、`OnUninstall()` 生命周期方法
-4. 在 `manifest.json` 中填写插件元数据（名称、ID、版本、作者、描述）
-5. 将编译后的 DLL、`manifest.json` 和可选的 `icon.png` 打包为 `.hutao`（ZIP 格式）
+1. Siapkan .NET 11, toolchain C++ Visual Studio 2026, dan SDK 2 yang telah diekstrak dengan mengikuti [Membuat plugin pertama](../development/PluginSDK2-GettingStarted.md), lalu pilih templat C# Native AOT atau C++.
+2. Implementasikan siklus hidup `IHutaoPlugin`: daftarkan pengaturan dan kontribusi awal dalam `OnLoad`, daftarkan tampilan, navigasi, dan perintah serta mulai pekerjaan sesi dalam `OnEnable`, lalu cabut semuanya dalam `OnDisable`.
+3. Tulis manifes `schemaVersion: 2`, isi entri native, ABI, `minHostVersion`, mode UI, kemampuan yang diperlukan, dan daftar berkas; lihat [Mengembangkan halaman XAML](../development/PluginSDK2-Xaml.md) untuk cara menulis tampilan dan thread.
+4. Build menggunakan Native AOT Publish atau C++ Release x64, lalu gunakan `PluginPack pack` dan `verify` milik SDK 2 untuk menghasilkan dan memverifikasi `.hutao`.
+5. Verifikasi ABI, halaman, pengaturan, dan siklus hidup di dalam proses host melalui PrototypeHost; untuk plugin yang membawa `gameLibraries`, perilaku di dalam game serta koeksistensinya dengan Island juga harus diverifikasi di host resmi yang telah diotorisasi.
+
+Batasan lengkap, contoh, dan pemecahan masalah tersedia di [dokumentasi SDK 2](../development/PluginSDK2-GettingStarted.md).

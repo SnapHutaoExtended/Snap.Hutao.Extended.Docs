@@ -324,6 +324,8 @@ namespace Snap.Hutao.Plugin.Services
 
 Плагины исполняют собственный код с правами процесса приложения. Декларации возможностей используются для авторизации API, хеши — для проверки целостности. Устанавливайте пакеты доверенных издателей. Читайте ресурсы из `PackageDirectory`, сохраняйте личные данные в `DataDirectory`.
 
+`IPluginContext` не предоставляет плагинам API для инъекции в произвольный игровой процесс. Нативные расширения для игры объявляются в манифесте через `gameLibraries` и `game-libraries` и загружаются штатным хостом только после того, как обычная инъекция получит разрешение в реальном времени. PrototypeHost не выполняет игровую инъекцию и не загружает игровые библиотеки. Подробнее см. в разделах [«Архитектура плагинов»](./PluginSDK2-Architecture.md) и [«Формат пакета плагина»](./PluginSDK2-Packages.md).
+
 ## Исходный код
 
 - [`contracts/HutaoPlugin.idl`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/contracts/HutaoPlugin.idl)

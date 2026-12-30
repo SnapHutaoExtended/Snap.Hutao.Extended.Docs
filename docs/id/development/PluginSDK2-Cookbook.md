@@ -88,6 +88,19 @@ void OnEnable()
 }
 ```
 
+## Pustaka ekstensi game
+
+`game-libraries` tidak diaktifkan oleh fungsi pemuatan milik `IPluginContext`, melainkan merupakan gabungan antara deklarasi manifes dan rantai peluncuran yang diotorisasi host. Bila Anda tetap menggunakan entri pengelolaan plugin dan halaman host bawaan, kemampuan ini tidak perlu dideklarasikan untuk fitur biasa. Jika plugin memang perlu menjalankan pustaka native bersama proses game, tambahkan kemampuan dan jalur eksplisit pada manifes:
+
+```json
+"capabilities": ["settings", "game-libraries"],
+"gameLibraries": ["inject/MyGameHelper.dll"]
+```
+
+Direktori staging menempatkan berkas tersebut di tingkat teratas `inject/`. Pustaka harus berupa DLL native x64, jalurnya unik, dan manifes dapat mencantumkan paling banyak 16 pustaka; berkas tambahan, DLL di subdirektori, atau isi `inject/` yang tidak dideklarasikan tidak masuk ke daftar pemuatan. DLL pengelola dapat menyiapkan data runtime melalui pengaturan, berkas, dan memori prosesnya sendiri; antarmuka SDK untuk plugin saat ini tidak menyediakan pemanggilan yang dapat memuat modul secara sembarang ke dalam proses game atau membuat remote thread.
+
+Host hanya menerapkan deklarasi tersebut pada plugin yang telah disetujui, diaktifkan, dan aktif. Saat pengguna meluncurkan game melalui Snap Hutao, mengaktifkan injeksi biasa, dan otorisasi server berhasil, host terlebih dahulu memuat Island yang telah diverifikasi, kemudian memuat pustaka ekstensi game yang dideklarasikan. Pada peluncuran biasa, saat offline, belum masuk, otorisasi server tidak diperoleh, atau persyaratan versi maupun perangkat untuk otorisasi tidak terpenuhi, game diluncurkan seperti biasa dan pustaka tambahan tidak dimuat. Kolom manifes dijelaskan dalam [Format paket plugin](./PluginSDK2-Packages.md), sedangkan batas verifikasi lengkap dijelaskan dalam [Arsitektur plugin](./PluginSDK2-Architecture.md).
+
 Pengaturan mendukung Int32, Boolean, dan String. Daftarkan saat OnLoad; tulis dan reset pada sesi aktif. Nilai disimpan di `Plugins/<id>/<name>.json`; nama tidak peka huruf besar-kecil dan tipe yang cocok memakai nilai lama. Batas per plugin: 128 pengaturan, 32 observer, 16 tampilan, 16 navigasi, dan 64 perintah.
 
 IHutaoGamePathService.LocateAsync memerlukan game-path dan sesi UI aktif. Mengembalikan path yang ditemukan; string kosong berarti belum ditemukan. Panggilan dapat memperbarui konfigurasi path host. C# memakai Context.GamePath, C++ mencari berdasarkan IID dan melakukan cast. Layanan yang tidak tersedia mengembalikan null. PrototypeHost memberi path fixture; aplikasi memakai layanan nyata.

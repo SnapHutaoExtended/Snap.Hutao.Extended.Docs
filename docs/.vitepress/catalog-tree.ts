@@ -959,7 +959,7 @@ export const catalogTrees = {
           "path": "ru/features/monster-wiki"
         },
         "plugin-center": {
-          "title": "插件中心",
+          "title": "Центр плагинов",
           "path": "ru/features/plugin-center"
         },
         "real-time-notes": {
@@ -1301,7 +1301,7 @@ export const catalogTrees = {
           "path": "id/features/monster-wiki"
         },
         "plugin-center": {
-          "title": "插件中心",
+          "title": "Pusat Plugin",
           "path": "id/features/plugin-center"
         },
         "real-time-notes": {
@@ -1643,7 +1643,7 @@ export const catalogTrees = {
           "path": "jp/features/monster-wiki"
         },
         "plugin-center": {
-          "title": "插件中心",
+          "title": "プラグイン センター",
           "path": "jp/features/plugin-center"
         },
         "real-time-notes": {
@@ -1981,7 +1981,7 @@ export const catalogTrees = {
           "path": "tw/features/monster-wiki"
         },
         "plugin-center": {
-          "title": "插件中心",
+          "title": "外掛程式中心",
           "path": "tw/features/plugin-center"
         },
         "real-time-notes": {

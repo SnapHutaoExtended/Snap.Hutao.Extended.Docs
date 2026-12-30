@@ -26,6 +26,13 @@ Run the following cases for CSharpAot, CppCore, and CppCompiled. Publish Prototy
 | Disable / uninstall | Contributions disappear, return on re-enable; uninstall retains user data. |
 | Update / rollback | Stage a higher version with same ID, restart, apply, enable; test rollback and digests. |
 | Game path | PrototypeHost returns its fixture; the application returns a real path or empty string. |
+| Game libraries | PrototypeHost does not load game add-on libraries. In a production host that meets the conditions for authorized ordinary injection, verify that declared libraries load and behave correctly in the game. |
+
+### PrototypeHost boundaries
+
+PrototypeHost is for quickly validating SDK 2 contracts, views, and lifecycle inside the host process. It does not perform ordinary game injection and has no startup or loading pipeline for `gameLibraries`. Plugins that involve game add-on libraries must be validated in production Snap Hutao Extended, and plugin authorization, Island, and the add-on libraries declared in the manifest must all pass validation.
+
+PrototypeHost activates test packages with host version `1.0.0`. Production plugins that declare a higher `minHostVersion` are blocked by the test host's version check. This is a limitation of PrototypeHost, not a reason to lower the compatibility requirements of production packages. When you need the full set of host services, test with the corresponding version of the production app.
 
 
 ## Examples

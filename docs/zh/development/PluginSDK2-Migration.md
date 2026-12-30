@@ -22,9 +22,11 @@ SDK 2.0 将 SDK 1.x 的托管程序集加载模型迁移到原生 DLL 和 WinRT 
 | `PluginScopedPage / .hxaml` | `PluginView / .xaml / LoadXaml` |
 | `IMessenger / InfoBarMessage` | `Context.Notify` |
 | `ITaskContext` | `CaptureDispatcher / InvokeAsync / RunOnUiAsync` |
-| `inject/` | `manifest.gameLibraries + game-libraries` |
+| `inject/` | `manifest.gameLibraries + game-libraries`，仅顶层 `inject/*.dll`，需正式宿主授权普通注入后加载 |
 | `C# dynamic scripts` | `Native AOT / C++ plugin` |
 | `ALC unload` | `Disable + restart` |
+
+SDK 2 宿主只接受带 `schemaVersion: 2` 的原生 x64 清单；缺省 `schemaVersion` 或值为 `1` 的旧包会被识别为 SDK 1.x 包并阻止激活，需要按新模板重新打包。原 `inject/` 中的文件也不会因目录存在而自动加载，必须在 `gameLibraries` 中显式声明并审阅宿主提示的游戏附加库清单。
 
 
 ## 示例

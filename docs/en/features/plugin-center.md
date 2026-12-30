@@ -4,87 +4,92 @@ category: [Feature, Tutorial]
 order: 5
 tag: [plugin, extension, plugin center]
 comment: false
-description: The Plugin Center in Snap Hutao supports installing and managing third-party plugins, extending the tool's functionality through a plugin system including installation, enabling, disabling, settings management, and in-game DLL injection.
+description: The Plugin Center in Snap Hutao Extended lets you install and manage SDK 2 native plugins, with trust confirmation, activation and settings management, and authorized in-game add-on libraries.
 ---
 
 # Plugin Center
 
-The Plugin Center is an extensible plugin system provided by Snap Hutao, allowing users to install and manage third-party plugins to flexibly extend the functionality of the toolbox.
-All installed plugins are automatically loaded when the program starts, and users can manage them in a unified interface on the Plugin Center page.
+The Plugin Center is the extensible plugin system in Snap Hutao Extended. It allows users to install and manage SDK 2 native plugins to extend the functionality of the toolbox.
+Enabled plugins that have passed trust confirmation activate automatically when the app starts. You can manage them all from the Plugin Center page.
 
 ## Installing Plugins
 
 ![Plugin Center](/images/202608/plugin-center.webp)
 
 ::: tip Plugin Format
-Snap Hutao plugin files use the `.hutao` extension and are actually ZIP archives containing a plugin manifest, assemblies, and optional resource files.
+Snap Hutao Extended plugin files use the `.hutao` extension and are ZIP archives containing a root `manifest.json`, a native x64 entry, optional resources, and a SHA-256 file inventory. Legacy SDK 1.x packages are not supported by the current Plugin Center; rebuild them with an SDK 2 template.
 :::
 
-1. Open Snap Hutao and navigate to the **Plugin Center** page from the left navigation bar
-2. Click the **Install Plugin** button on the toolbar
+1. Open Snap Hutao Extended and go to the **Plugin Center** page in the left navigation bar
+2. Click **Install Plugin** on the toolbar
 3. Select a `.hutao` plugin file in the file picker
-4. The program will automatically extract and validate the `manifest.json` in the plugin package, and complete the installation upon successful verification
-5. After successful installation, the plugin will appear in the plugin list
+4. The app validates the manifest, file digests, and native entry. The trust prompt lists the plugin ID, version, SHA-256, requested capabilities, and any declared game add-on libraries. Installation completes after you confirm trust
+5. The plugin then appears in the plugin list. Packages with the `.hutao` extension become enabled after trust confirmation
 
 ## Managing Plugins
 
-The Plugin Center page displays all installed plugins as cards, with each card containing the following information:
+The Plugin Center displays all installed plugins as cards. Each card contains the following information:
 
-- **Plugin Icon**: Provided by the `icon.png` file inside the plugin package; a default icon is shown if not present
-- **Name and Description**: From the `name` and `description` fields in the plugin manifest
-- **Version**: Shows the current version of the plugin
-- **Author**: Displays the list of plugin authors
-- **Status Badge**: A colored label indicating whether the plugin is currently **Enabled** or **Disabled**
+- **Plugin Icon**: Provided by the icon specified by `iconPath` in the package manifest; a default icon is shown if none is specified
+- **Plugin Name and Description**: Taken from the `name` and `description` fields in the plugin manifest
+- **Version**: The current version of the plugin
+- **Author**: The list of plugin authors
+- **Status Badge**: A colored label showing whether the plugin is currently **Enabled** or **Disabled**
 
 ### Enabling and Disabling Plugins
 
-- Click the **Enable** button on a plugin card to activate the plugin, which calls the plugin's `OnEnable()` lifecycle method
-- Click the **Disable** button to deactivate the plugin, which calls the `OnDisable()` method and releases associated resources
-- The enable/disable state toggle also renames the plugin file extension (`.hutao` ↔ `.hutaodisabled`)
+- Click **Enable** on a plugin card to activate the plugin. The app calls the plugin's `OnEnable()` lifecycle method
+- Click **Disable** to deactivate the plugin. The app calls the plugin's `OnDisable()` method and releases its contributions, subscriptions, and session resources
+- Switching between enabled and disabled also renames the plugin file extension (`.hutao` ↔ `.hutaodisabled`)
+- Leave the plugin workspace unchanged while the plugin is enabled. When you disable and then re-enable it, the host rechecks the hashes of the approved package
 
 ### Uninstalling Plugins
 
-1. Click the **Uninstall** button on a plugin card
-2. Confirm the operation in the confirmation dialog
-3. The program will first disable the plugin, then delete the plugin file to complete the uninstallation
+1. Click **Uninstall** on a plugin card
+2. Confirm the action in the dialog
+3. The app disables the plugin first, then deletes the plugin package. Plugin settings and the private `data/` directory are retained by default
 
 ### Other Operations
 
-- **Refresh**: Click the refresh button on the toolbar to re-scan and reload the plugin directory
+- **Refresh**: Click the refresh button on the toolbar to rescan and reload the plugin directory
 - **Open Plugin Directory**: Click the folder button on the toolbar to open the plugin storage directory in File Explorer
 
 ## Plugin Settings
 
-If a plugin provides configurable settings, click the **Settings** button on the plugin card to enter the plugin's settings page.
+If a plugin provides configurable settings, click **Settings** on its card to open the plugin's settings page.
 
-The settings page provides different input controls based on the setting value type:
+The settings page uses different input controls depending on the setting type:
 
-- **String type**: Uses a text input box (TextBox)
-- **Integer type**: Uses a number input box (NumberBox)
-- **Boolean type**: Uses a toggle switch (ToggleSwitch)
+- **String**: Uses a text input box (TextBox)
+- **Integer**: Uses a number input box (NumberBox)
+- **Boolean**: Uses a toggle switch (ToggleSwitch)
 
-Each setting item provides **Save** and **Reset to Default** buttons for easy adjustment and restoration of settings.
+Each setting has **Save** and **Reset to Default** buttons so you can adjust values and restore defaults. SDK 2 settings support 32-bit integers, booleans, and strings. Fractional values can be represented as strings and validated inside the plugin.
 
 ## In-Game DLL Injection
 
-::: important Advanced Feature
-DLL injection is an advanced feature of the plugin system and only takes effect when launching the game through Snap Hutao.
+::: important Game add-on libraries require authorization
+DLLs that run inside the game are game add-on libraries declared in an SDK 2 manifest. They are loaded only when you launch the game through Snap Hutao Extended and real-time server authorization and artifact validation for ordinary game injection succeed. Installing or enabling a plugin alone does not inject DLLs into the game.
 :::
 
-When users launch the game through Snap Hutao, the program iterates through all enabled plugins and checks whether they contain an `inject/` directory within their plugin package. If such a directory exists, all `.dll` files inside it will be injected into the game process.
+The plugin itself is a native DLL loaded into the Snap Hutao Extended process. If it needs to extend functionality inside the game process, its manifest must declare the `game-libraries` capability and list the packaged native x64 files in `gameLibraries`. Each path must be a unique top-level `inject/*.dll`, and the list can contain at most 16 entries. The host reads only explicitly declared files from approved, enabled, and active plugin packages. It does not scan mutable directories, and package verification detects undeclared files.
 
-This feature allows plugins to interact with the game at runtime, enabling richer functionality extensions.
+Ordinary game injection is off by default and requires a registered Hutao Cloud account that is signed in. After you turn on the injection master switch on the launch page and the server permits it, the host downloads and verifies the injection authorization, lease, hashes, and Authenticode signatures in real time. It loads the signed Island, then loads the game add-on libraries declared by active plugins before resuming the game's main thread. Server policy can disable injection globally, allow it globally, or allow only allowlisted devices. On a normal launch, or when you are offline, the server is unreachable, you are signed out, your device is not authorized, no matching artifact exists for the game version, the protocol has expired, authorization is revoked, or artifact validation fails, the host starts the game normally without loading these add-on libraries.
+
+A plugin declaration only defines what is packaged and eligible to load. It does not expose an interface for selecting arbitrary processes or targets. See [Plugin package format](../development/PluginSDK2-Packages.md) for capabilities and manifest fields, and [Plugin architecture](../development/PluginSDK2-Architecture.md) for the full loading sequence.
 
 ## Plugin Development
 
 ::: tip Developer Information
-To develop your own Snap Hutao plugin, refer to the `Snap.Hutao.Extended.Plugin.SDK` NuGet package. The SDK provides core APIs including the `HutaoPlugin` base class, `PluginSetting<T>` for settings management, and `PluginScopedPage` for custom pages.
+SDK 2 uses Windows Runtime contracts to load x64 native plugins. C# publishes native shared libraries through Native AOT, and C++ uses C++/WinRT. The entry exports `HutaoPluginCreate` and connects to the host through `HutaoPluginCreate → IHutaoPlugin → IPluginContext`. The old SDK 1.x managed class library template and `[PluginMain]` attribute do not apply to the current Plugin Center.
 :::
 
-Basic steps for plugin development:
+Development workflow overview:
 
-1. Create a .NET class library project and install the `Snap.Hutao.Extended.Plugin.SDK` package
-2. Create a main class inheriting from `HutaoPlugin` and mark it with the `[PluginMain]` attribute
-3. Implement the lifecycle methods: `OnInstall()`, `OnLoad()`, `OnEnable()`, `OnDisable()`, `OnUninstall()`
-4. Fill in plugin metadata (name, ID, version, author, description) in `manifest.json`
-5. Package the compiled DLL, `manifest.json`, and optional `icon.png` into a `.hutao` file (ZIP format)
+1. Prepare .NET 11, the Visual Studio 2026 C++ toolchain, and the unpacked SDK 2 as described in [Create your first plugin](../development/PluginSDK2-GettingStarted.md), then choose the C# Native AOT or C++ template
+2. Implement the `IHutaoPlugin` lifecycle. Register settings and initial contributions in `OnLoad`; register views, navigation items, and commands and start session work in `OnEnable`; revoke them in `OnDisable`
+3. Author a `schemaVersion: 2` manifest with the native entry, ABI, `minHostVersion`, UI mode, required capabilities, and file inventory. See [Develop XAML pages](../development/PluginSDK2-Xaml.md) for views and threading
+4. Build with Native AOT Publish or a C++ Release x64 build, then use the SDK 2 `PluginPack pack` and `verify` commands to create and check the `.hutao` package
+5. Use PrototypeHost to verify in-host ABI, pages, settings, and lifecycle. Plugins carrying `gameLibraries` must also have their in-game behavior and coexistence with Island accepted in an authorized production host
+
+For full constraints, examples, and troubleshooting, see the [SDK 2 documentation](../development/PluginSDK2-GettingStarted.md).

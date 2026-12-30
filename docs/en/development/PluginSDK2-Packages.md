@@ -63,7 +63,7 @@ Edit `manifest.template.json`. The packer reads the staging directory, creates a
 | `ui.mode` | `none / programmatic / loose / compiled` | Page construction mode. |
 | `ui.metadataProvider` | `runtimeclass name` | Fully qualified WinRT metadata provider required in compiled mode. |
 | `capabilities` | `String[]` | Set of requested SDK capabilities. |
-| `gameLibraries` | `inject/*.dll (≤16)` | Declared game extension libraries with the game-libraries capability. |
+| `gameLibraries` | `inject/*.dll (≤16)` | Top-level native x64 game add-on libraries declared with the `game-libraries` capability. |
 | `files` | `{ path, sha256 }[]` | Packer-generated file inventory; SHA-256 is 64 lowercase hexadecimal characters. |
 
 | Capability | WinRT | C# |
@@ -96,6 +96,12 @@ stage/
 On installing an enabled package, the host validates the manifest, digests, and ABI and prompts for trust. `.hutao` represents enable intent and `.hutaodisabled` disable intent. Updates use the same ID and a higher version, stage the new package, apply it after restart, and remove the backup after successful enabling. Rollback restores the older package in a disabled state; confirm trust and enable it again. Uninstall retains settings and `data/` under `Plugins/<id>` by default.
 
 Plugins execute native code with host process privileges. Capability declarations authorize SDK service calls; file digests verify integrity. Install packages from publishers you trust. Read packaged resources from `PackageDirectory` and store persistent private files in `DataDirectory`.
+
+### Game add-on libraries
+
+`gameLibraries` declares native add-on libraries that the host may later load into the **game process**. Each path must be a unique top-level `inject/*.dll`, and the 1–16 entries must appear together with the `game-libraries` capability. The packer verifies that declared files exist, are native x64 DLLs, and records their digests. Before each launch, the host rechecks the SHA-256 hash of each library in the active session. DLLs not declared in the manifest do not take part in loading.
+
+The declaration alone does not trigger injection. The host loads these libraries after loading the signed Island only when the plugin is approved, enabled, and active; the user launches the game through Snap Hutao, enables local ordinary injection, and passes real-time server authorization for the Hutao Cloud account and device; and the authorization lease, Island signature, and artifact hashes all validate successfully. Normal launches, offline use, signed-out states, server policies that deny authorization, missing version artifacts, and validation failures are handled as normal launches. See [Game add-on libraries and loading boundaries](./PluginSDK2-Architecture.md#game-add-on-libraries-and-loading-boundaries) in the plugin architecture for permissions and failure behavior.
 
 ## Source
 

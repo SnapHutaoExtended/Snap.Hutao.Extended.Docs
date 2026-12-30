@@ -22,9 +22,11 @@ SDK 2.0 テンプレートでプロジェクトを作成し、ID、設定名、�
 | `PluginScopedPage / .hxaml` | `PluginView / .xaml / LoadXaml` |
 | `IMessenger / InfoBarMessage` | `Context.Notify` |
 | `ITaskContext` | `CaptureDispatcher / InvokeAsync / RunOnUiAsync` |
-| `inject/` | `manifest.gameLibraries + game-libraries` |
+| `inject/` | `manifest.gameLibraries + game-libraries`。トップレベルの `inject/*.dll` のみを明示し、正式ホストで通常注入が認可された後に読み込みます。 |
 | `C# dynamic scripts` | `Native AOT / C++ plugin` |
 | `ALC unload` | `Disable + restart` |
+
+SDK 2 ホストは、`schemaVersion: 2` を持つネイティブ x64 マニフェストだけを受け入れます。`schemaVersion` メタデータがない旧パッケージや、値が `1` の旧パッケージを SDK 1.x パッケージとみなし、`LegacyPluginPackageException` で拒否して有効化しません。新しいテンプレートで再パッケージ化する必要があります。元の `inject/` 内のファイルも、ディレクトリが存在するだけでは自動的に読み込まれません。`gameLibraries` に明示的に宣言して再パッケージ化し、ホストのインストール時に表示されるゲーム追加ライブラリ一覧を確認する必要があります。
 
 
 ## 例

@@ -88,6 +88,19 @@ void OnEnable()
 }
 ```
 
+## Game add-on libraries
+
+`game-libraries` is not enabled by a loader method on `IPluginContext`; it combines a manifest declaration with the host's authorized launch pipeline. If you keep the original plugin management entry and host pages, ordinary features do not need this declaration. If a plugin genuinely needs native libraries that run in the game process, add the capability and explicit paths to the manifest:
+
+```json
+"capabilities": ["settings", "game-libraries"],
+"gameLibraries": ["inject/MyGameHelper.dll"]
+```
+
+Place the file in the staging directory at the top level under `inject/`. Libraries must be native x64 DLLs with unique paths, and the manifest may list at most 16. Extra files, DLLs in subdirectories, and undeclared contents of `inject/` do not enter the load list. The management DLL can prepare runtime data through its own settings, files, and process memory. The current SDK does not expose plugin-facing APIs that load arbitrary modules into a game process or create remote threads.
+
+The host applies these declarations only to approved, enabled, and active plugins. When the user launches the game through Snap Hutao, turns on ordinary injection, and server authorization succeeds, the host loads the verified Island first and then loads the declared game add-on libraries. On a normal launch, offline, when signed out, without server authorization, or when the authorized version or device requirements are not met, the game starts normally and the add-on libraries are not loaded. See [Plugin package format](./PluginSDK2-Packages.md) for the manifest fields and [Plugin architecture](./PluginSDK2-Architecture.md) for the complete acceptance boundaries.
+
 Settings support Int32, Boolean, and String. Register during OnLoad; write and reset during an active session. Values are stored in `Plugins/<id>/<name>.json`; names are case-insensitive and matching types reuse existing values. Per-plugin limits are 128 settings, 32 observers, 16 views, 16 navigation items, and 64 commands.
 
 IHutaoGamePathService.LocateAsync requires game-path and an active UI session. It returns the located path; an empty string indicates that no path was located. A call can update the host path configuration. C# uses the typed Context.GamePath; C++ queries by IID and casts. Unknown or unavailable services return null. PrototypeHost supplies a fixture path; the application uses the real service.

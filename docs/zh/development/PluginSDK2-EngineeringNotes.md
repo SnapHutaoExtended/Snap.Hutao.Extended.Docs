@@ -42,6 +42,16 @@ order: 19
 
 C# AOT 的 `{Binding}` 使用生成的 `ICustomPropertyProvider` 访问 ViewModel 属性。将 ViewModel 声明为 partial，添加 `[WinRT.GeneratedBindableCustomProperty]`，并实现 `INotifyPropertyChanged` 发送属性变更通知。`x:Bind` 在编译时生成访问代码。使用 `PackageDirectory` 构造资源绝对路径；编译型组件资源使用正确的组件 URI。
 
+### 游戏附加库未加载
+
+先确认包是 SDK 2 原生插件、已批准并处于启用状态，清单同时包含 `game-libraries` 与 `gameLibraries`，库文件是唯一的顶层 `inject/*.dll`。随后检查启动链路：游戏须由满足版本要求的胡桃启动，本地普通注入总开关开启，胡桃云账号已注册并登录，服务器策略为全局允许或当前设备已获准，当前游戏版本有匹配产物且协议有效。离线、服务器不可达、设备未获准、授权撤销、租约/产物哈希/Authenticode 校验失败时宿主都会退回普通启动，附加库不会进入游戏。PrototypeHost 不运行这条链路，需在正式宿主核对宿主日志与插件状态。
+
+宿主只加载清单显式声明且哈希一致的库，不会因 `inject/` 目录里出现 DLL 就自动注入。检查包内是否误把文件放在子目录、超过 16 个条目或使用托管程序集。
+
+### 私有依赖 DLL 冲突
+
+管理入口同目录的顶层 `*.dll` 会作为插件私有依赖一起预留并核对哈希。若同名 DLL 已被其他插件驻留，或进程中已加载同名但路径、哈希不同的模块，宿主会报告冲突；将私有的原生依赖改成不冲突的文件名并同步导入表后重新打包。不要把系统 DLL 或宿主已有的 Windows App SDK 组件复制进包里。
+
 ## 示例
 
 

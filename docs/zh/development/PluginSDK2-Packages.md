@@ -97,6 +97,12 @@ stage/
 
 插件以宿主进程权限执行原生代码。能力声明用于 SDK 服务的授权检查；文件哈希用于完整性验证。安装来自可信发布者的包。使用 `PackageDirectory` 读取随包分发的资源，使用 `DataDirectory` 保存插件私有持久化文件。
 
+### 游戏附加库
+
+`gameLibraries` 用于声明随后由宿主加载到**游戏进程**的原生附加库。每个路径必须是唯一的顶层 `inject/*.dll`，1–16 个条目必须与 `game-libraries` 能力同时出现。打包器验证声明文件存在、为原生 x64 DLL 并写入文件摘要；宿主在每次启动前重新核对活动会话中该库的 SHA-256，未在清单声明的 DLL 不参与加载。
+
+声明本身不会触发注入。只有插件已批准、已启用且活动，并且用户通过胡桃启动游戏、开启本地普通注入、通过胡桃云账号与设备的服务器实时授权，且授权租约、Island 签名、产物哈希全部验证成功时，宿主才会在加载签名 Island 后加载这些库。普通启动、离线、未登录、服务器策略不允许、版本产物缺失或校验失败时按普通启动处理。权限与失败语义见[插件架构](./PluginSDK2-Architecture.md)中的游戏附加库与加载边界。
+
 ## 源代码
 
 - [`libraries/Snap.Hutao.Extended.Plugin.Packaging`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/libraries/Snap.Hutao.Extended.Plugin.Packaging)

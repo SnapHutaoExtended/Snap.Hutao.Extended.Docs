@@ -88,6 +88,19 @@ void OnEnable()
 }
 ```
 
+## 游戏附加库
+
+`game-libraries` 不由 `IPluginContext` 的加载函数开启，而是清单声明与宿主授权启动链路的组合。保留原插件管理入口和宿主页面时，不必为普通功能声明它。若插件确需随游戏进程运行原生库，在清单增加能力与显式路径：
+
+```json
+"capabilities": ["settings", "game-libraries"],
+"gameLibraries": ["inject/MyGameHelper.dll"]
+```
+
+暂存目录把该文件放在顶层 `inject/`。库必须是原生 x64 DLL，路径唯一，清单最多列出 16 个；额外文件、子目录中的 DLL 或未声明的 `inject/` 内容不进入加载列表。管理 DLL 可通过自己的设置、文件和进程内存准备运行数据；当前 SDK 面向插件的接口未开放向游戏进程任意加载模块或创建远程线程的调用。
+
+宿主仅对已批准、已启用且活动的插件应用声明，并在用户通过胡桃启动游戏、开启普通注入且服务器授权通过时，先加载经验证的 Island，再加载声明的游戏附加库。普通启动、离线、未登录、未获服务器授权或授权版本/设备条件不满足时，游戏按普通方式启动且附加库不加载。清单字段见[插件包格式](./PluginSDK2-Packages.md)，完整验收边界见[插件架构](./PluginSDK2-Architecture.md)。
+
 设置支持 `Int32`、`Boolean`、`String`。注册发生在 OnLoad；写入与重置发生在活动会话。设置持久化于 `Plugins/<id>/<name>.json`，名称大小写不敏感，类型匹配时沿用已有值。每个插件最多 128 个设置、32 个观察者、16 个视图、16 个导航项、64 个命令。
 
 `IHutaoGamePathService.LocateAsync()` 要求 `game-path` 能力和活动 UI 会话。返回已定位路径；空字符串表示未找到。调用可能更新宿主已定位的路径配置。C# 使用强类型 `Context.GamePath`，C++ 按 IID 查询并转换。未知或当前不可用的服务返回 null。PrototypeHost 提供测试路径，正式应用使用真实游戏路径服务。

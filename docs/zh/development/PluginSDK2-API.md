@@ -324,6 +324,8 @@ namespace Snap.Hutao.Plugin.Services
 
 插件以宿主进程权限执行原生代码。能力声明用于 SDK 服务的授权检查；文件哈希用于完整性验证。安装来自可信发布者的包。使用 `PackageDirectory` 读取随包分发的资源，使用 `DataDirectory` 保存插件私有持久化文件。
 
+`IPluginContext` 不向插件开放任意游戏进程注入接口。游戏内原生扩展通过清单的 `gameLibraries` 和 `game-libraries` 声明，由正式宿主在通过普通注入实时授权后加载；PrototypeHost 不执行游戏注入，也不加载游戏附加库。详见[插件架构](./PluginSDK2-Architecture.md)和[插件包格式](./PluginSDK2-Packages.md)。
+
 ## 源代码
 
 - [`contracts/HutaoPlugin.idl`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/contracts/HutaoPlugin.idl)

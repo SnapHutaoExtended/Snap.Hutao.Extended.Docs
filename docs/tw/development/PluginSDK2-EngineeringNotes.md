@@ -42,6 +42,16 @@ order: 19
 
 C# AOT 的 `{Binding}` 使用產生的 `ICustomPropertyProvider` 存取 ViewModel 屬性。將 ViewModel 宣告為 partial，新增 `[WinRT.GeneratedBindableCustomProperty]` 並實作 `INotifyPropertyChanged`。`x:Bind` 在編譯時產生存取程式碼。使用 `PackageDirectory` 組成資源絕對路徑；編譯型元件使用正確的 URI。
 
+### 遊戲附加程式庫未載入
+
+先確認套件是 SDK 2 原生外掛程式、已核准且處於啟用狀態，資訊清單同時包含 `game-libraries` 與 `gameLibraries`，而且程式庫檔案是唯一的頂層 `inject/*.dll`。接著檢查啟動流程：遊戲必須由符合版本要求的胡桃啟動、本機一般注入總開關已開啟、胡桃雲帳號已註冊並登入、伺服器策略為全域允許或目前裝置已獲准，且目前的遊戲版本有對應產物、協定有效。離線、伺服器無法連線、裝置未獲准、授權遭撤銷，或租約／產物雜湊／Authenticode 驗證失敗時，主機都會改用一般啟動，附加程式庫不會進入遊戲。PrototypeHost 不會執行這條流程，請在正式主機核對主機記錄與外掛程式狀態。
+
+主機只會載入資訊清單明確宣告且雜湊一致的程式庫，不會因為 `inject/` 目錄裡出現 DLL 就自動注入。請檢查套件內的檔案是否誤放在子目錄、超過 16 個項目，或使用 Managed 組件。
+
+### 私有相依 DLL 衝突
+
+與管理進入點同目錄的頂層 `*.dll`，會作為外掛程式的私有相依檔案一併預留並核對雜湊。若同名 DLL 已由其他外掛程式保留，或處理程序中已載入同名但路徑、雜湊不同的模組，主機會回報衝突；請將私有的原生相依檔案改成不衝突的檔名，同步更新匯入表後重新封裝。請勿將系統 DLL 或主機現有的 Windows App SDK 元件複製到套件中。
+
 ## 範例
 
 

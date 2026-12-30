@@ -22,9 +22,11 @@ SDK 2.0 將 SDK 1.x 的 Managed 組件載入模型移轉至原生 DLL 和 WinRT 
 | `PluginScopedPage / .hxaml` | `PluginView / .xaml / LoadXaml` |
 | `IMessenger / InfoBarMessage` | `Context.Notify` |
 | `ITaskContext` | `CaptureDispatcher / InvokeAsync / RunOnUiAsync` |
-| `inject/` | `manifest.gameLibraries + game-libraries` |
+| `inject/` | `manifest.gameLibraries + game-libraries`，僅限頂層 `inject/*.dll`，須由正式主機授權一般注入後才會載入 |
 | `C# dynamic scripts` | `Native AOT / C++ plugin` |
 | `ALC unload` | `Disable + restart` |
+
+SDK 2 主機只接受帶有 `schemaVersion: 2` 的原生 x64 資訊清單；缺少 `schemaVersion` 中繼資料或值為 `1` 的舊套件會觸發 `LegacyPluginPackageException`，並被視為 SDK 1.x 套件而阻止啟用，須依新範本重新封裝。即使原 `inject/` 目錄中已有檔案，也不會因為目錄存在而自動載入；必須在 `gameLibraries` 中明確宣告，並檢視主機提示的遊戲附加程式庫清單。
 
 
 ## 範例

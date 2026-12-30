@@ -32,6 +32,16 @@ Host → HutaoPluginCreate → IHutaoPlugin → IPluginContext
 
 The host invokes lifecycle methods on its UI single-threaded apartment (STA). After OnLoad succeeds, OnInstall may run, followed by OnEnable. Disabling revokes contributions; the DLL remains mapped until process exit. Uninstalling a disabled package removes the package file. The host invokes a view factory on navigation and calls OnClosing before detaching the control tree.
 
+## Game add-on libraries and loading boundaries
+
+The plugin itself is a native DLL that runs inside the Snap Hutao Extended process; the host calls `HutaoPluginCreate` and the lifecycle methods directly. `IPluginContext` covers features and UI within the host process. Native extensions for the game process are delivered separately through the manifest's `gameLibraries` list and are not loaded into the game by `OnEnable`.
+
+Add-on libraries that need to run inside the game process belong at the top level of the package under `inject/*.dll`, with 1–16 files. The manifest must declare both the `game-libraries` capability and the `gameLibraries` list. Paths must be unique and explicitly declared. Packing and installation validation check that these files are listed in the manifest, are native x64 DLLs, and have matching hashes. At runtime, the host does not scan the directory to add undeclared files.
+
+The host exposes declared add-on libraries only from approved, enabled, and active plugin sessions. Actual loading occurs only after the user launches the game through Snap Hutao, enables local ordinary injection, and receives real-time server authorization: the host first verifies the injection lease, downloads and validates the artifact, and loads the Authenticode-signed Island, then loads these game add-on libraries before resuming the game's main thread. On a normal launch, or when offline, signed out, not permitted by server policy for the current account or device, without an artifact for the game version, with an expired protocol, with revoked authorization, or when artifact validation fails, the game runs normally and the add-on libraries are not loaded.
+
+PrototypeHost validates only ABI, pages, and lifecycle within the host process. It does not perform ordinary game injection or load `gameLibraries`. Plugins that carry game add-on libraries need acceptance testing in a production host that meets the authorization conditions above.
+
 ## Remarks
 
 Capture `CaptureDispatcher()` (C++: `context.Dispatcher()`) on the UI thread before starting background work. Process ordinary data on the worker and execute UI callbacks with `InvokeAsync`. For C# WinUI asynchronous events, enter `RunOnUiAsync` on the UI thread to install the plugin runtime's synchronization context. The host and a Native AOT plugin have separate managed runtimes and synchronization contexts.

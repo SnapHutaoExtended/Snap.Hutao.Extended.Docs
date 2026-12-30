@@ -324,6 +324,8 @@ Capture `CaptureDispatcher()` (C++: `context.Dispatcher()`) on the UI thread bef
 
 Plugins execute native code with host process privileges. Capability declarations authorize SDK service calls; file digests verify integrity. Install packages from publishers you trust. Read packaged resources from `PackageDirectory` and store persistent private files in `DataDirectory`.
 
+`IPluginContext` does not expose an interface for injecting into arbitrary game processes. Native extensions for the game are declared through the manifest's `gameLibraries` list and `game-libraries` capability, and are loaded by the production host after real-time authorization for ordinary injection. PrototypeHost does not perform game injection or load game add-on libraries. See [Plugin architecture](./PluginSDK2-Architecture.md) and [Plugin package format](./PluginSDK2-Packages.md) for details.
+
 ## Source
 
 - [`contracts/HutaoPlugin.idl`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/contracts/HutaoPlugin.idl)

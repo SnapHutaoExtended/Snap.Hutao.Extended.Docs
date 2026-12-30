@@ -22,10 +22,11 @@ SDK 2.0 переводит модель загрузки управляемых 
 | `PluginScopedPage / .hxaml` | `PluginView / .xaml / LoadXaml` |
 | `IMessenger / InfoBarMessage` | `Context.Notify` |
 | `ITaskContext` | `CaptureDispatcher / InvokeAsync / RunOnUiAsync` |
-| `inject/` | `manifest.gameLibraries + game-libraries` |
+| `inject/` | `manifest.gameLibraries + game-libraries`; только файлы верхнего уровня `inject/*.dll`, загружаются штатным хостом только после получения разрешения на обычную инъекцию |
 | `C# dynamic scripts` | `Native AOT / C++ plugin` |
 | `ALC unload` | `Disable + restart` |
 
+Хост SDK 2 принимает только нативные манифесты x64 с `schemaVersion: 2`. Устаревшие пакеты без `schemaVersion` или с `schemaVersion: 1` он отклоняет как пакеты SDK 1.x с исключением `LegacyPluginPackageException` и блокирует их активацию; такие пакеты нужно пересобрать по новому шаблону. Файлы из прежнего `inject/` не загружаются автоматически только из-за наличия каталога: их необходимо явно объявить в `gameLibraries` и просмотреть перечень игровых библиотек, который показывает хост.
 
 ## Примеры
 

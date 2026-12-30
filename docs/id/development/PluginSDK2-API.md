@@ -324,6 +324,8 @@ Ambil `CaptureDispatcher()` (C++: `context.Dispatcher()`) di thread UI sebelum m
 
 Plugin menjalankan kode native dengan hak proses host. Deklarasi kapabilitas mengotorisasi layanan SDK; digest memverifikasi integritas. Instal paket dari penerbit tepercaya. Baca sumber daya dari `PackageDirectory` dan simpan data persisten di `DataDirectory`.
 
+`IPluginContext` tidak menyediakan antarmuka bagi plugin untuk menginjeksi proses game secara sembarang. Ekstensi native dalam game dideklarasikan melalui `gameLibraries` dan `game-libraries` pada manifes, lalu dimuat oleh host resmi setelah otorisasi waktu nyata untuk injeksi biasa berhasil; PrototypeHost tidak menjalankan injeksi game dan tidak memuat pustaka ekstensi game. Lihat [Arsitektur plugin](./PluginSDK2-Architecture.md) dan [Format paket plugin](./PluginSDK2-Packages.md) untuk detailnya.
+
 ## Kode sumber
 
 - [`contracts/HutaoPlugin.idl`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/contracts/HutaoPlugin.idl)

@@ -22,9 +22,11 @@ Buat proyek templat SDK 2.0, pertahankan ID, nama dan tipe pengaturan. Salin log
 | `PluginScopedPage / .hxaml` | `PluginView / .xaml / LoadXaml` |
 | `IMessenger / InfoBarMessage` | `Context.Notify` |
 | `ITaskContext` | `CaptureDispatcher / InvokeAsync / RunOnUiAsync` |
-| `inject/` | `manifest.gameLibraries + game-libraries` |
+| `inject/` | `manifest.gameLibraries + game-libraries`; hanya `inject/*.dll` di tingkat teratas, dimuat setelah host resmi mengotorisasi injeksi biasa |
 | `C# dynamic scripts` | `Native AOT / C++ plugin` |
 | `ALC unload` | `Disable + restart` |
+
+Host SDK 2 hanya menerima manifes native x64 dengan `schemaVersion: 2`; paket lama yang tidak memiliki metadata `schemaVersion` atau bernilai `1` akan dikenali sebagai paket SDK 1.x, ditolak dengan `LegacyPluginPackageException`, dan dicegah untuk diaktifkan, sehingga paket tersebut perlu dikemas ulang menggunakan templat baru. Berkas yang sebelumnya berada di `inject/` juga tidak akan dimuat secara otomatis hanya karena direktorinya ada; berkas tersebut harus dideklarasikan secara eksplisit dalam `gameLibraries`, dan Anda perlu meninjau daftar pustaka ekstensi game yang ditampilkan host saat meminta konfirmasi.
 
 
 ## Contoh

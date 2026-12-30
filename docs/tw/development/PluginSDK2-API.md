@@ -324,6 +324,8 @@ namespace Snap.Hutao.Plugin.Services
 
 外掛程式以主機處理程序權限執行原生程式碼。功能宣告用於 SDK 服務授權檢查；檔案雜湊用於完整性驗證。安裝來自可信任發行者的套件。以 `PackageDirectory` 讀取資源，以 `DataDirectory` 保存私人持續性檔案。
 
+`IPluginContext` 不向外掛程式開放可對任意遊戲處理程序進行注入的介面。遊戲內原生擴充功能透過資訊清單的 `gameLibraries` 與 `game-libraries` 宣告，由正式主機在一般遊戲注入通過即時伺服器授權後載入；PrototypeHost 不會執行一般遊戲注入，也不會載入遊戲附加程式庫。詳見[外掛程式架構](./PluginSDK2-Architecture.md)及[外掛程式套件格式](./PluginSDK2-Packages.md)。
+
 ## 原始碼
 
 - [`contracts/HutaoPlugin.idl`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/blob/main/src/Snap.Hutao.Extended.Plugin.SDK/contracts/HutaoPlugin.idl)

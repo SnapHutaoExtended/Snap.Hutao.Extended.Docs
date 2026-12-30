@@ -22,9 +22,11 @@ Create an SDK 2.0 template project and preserve the plugin ID, setting names, an
 | `PluginScopedPage / .hxaml` | `PluginView / .xaml / LoadXaml` |
 | `IMessenger / InfoBarMessage` | `Context.Notify` |
 | `ITaskContext` | `CaptureDispatcher / InvokeAsync / RunOnUiAsync` |
-| `inject/` | `manifest.gameLibraries + game-libraries` |
+| `inject/` | `manifest.gameLibraries + game-libraries`; top-level `inject/*.dll` only; loads only when the production host authorizes ordinary injection |
 | `C# dynamic scripts` | `Native AOT / C++ plugin` |
 | `ALC unload` | `Disable + restart` |
+
+The SDK 2 host accepts only native x64 manifests with `schemaVersion: 2`. Legacy packages that lack SDK 2 metadata or declare `schemaVersion: 1` are rejected as SDK 1.x packages with `LegacyPluginPackageException` and must be repacked from the new template. Files left in the original `inject/` directory are not loaded automatically just because the directory exists: each file must be explicitly declared in `gameLibraries`, and you should review the list of declared game add-on libraries shown in the host's trust prompt.
 
 
 ## Examples

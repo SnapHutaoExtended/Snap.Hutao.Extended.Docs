@@ -97,6 +97,12 @@ stage/
 
 外掛程式以主機處理程序權限執行原生程式碼。功能宣告用於 SDK 服務授權檢查；檔案雜湊用於完整性驗證。安裝來自可信任發行者的套件。以 `PackageDirectory` 讀取資源，以 `DataDirectory` 保存私人持續性檔案。
 
+### 遊戲附加程式庫
+
+`gameLibraries` 用來宣告之後由主機載入到**遊戲處理程序**的原生附加程式庫。每個路徑必須是唯一的頂層 `inject/*.dll`，且 1–16 個項目必須與 `game-libraries` 功能一併出現。封裝工具會驗證宣告的檔案存在、屬於原生 x64 DLL，並寫入檔案摘要；主機在每次啟動前都會重新核對使用中工作階段內該程式庫的 SHA-256，未在資訊清單宣告的 DLL 不會納入載入。
+
+宣告本身不會觸發注入。只有在下列條件全部成立時，主機才會在載入已簽章的 Island 後載入這些程式庫：外掛程式已核准、已啟用且使用中；使用者透過胡桃啟動遊戲並開啟本機一般注入；已通過胡桃雲帳號與裝置的伺服器即時授權；且授權租約、Island 簽章及產物雜湊均驗證成功。一般啟動、離線、未登入、伺服器策略不允許、版本產物缺失或驗證失敗時，皆以一般啟動處理。權限與失敗語意請參閱[外掛程式架構](./PluginSDK2-Architecture.md)中的「遊戲附加程式庫與載入邊界」。
+
 ## 原始碼
 
 - [`libraries/Snap.Hutao.Extended.Plugin.Packaging`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/libraries/Snap.Hutao.Extended.Plugin.Packaging)

@@ -97,6 +97,12 @@ Saat menginstal paket aktif, host memvalidasi manifes, digest, dan ABI serta mem
 
 Plugin menjalankan kode native dengan hak proses host. Deklarasi kapabilitas mengotorisasi layanan SDK; digest memverifikasi integritas. Instal paket dari penerbit tepercaya. Baca sumber daya dari `PackageDirectory` dan simpan data persisten di `DataDirectory`.
 
+### Pustaka ekstensi game
+
+`gameLibraries` digunakan untuk mendeklarasikan pustaka tambahan native yang selanjutnya dimuat oleh host ke dalam **proses game**. Setiap jalur harus berupa `inject/*.dll` unik di tingkat teratas, dan 1–16 entri tersebut harus disertai kemampuan `game-libraries`. Pengemas memverifikasi bahwa berkas yang dideklarasikan ada dan berupa DLL native x64, lalu menuliskan digest berkasnya; sebelum setiap peluncuran, host memeriksa ulang SHA-256 pustaka tersebut dalam sesi aktif, dan DLL yang tidak dideklarasikan dalam manifes tidak ikut dimuat.
+
+Pemuatan pustaka ini tidak dipicu oleh deklarasi. Host memuatnya setelah memuat Island bertanda tangan, dan hanya bila plugin telah disetujui, diaktifkan, serta aktif; pengguna meluncurkan game melalui Snap Hutao dan mengaktifkan injeksi biasa lokal; akun Hu Tao Cloud dan perangkat mendapatkan otorisasi server secara waktu nyata; serta lisensi (lease) otorisasi, tanda tangan Authenticode pada Island, dan hash artefak semuanya lolos verifikasi. Peluncuran biasa, kondisi offline, belum masuk, kebijakan server yang tidak mengizinkan, artefak versi yang tidak tersedia, atau kegagalan verifikasi ditangani sebagai peluncuran biasa. Semantik izin dan kegagalan dijelaskan di bagian pustaka ekstensi game dan batas pemuatan pada [Arsitektur plugin](./PluginSDK2-Architecture.md).
+
 ## Kode sumber
 
 - [`libraries/Snap.Hutao.Extended.Plugin.Packaging`](https://github.com/SnapHutaoExtended/Snap.Hutao.Extended/tree/main/src/Snap.Hutao.Extended.Plugin.SDK/libraries/Snap.Hutao.Extended.Plugin.Packaging)
